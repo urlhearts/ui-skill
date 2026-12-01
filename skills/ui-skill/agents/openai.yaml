@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI Skill"
+  short_description: "Turn one sentence into a designed, tested interface"
+  default_prompt: "Use $ui-skill to turn this interface idea into a buildable design and working page."

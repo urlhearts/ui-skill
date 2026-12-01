@@ -1,0 +1,4391 @@
+{
+  "schema_version": 1,
+  "source": "https://github.com/liyupi/awesome-vibe-coding-websites",
+  "source_license": "CC BY-NC 4.0",
+  "note": "Development-only 1:1 source mapping. Do not load this file for UI retrieval.",
+  "count": 303,
+  "sources": [
+    {
+      "fingerprint_id": "tf-001",
+      "source_slug": "3d-animal-cell-explainer",
+      "source_category": "Interactive Explainers & Slides",
+      "source_styles": [
+        "Editorial",
+        "Risograph",
+        "Pastel"
+      ],
+      "source_effects": [
+        "3d Model",
+        "Scroll Camera",
+        "Interactive Diagram"
+      ],
+      "sha1": "980e7501057f1165efd095696757a28f4908430e"
+    },
+    {
+      "fingerprint_id": "tf-002",
+      "source_slug": "3d-cathedral-light-tour",
+      "source_category": "Interactive Explainers & Slides",
+      "source_styles": [
+        "Editorial",
+        "Dark"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "3D / WebGL",
+        "Micro-interactions"
+      ],
+      "sha1": "91bf71f90b460e211f10b80e9839478944713f41"
+    },
+    {
+      "fingerprint_id": "tf-003",
+      "source_slug": "3d-colosseum-history-explorer",
+      "source_category": "Interactive Explainers & Slides",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Drag & Physics",
+        "3D / WebGL",
+        "Micro-interactions"
+      ],
+      "sha1": "49c614c72c26162fca5ed1ceb805e5e7f018845d"
+    },
+    {
+      "fingerprint_id": "tf-004",
+      "source_slug": "3d-exploded-view-product-showcase",
+      "source_category": "Interactive Explainers & Slides",
+      "source_styles": [
+        "Swiss",
+        "Editorial",
+        "Dark"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "3D / WebGL",
+        "Micro-interactions"
+      ],
+      "sha1": "aac472545dac213dfa02d68b8ac5f8a30bfaa1b4"
+    },
+    {
+      "fingerprint_id": "tf-005",
+      "source_slug": "3d-flower-garden-toy",
+      "source_category": "Games, 3D & Interactive Toys",
+      "source_styles": [
+        "Playful"
+      ],
+      "source_effects": [
+        "Generative / Canvas",
+        "3D / WebGL",
+        "Micro-interactions"
+      ],
+      "sha1": "74810b81d9c55a40153507c29e3f483b98843f1e"
+    },
+    {
+      "fingerprint_id": "tf-006",
+      "source_slug": "3d-neon-breakout-arcade",
+      "source_category": "Games, 3D & Interactive Toys",
+      "source_styles": [
+        "Playful",
+        "Dark"
+      ],
+      "source_effects": [
+        "3D / WebGL",
+        "Micro-interactions"
+      ],
+      "sha1": "bd8abe5dda3a28c37488917961aae113a3c117f2"
+    },
+    {
+      "fingerprint_id": "tf-007",
+      "source_slug": "3d-photo-gallery",
+      "source_category": "Portfolios, Studios & Blogs",
+      "source_styles": [
+        "Minimal",
+        "Editorial",
+        "Dark"
+      ],
+      "source_effects": [
+        "Cursor Effects",
+        "Drag & Physics",
+        "3D / WebGL"
+      ],
+      "sha1": "7030de18938156608762e2a6694003c08ea09b79"
+    },
+    {
+      "fingerprint_id": "tf-008",
+      "source_slug": "3d-product-configurator-page",
+      "source_category": "E-commerce & Product Pages",
+      "source_styles": [
+        "Minimal"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Drag & Physics",
+        "3D / WebGL"
+      ],
+      "sha1": "860e55145dbbbd52a281a08cb3d1c00ccb1a10a5"
+    },
+    {
+      "fingerprint_id": "tf-009",
+      "source_slug": "3d-product-launch-page",
+      "source_category": "Landing Pages & Product Launches",
+      "source_styles": [
+        "Minimal",
+        "Dark"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Text Animation",
+        "3D / WebGL"
+      ],
+      "sha1": "6afc8933721bbcf4994b735236f24dfc10f49bb0"
+    },
+    {
+      "fingerprint_id": "tf-010",
+      "source_slug": "3d-wooden-fish-tapping-toy",
+      "source_category": "Games, 3D & Interactive Toys",
+      "source_styles": [
+        "Minimal",
+        "Dark"
+      ],
+      "source_effects": [
+        "Generative / Canvas",
+        "3D / WebGL",
+        "Micro-interactions"
+      ],
+      "sha1": "31c0844f5103805d7f31d4f5a126191d93f0b9fa"
+    },
+    {
+      "fingerprint_id": "tf-011",
+      "source_slug": "accounting-firm-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "d519893b9fb3e87593faa2f760a0118458b1f17d"
+    },
+    {
+      "fingerprint_id": "tf-012",
+      "source_slug": "ai-agent-startup-landing-page",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Minimal",
+        "Glass",
+        "Dark"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "aa14f57a58d778840573f59d86a45fbf7127b5c6"
+    },
+    {
+      "fingerprint_id": "tf-013",
+      "source_slug": "ai-chat-app-interface",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Text Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "e095ddf83f49a9d3d9b43989518c1b3165671ce6"
+    },
+    {
+      "fingerprint_id": "tf-014",
+      "source_slug": "ai-image-generator-landing-page",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Bento Grid",
+        "Glass",
+        "Dark"
+      ],
+      "source_effects": [
+        "Text Animation",
+        "Drag & Physics",
+        "Micro-interactions"
+      ],
+      "sha1": "651da5f85b55a7e607fd5d91bcbcc84b97bb22c8"
+    },
+    {
+      "fingerprint_id": "tf-015",
+      "source_slug": "ai-music-generator-landing-page",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Aurora",
+        "Glass",
+        "Dark"
+      ],
+      "source_effects": [
+        "Generative / Canvas",
+        "Micro-interactions"
+      ],
+      "sha1": "76b7fd518c09b6b63c070a79b485570ac6835c53"
+    },
+    {
+      "fingerprint_id": "tf-016",
+      "source_slug": "ai-tools-directory-website",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Bento Grid",
+        "Editorial",
+        "Dark"
+      ],
+      "source_effects": [
+        "Micro-interactions"
+      ],
+      "sha1": "d16deb3986c76d32953a6eb8d114a39f5d539cce"
+    },
+    {
+      "fingerprint_id": "tf-017",
+      "source_slug": "animal-shelter-adoption-website",
+      "source_category": "Landing Pages & Product Launches",
+      "source_styles": [
+        "Playful",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "df81c2e59995dafa664d420feb59e591ccda8e5e"
+    },
+    {
+      "fingerprint_id": "tf-018",
+      "source_slug": "animated-ui-components-gallery",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Minimal",
+        "Bento Grid",
+        "Dark"
+      ],
+      "source_effects": [
+        "Text Animation",
+        "Cursor Effects",
+        "Micro-interactions"
+      ],
+      "sha1": "cb9c43da0479b23912674e7c344d3c13c9cbb96f"
+    },
+    {
+      "fingerprint_id": "tf-019",
+      "source_slug": "anime-character-run-cycle-showcase",
+      "source_category": "Games, 3D & Interactive Toys",
+      "source_styles": [
+        "Swiss"
+      ],
+      "source_effects": [
+        "Drag & Physics",
+        "3D / WebGL",
+        "Micro-interactions"
+      ],
+      "sha1": "badcc1dffb9b2bdaf0591bfc232133f754b00ed3"
+    },
+    {
+      "fingerprint_id": "tf-020",
+      "source_slug": "annual-report-data-story",
+      "source_category": "Interactive Explainers & Slides",
+      "source_styles": [
+        "Swiss",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "c409b2c21bd6064f09cef3f34059d0de12b15ff1"
+    },
+    {
+      "fingerprint_id": "tf-021",
+      "source_slug": "apartment-leasing-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Editorial",
+        "Luxury"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "e36722c929b79c54ed432d88f4888591c88d8e2c"
+    },
+    {
+      "fingerprint_id": "tf-022",
+      "source_slug": "api-reference-docs-site",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Minimal",
+        "Swiss"
+      ],
+      "source_effects": [
+        "Micro-interactions"
+      ],
+      "sha1": "59cc9c1a41517397e26101ac77d8995892553754"
+    },
+    {
+      "fingerprint_id": "tf-023",
+      "source_slug": "aquarium-exhibits-and-tickets-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Glass",
+        "Dark"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "4740a3a9d8b2ea72c0b0c50bce7428db6cef0f59"
+    },
+    {
+      "fingerprint_id": "tf-024",
+      "source_slug": "arcade-game-studio-landing-page",
+      "source_category": "Games, 3D & Interactive Toys",
+      "source_styles": [
+        "Retro",
+        "Pixel Art",
+        "Dark"
+      ],
+      "source_effects": [
+        "Text Animation",
+        "Marquee",
+        "Micro-interactions"
+      ],
+      "sha1": "a203d9ecb34c13a41b9033d27489532cb1ab7a7d"
+    },
+    {
+      "fingerprint_id": "tf-025",
+      "source_slug": "architecture-firm-portfolio",
+      "source_category": "Portfolios, Studios & Blogs",
+      "source_styles": [
+        "Minimal",
+        "Swiss",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "7dc75f1e4cba1ee3fd0c3746c4da704aabf6f982"
+    },
+    {
+      "fingerprint_id": "tf-026",
+      "source_slug": "author-website",
+      "source_category": "Portfolios, Studios & Blogs",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "d731f4794a3cb4ed9fc5fae5ff36397f41499778"
+    },
+    {
+      "fingerprint_id": "tf-027",
+      "source_slug": "auto-repair-shop-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Swiss"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "a6b7e3079ccad111fe08892ded1835137e9532d0"
+    },
+    {
+      "fingerprint_id": "tf-028",
+      "source_slug": "bento-grid-saas-landing-page",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Minimal",
+        "Bento Grid"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "55055fcb13583d781ce7cabeca41c0120c80da44"
+    },
+    {
+      "fingerprint_id": "tf-029",
+      "source_slug": "biotech-startup-website",
+      "source_category": "Landing Pages & Product Launches",
+      "source_styles": [
+        "Minimal",
+        "Swiss"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "810e27ce6c5801b61e2274ffeb70b7b2e618864a"
+    },
+    {
+      "fingerprint_id": "tf-030",
+      "source_slug": "birthday-party-invitation-page",
+      "source_category": "Events & Communities",
+      "source_styles": [
+        "Playful",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Generative / Canvas",
+        "Micro-interactions"
+      ],
+      "sha1": "2e7a8a91fff0afa29a0e4074b483a8d5e8dc7429"
+    },
+    {
+      "fingerprint_id": "tf-031",
+      "source_slug": "black-hole-interactive-explainer",
+      "source_category": "Interactive Explainers & Slides",
+      "source_styles": [
+        "Editorial",
+        "Dark"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "3D / WebGL"
+      ],
+      "sha1": "0e2b06280c5d0caa1d8f763771710e72ba933b22"
+    },
+    {
+      "fingerprint_id": "tf-032",
+      "source_slug": "boutique-hotel-website",
+      "source_category": "Restaurants, Hotels & Travel",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Parallax",
+        "Micro-interactions"
+      ],
+      "sha1": "9a1c05f9378ee5b605ba7cd97a48aaab021321a8"
+    },
+    {
+      "fingerprint_id": "tf-033",
+      "source_slug": "boxing-and-strength-gym-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Dark",
+        "Brutalist"
+      ],
+      "source_effects": [
+        "Text Animation",
+        "Marquee",
+        "Micro-interactions"
+      ],
+      "sha1": "83323a6cfc72b4467b50704bc028cdca5fee562d"
+    },
+    {
+      "fingerprint_id": "tf-034",
+      "source_slug": "bridal-boutique-website",
+      "source_category": "E-commerce & Product Pages",
+      "source_styles": [
+        "Editorial",
+        "Luxury"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "3f7dcb6789c68b3d328a5fe4dc9b2b2a7327a533"
+    },
+    {
+      "fingerprint_id": "tf-035",
+      "source_slug": "browser-extension-landing-page",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Minimal",
+        "Dark"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "2baf556f6ff6465f2938092f5396a4f4d8e3718f"
+    },
+    {
+      "fingerprint_id": "tf-036",
+      "source_slug": "browser-flight-simulator-game",
+      "source_category": "Games, 3D & Interactive Toys",
+      "source_styles": [
+        "Playful",
+        "Minimal"
+      ],
+      "source_effects": [
+        "Generative / Canvas",
+        "3D / WebGL",
+        "Micro-interactions"
+      ],
+      "sha1": "31d8979fc870b393fceb6ff01661efea55387ffc"
+    },
+    {
+      "fingerprint_id": "tf-037",
+      "source_slug": "campground-and-rv-park-website",
+      "source_category": "Restaurants, Hotels & Travel",
+      "source_styles": [
+        "Editorial",
+        "Warm"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "46b659e5065fcc04c32d43c025f281cc9ff238b6"
+    },
+    {
+      "fingerprint_id": "tf-038",
+      "source_slug": "car-rental-booking-website",
+      "source_category": "E-commerce & Product Pages",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Page Transitions",
+        "Micro-interactions"
+      ],
+      "sha1": "bc6a82974fffa0b510b0689aee85f5496bfc7669"
+    },
+    {
+      "fingerprint_id": "tf-039",
+      "source_slug": "car-wash-and-detailing-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Dark",
+        "Bold"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "f7f1c7c852914a1f6687e16e6b2af1108d22af4b"
+    },
+    {
+      "fingerprint_id": "tf-040",
+      "source_slug": "carbon-cycle-scroll-explainer",
+      "source_category": "Interactive Explainers & Slides",
+      "source_styles": [
+        "Playful",
+        "Dark",
+        "Illustrated"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Generative / Canvas",
+        "Micro-interactions"
+      ],
+      "sha1": "8647adb8232a4ba6b5b279b1d6b710a8c110ffa1"
+    },
+    {
+      "fingerprint_id": "tf-041",
+      "source_slug": "ceramics-shop-product-page",
+      "source_category": "E-commerce & Product Pages",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "5c84301462628ab406be8f5391c164fab1739014"
+    },
+    {
+      "fingerprint_id": "tf-042",
+      "source_slug": "church-community-website",
+      "source_category": "Events & Communities",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "362d0dc7dcae3eeabdaf90b4f09da39b24d17f02"
+    },
+    {
+      "fingerprint_id": "tf-043",
+      "source_slug": "cinematic-scroll-product-story",
+      "source_category": "E-commerce & Product Pages",
+      "source_styles": [
+        "Editorial",
+        "Dark"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Text Animation",
+        "Parallax"
+      ],
+      "sha1": "b8dd611bd6bc999d4f789bc704de18f10fd428b2"
+    },
+    {
+      "fingerprint_id": "tf-044",
+      "source_slug": "city-tourism-guide-website",
+      "source_category": "More Landing Pages",
+      "source_styles": [
+        "Playful",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Marquee",
+        "Micro-interactions"
+      ],
+      "sha1": "9359250c220a2046cd569dc701a1b54843addef6"
+    },
+    {
+      "fingerprint_id": "tf-045",
+      "source_slug": "cleaning-service-booking-page",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Playful",
+        "Minimal"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "392764c6e37e7477f0785b04b2e7249160e17db8"
+    },
+    {
+      "fingerprint_id": "tf-046",
+      "source_slug": "climbing-gym-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Playful",
+        "Brutalist"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "834ef683cdfd993658b50783e7853a51c7237fc7"
+    },
+    {
+      "fingerprint_id": "tf-047",
+      "source_slug": "coastal-real-estate-agency-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "75cf2432ab6bf144d51d1dcd5989283be7ca484f"
+    },
+    {
+      "fingerprint_id": "tf-048",
+      "source_slug": "cocktail-bar-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Editorial",
+        "Dark"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "52a08ec035bd5547da287c93ebaf9d4f3d9f3368"
+    },
+    {
+      "fingerprint_id": "tf-049",
+      "source_slug": "code-hosting-platform-app",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Minimal",
+        "Terminal",
+        "Dark"
+      ],
+      "source_effects": [
+        "Page Transitions",
+        "Micro-interactions"
+      ],
+      "sha1": "cc4742fd57ca46ae4e82f76744d7eacc98aa1b20"
+    },
+    {
+      "fingerprint_id": "tf-050",
+      "source_slug": "coding-bootcamp-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Editorial",
+        "Warm"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "4e664e1294499bc7b2c214bace23ede61dcb3077"
+    },
+    {
+      "fingerprint_id": "tf-051",
+      "source_slug": "coffee-shop-website",
+      "source_category": "Restaurants, Hotels & Travel",
+      "source_styles": [
+        "Editorial",
+        "Hand-drawn"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "f00773d440620a5333f76a019e79a4147ef2ec54"
+    },
+    {
+      "fingerprint_id": "tf-052",
+      "source_slug": "coming-soon-page",
+      "source_category": "Landing Pages & Product Launches",
+      "source_styles": [
+        "Aurora",
+        "Dark"
+      ],
+      "source_effects": [
+        "Countdown",
+        "Micro-interactions"
+      ],
+      "sha1": "f231e44943a1bc2f26831e594feef0b89b320490"
+    },
+    {
+      "fingerprint_id": "tf-053",
+      "source_slug": "commercial-print-shop-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Retro",
+        "Bold"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "9c4c6f49d9d9a3cd1c39465f18db1bcf4a8ed762"
+    },
+    {
+      "fingerprint_id": "tf-054",
+      "source_slug": "community-bank-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "43a910a568272086521b0623b44e9e96ba424597"
+    },
+    {
+      "fingerprint_id": "tf-055",
+      "source_slug": "compound-interest-interactive-explainer",
+      "source_category": "Interactive Explainers & Slides",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Text Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "4bc0b9069fb74c24d9d14bfbcc29513c5b18459c"
+    },
+    {
+      "fingerprint_id": "tf-056",
+      "source_slug": "conference-talk-slide-deck",
+      "source_category": "Interactive Explainers & Slides",
+      "source_styles": [
+        "Dark",
+        "Typography"
+      ],
+      "source_effects": [
+        "Keyboard",
+        "Micro-interactions"
+      ],
+      "sha1": "8da47934ef756046ed58e5b9c4300c22a8ebde16"
+    },
+    {
+      "fingerprint_id": "tf-057",
+      "source_slug": "constellation-story-map",
+      "source_category": "Games, 3D & Interactive Toys",
+      "source_styles": [
+        "Playful",
+        "Editorial",
+        "Dark"
+      ],
+      "source_effects": [
+        "Generative / Canvas",
+        "Drag & Physics",
+        "Micro-interactions"
+      ],
+      "sha1": "c53b1b8fc4fb7ef7e234e3f65d78263653908056"
+    },
+    {
+      "fingerprint_id": "tf-058",
+      "source_slug": "construction-company-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Minimal",
+        "Swiss"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "596eedd53e0d53601aec0548f4a966b4a1ae9659"
+    },
+    {
+      "fingerprint_id": "tf-059",
+      "source_slug": "corporate-company-website",
+      "source_category": "Portfolios, Studios & Blogs",
+      "source_styles": [
+        "Minimal",
+        "Editorial",
+        "Luxury"
+      ],
+      "source_effects": [
+        "Page Transitions",
+        "Micro-interactions"
+      ],
+      "sha1": "4e5e46220a364efda71752bd15112f7f477ba107"
+    },
+    {
+      "fingerprint_id": "tf-060",
+      "source_slug": "coworking-space-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "ea725ac14f862b6adc9bc75e3d35c99454225e95"
+    },
+    {
+      "fingerprint_id": "tf-061",
+      "source_slug": "cozy-isometric-farm-game",
+      "source_category": "Games, 3D & Interactive Toys",
+      "source_styles": [
+        "Playful",
+        "Hand-drawn"
+      ],
+      "source_effects": [
+        "Micro-interactions"
+      ],
+      "sha1": "3ae02352844ffc626d974d81d719828513a11545"
+    },
+    {
+      "fingerprint_id": "tf-062",
+      "source_slug": "craft-brewery-taproom-website",
+      "source_category": "Restaurants, Hotels & Travel",
+      "source_styles": [
+        "Retro",
+        "Hand-drawn"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "2ca9e75f6e4a883f87cf2094989770b1921cd874"
+    },
+    {
+      "fingerprint_id": "tf-063",
+      "source_slug": "creator-media-kit-page",
+      "source_category": "Portfolios, Studios & Blogs",
+      "source_styles": [
+        "Minimal",
+        "Bento Grid",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "e2ce03a770146f3076c0bda76c43db13482f4408"
+    },
+    {
+      "fingerprint_id": "tf-064",
+      "source_slug": "crowdfunding-campaign-page",
+      "source_category": "Landing Pages & Product Launches",
+      "source_styles": [
+        "Retro",
+        "Playful"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Text Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "e258ef3c7e5952655f3d2d555caefcf6e06f3984"
+    },
+    {
+      "fingerprint_id": "tf-065",
+      "source_slug": "crypto-wallet-landing-page",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Minimal",
+        "Swiss",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "51b1814ce9ae1b3833e757f1de39a07700b3a3e4"
+    },
+    {
+      "fingerprint_id": "tf-066",
+      "source_slug": "custom-cake-bakery-website",
+      "source_category": "E-commerce & Product Pages",
+      "source_styles": [
+        "Playful",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "aa5d71005a4416e4779c945896a8486639f65156"
+    },
+    {
+      "fingerprint_id": "tf-067",
+      "source_slug": "cybersecurity-saas-landing-page",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Minimal",
+        "Terminal",
+        "Dark"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Generative / Canvas",
+        "Micro-interactions"
+      ],
+      "sha1": "dd3b9329c88cd6859571f567c4b3205e0e53f861"
+    },
+    {
+      "fingerprint_id": "tf-068",
+      "source_slug": "daily-tarot-reading-page",
+      "source_category": "Games, 3D & Interactive Toys",
+      "source_styles": [
+        "Editorial",
+        "Dark",
+        "Luxury"
+      ],
+      "source_effects": [
+        "3D / WebGL",
+        "Micro-interactions"
+      ],
+      "sha1": "be975f43b069045f8df2b3c1fd17b4aee6d796d2"
+    },
+    {
+      "fingerprint_id": "tf-069",
+      "source_slug": "daily-word-puzzle-game",
+      "source_category": "Games, 3D & Interactive Toys",
+      "source_styles": [
+        "Playful",
+        "Minimal"
+      ],
+      "source_effects": [
+        "Keyboard",
+        "Micro-interactions"
+      ],
+      "sha1": "d386e88a44ff0292b89a47d4cad35a69f9376d3f"
+    },
+    {
+      "fingerprint_id": "tf-070",
+      "source_slug": "dance-studio-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Playful",
+        "Editorial",
+        "Dark"
+      ],
+      "source_effects": [
+        "Text Animation",
+        "Marquee",
+        "Micro-interactions"
+      ],
+      "sha1": "4a3861494a3aa9fc386e08a3f0cd41469beeb11c"
+    },
+    {
+      "fingerprint_id": "tf-071",
+      "source_slug": "danmaku-video-platform",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Playful",
+        "Dark"
+      ],
+      "source_effects": [
+        "Generative / Canvas",
+        "Page Transitions",
+        "Micro-interactions"
+      ],
+      "sha1": "315a662c182027b1d03ed97122449aa1f7c5e58c"
+    },
+    {
+      "fingerprint_id": "tf-072",
+      "source_slug": "dark-developer-tool-launch-page",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Minimal",
+        "Terminal",
+        "Dark"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Text Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "917c2101cad8d65ef05d0385c9a4badfeef167c6"
+    },
+    {
+      "fingerprint_id": "tf-073",
+      "source_slug": "dental-clinic-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "ca0bc34a7c46bd3160f3b1149a0784ba2f100dbd"
+    },
+    {
+      "fingerprint_id": "tf-074",
+      "source_slug": "design-conference-website",
+      "source_category": "Events & Communities",
+      "source_styles": [
+        "Swiss",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Text Animation",
+        "Marquee",
+        "Cursor Effects"
+      ],
+      "sha1": "96e38f677ecd7f4006591ba2b693f16542c2a147"
+    },
+    {
+      "fingerprint_id": "tf-075",
+      "source_slug": "developer-utilities-toolbox",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Minimal",
+        "Technical"
+      ],
+      "source_effects": [
+        "Dark Mode",
+        "Micro-interactions"
+      ],
+      "sha1": "810c313faca21981b046255971088216206900ff"
+    },
+    {
+      "fingerprint_id": "tf-076",
+      "source_slug": "digital-download-shop",
+      "source_category": "E-commerce & Product Pages",
+      "source_styles": [
+        "Playful",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Page Transitions",
+        "Micro-interactions"
+      ],
+      "sha1": "6d8bf311a18b0af9e3d7c24eb70f209f854adefa"
+    },
+    {
+      "fingerprint_id": "tf-077",
+      "source_slug": "digital-marketing-agency-website",
+      "source_category": "Portfolios, Studios & Blogs",
+      "source_styles": [
+        "Dark",
+        "Brutalist"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Marquee",
+        "Micro-interactions"
+      ],
+      "sha1": "7b3b0ffccaac981c49121f106a640ee25ea9eb83"
+    },
+    {
+      "fingerprint_id": "tf-078",
+      "source_slug": "draw-battle-simulator-game",
+      "source_category": "Games, 3D & Interactive Toys",
+      "source_styles": [
+        "Playful",
+        "Cartoon",
+        "Colorful"
+      ],
+      "source_effects": [
+        "Canvas Simulation",
+        "Flocking",
+        "Confetti"
+      ],
+      "sha1": "60f31ba6082e2daae7f30245f7d57bd85da09670"
+    },
+    {
+      "fingerprint_id": "tf-079",
+      "source_slug": "driving-school-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Playful",
+        "Minimal"
+      ],
+      "source_effects": [
+        "Micro-interactions"
+      ],
+      "sha1": "c48e20b8b14eefc0ae751938a518d07f5497b60b"
+    },
+    {
+      "fingerprint_id": "tf-080",
+      "source_slug": "drone-services-company-website",
+      "source_category": "Portfolios, Studios & Blogs",
+      "source_styles": [
+        "Minimal",
+        "Swiss"
+      ],
+      "source_effects": [
+        "Parallax",
+        "Drag & Physics"
+      ],
+      "sha1": "08de991723a5ca1aac55279582652a66b4aa9d95"
+    },
+    {
+      "fingerprint_id": "tf-081",
+      "source_slug": "dusk-track-racing-game",
+      "source_category": "Games, 3D & Interactive Toys",
+      "source_styles": [
+        "Playful"
+      ],
+      "source_effects": [
+        "3D / WebGL",
+        "Micro-interactions"
+      ],
+      "sha1": "612f26bb3f107e1352c72e79bc6ea71b96e83c82"
+    },
+    {
+      "fingerprint_id": "tf-082",
+      "source_slug": "e-commerce-admin-dashboard",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Minimal",
+        "Swiss"
+      ],
+      "source_effects": [
+        "Micro-interactions"
+      ],
+      "sha1": "c099292e61948fa80e9b9c30cdd623c33fd1dd3a"
+    },
+    {
+      "fingerprint_id": "tf-083",
+      "source_slug": "ebook-sales-landing-page",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "5c35cb8a6a3828f11a9440c24dfedce58244c7d2"
+    },
+    {
+      "fingerprint_id": "tf-084",
+      "source_slug": "editorial-law-firm-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Parallax",
+        "Micro-interactions"
+      ],
+      "sha1": "109a3149a834e82f9358d8eac0f8fd50c772d55f"
+    },
+    {
+      "fingerprint_id": "tf-085",
+      "source_slug": "editorial-restaurant-website",
+      "source_category": "Restaurants, Hotels & Travel",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Text Animation",
+        "Parallax"
+      ],
+      "sha1": "7d1fbee4798578cdd6f8658322a6fa97bf5d1590"
+    },
+    {
+      "fingerprint_id": "tf-086",
+      "source_slug": "escape-room-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Dark"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "382c6c23692b78208ab16fafda5b57eedfca3ac8"
+    },
+    {
+      "fingerprint_id": "tf-087",
+      "source_slug": "esports-team-website",
+      "source_category": "E-commerce & Product Pages",
+      "source_styles": [
+        "Editorial",
+        "Dark",
+        "Brutalist"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Marquee",
+        "Micro-interactions"
+      ],
+      "sha1": "c8e8b9da9179c7976bc95384d89d5368c3f41574"
+    },
+    {
+      "fingerprint_id": "tf-088",
+      "source_slug": "ev-charging-network-website",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Minimal",
+        "Terminal",
+        "Dark"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "30ca4d7b713c991c4485f3f38be2bd9f467a6e58"
+    },
+    {
+      "fingerprint_id": "tf-089",
+      "source_slug": "event-venue-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Editorial",
+        "Luxury"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "c64720d01bfaba333883bb8f0f6ec5a6242190d5"
+    },
+    {
+      "fingerprint_id": "tf-090",
+      "source_slug": "eyewear-store-website",
+      "source_category": "E-commerce & Product Pages",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "8f29db38ff83e6cdbd2f6a7b1abfcf2215ed8111"
+    },
+    {
+      "fingerprint_id": "tf-091",
+      "source_slug": "falling-sand-physics-toy",
+      "source_category": "Games, 3D & Interactive Toys",
+      "source_styles": [
+        "Playful",
+        "Pixel Art",
+        "Minimal"
+      ],
+      "source_effects": [
+        "Generative / Canvas",
+        "Micro-interactions"
+      ],
+      "sha1": "e6707e12bef68abb7fec2d12e38223314d9b2acb"
+    },
+    {
+      "fingerprint_id": "tf-092",
+      "source_slug": "family-medical-clinic-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Playful",
+        "Minimal"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "75c0614b7d735c102c71a87f8448699acad75ffe"
+    },
+    {
+      "fingerprint_id": "tf-093",
+      "source_slug": "family-winery-and-vineyard-website",
+      "source_category": "E-commerce & Product Pages",
+      "source_styles": [
+        "Editorial",
+        "Luxury"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Parallax",
+        "Micro-interactions"
+      ],
+      "sha1": "9f9aa4b0f6484691bcca41db2882de0c9103a2aa"
+    },
+    {
+      "fingerprint_id": "tf-094",
+      "source_slug": "farm-shop-and-csa-website",
+      "source_category": "E-commerce & Product Pages",
+      "source_styles": [
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Parallax",
+        "Micro-interactions"
+      ],
+      "sha1": "bba035a0719b9b48b2606977f5c0c72308389491"
+    },
+    {
+      "fingerprint_id": "tf-095",
+      "source_slug": "fashion-lookbook-website",
+      "source_category": "Portfolios, Studios & Blogs",
+      "source_styles": [
+        "Minimal",
+        "Editorial",
+        "Brutalist"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Parallax",
+        "Micro-interactions"
+      ],
+      "sha1": "06d226258db80ee644fe20b7ada3ae530c973587"
+    },
+    {
+      "fingerprint_id": "tf-096",
+      "source_slug": "fashion-online-store",
+      "source_category": "E-commerce & Product Pages",
+      "source_styles": [
+        "Minimal",
+        "Editorial",
+        "Luxury"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "370fe172185e0a5d1cebedb7c66d5c634eabede9"
+    },
+    {
+      "fingerprint_id": "tf-097",
+      "source_slug": "financial-advisor-website",
+      "source_category": "Portfolios, Studios & Blogs",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "1476a9defc39fdadc6b2a9a001447072217633d1"
+    },
+    {
+      "fingerprint_id": "tf-098",
+      "source_slug": "fintech-app-landing-page",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Minimal",
+        "Glass",
+        "Dark"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "f1f1b194c793aa17b0c9258ea9ebd31855ced067"
+    },
+    {
+      "fingerprint_id": "tf-099",
+      "source_slug": "fireworks-show-maker",
+      "source_category": "Games, 3D & Interactive Toys",
+      "source_styles": [
+        "Playful",
+        "Dark"
+      ],
+      "source_effects": [
+        "Generative / Canvas",
+        "Drag & Physics",
+        "Micro-interactions"
+      ],
+      "sha1": "b9a1389fa1dbacda434fcf8c33fd9a8c32ccc10f"
+    },
+    {
+      "fingerprint_id": "tf-100",
+      "source_slug": "first-person-ski-run-game",
+      "source_category": "Games, 3D & Interactive Toys",
+      "source_styles": [
+        "Minimal",
+        "Daylight"
+      ],
+      "source_effects": [
+        "3D / WebGL",
+        "Web Audio"
+      ],
+      "sha1": "5b97726cd58189eacc05ed475e33fac9d9ba1b3d"
+    },
+    {
+      "fingerprint_id": "tf-101",
+      "source_slug": "florist-shop-website",
+      "source_category": "E-commerce & Product Pages",
+      "source_styles": [
+        "Playful",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "68cad762e901998d42b1c05bb509dfc2720c08a4"
+    },
+    {
+      "fingerprint_id": "tf-102",
+      "source_slug": "flower-anatomy-3d-explainer",
+      "source_category": "Interactive Explainers & Slides",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Drag & Physics",
+        "3D / WebGL",
+        "Micro-interactions"
+      ],
+      "sha1": "4a11ae97017872730e3209d963b6e2dd6b3d4029"
+    },
+    {
+      "fingerprint_id": "tf-103",
+      "source_slug": "fluid-simulation-agency-website",
+      "source_category": "Portfolios, Studios & Blogs",
+      "source_styles": [
+        "Editorial",
+        "Dark",
+        "Neon"
+      ],
+      "source_effects": [
+        "Webgl Fluid",
+        "Scroll Color Shift",
+        "Cursor Reactive"
+      ],
+      "sha1": "8f666b9661f2ec025d039d8fb8706c9b955d8edb"
+    },
+    {
+      "fingerprint_id": "tf-104",
+      "source_slug": "food-delivery-app",
+      "source_category": "E-commerce & Product Pages",
+      "source_styles": [
+        "Playful",
+        "Minimal"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Page Transitions",
+        "Micro-interactions"
+      ],
+      "sha1": "d66b23c83fb66bb2055add4eb173328dd3536b8e"
+    },
+    {
+      "fingerprint_id": "tf-105",
+      "source_slug": "food-truck-website",
+      "source_category": "Restaurants, Hotels & Travel",
+      "source_styles": [
+        "Playful",
+        "Editorial",
+        "Hand-drawn"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "41d211c8f61418584799ac5bad3a786dbabc6815"
+    },
+    {
+      "fingerprint_id": "tf-106",
+      "source_slug": "freelancer-marketplace-homepage",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "0136f951d516ff7e5b160a3ae4b199477db122d1"
+    },
+    {
+      "fingerprint_id": "tf-107",
+      "source_slug": "funeral-home-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Micro-interactions"
+      ],
+      "sha1": "824630fef772ea07146f3bb06bd89e5c59a3fdcc"
+    },
+    {
+      "fingerprint_id": "tf-108",
+      "source_slug": "furniture-store-catalog",
+      "source_category": "E-commerce & Product Pages",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "d8f0d0ff464ee11bc2eb99b762a85979aff0a38d"
+    },
+    {
+      "fingerprint_id": "tf-109",
+      "source_slug": "gelato-shop-website",
+      "source_category": "Restaurants, Hotels & Travel",
+      "source_styles": [
+        "Playful",
+        "Hand-drawn"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "64221235b359beb9f3b430386ab72c0dfd7493f2"
+    },
+    {
+      "fingerprint_id": "tf-110",
+      "source_slug": "generative-art-studio-website",
+      "source_category": "E-commerce & Product Pages",
+      "source_styles": [
+        "Playful",
+        "Dark"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Generative / Canvas",
+        "Micro-interactions"
+      ],
+      "sha1": "8a6112acb1056129c71b8cfb5aa78eaf408f2f8c"
+    },
+    {
+      "fingerprint_id": "tf-111",
+      "source_slug": "geometric-art-school-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Playful",
+        "Swiss"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "4217e8254dde872a588d8c7922a6d8dfa8239c1b"
+    },
+    {
+      "fingerprint_id": "tf-112",
+      "source_slug": "golf-club-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Minimal",
+        "Editorial",
+        "Luxury"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Parallax",
+        "Micro-interactions"
+      ],
+      "sha1": "36f166e054e40215fceb3180bce6b89356d85521"
+    },
+    {
+      "fingerprint_id": "tf-113",
+      "source_slug": "habit-tracker-app-landing-page",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Playful",
+        "Minimal"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Marquee",
+        "Micro-interactions"
+      ],
+      "sha1": "47e5ff921cf7d3a4772abf31736d90926eeef916"
+    },
+    {
+      "fingerprint_id": "tf-114",
+      "source_slug": "hackathon-event-page",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Terminal",
+        "Dark"
+      ],
+      "source_effects": [
+        "Countdown",
+        "Micro-interactions"
+      ],
+      "sha1": "86afe5719e5f18f0e3dae118f495020aaf8bafee"
+    },
+    {
+      "fingerprint_id": "tf-115",
+      "source_slug": "hair-salon-and-barbershop-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Editorial",
+        "Luxury"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Marquee",
+        "Micro-interactions"
+      ],
+      "sha1": "273368596a2820f011d5e670fa966b9d9c12bb2b"
+    },
+    {
+      "fingerprint_id": "tf-116",
+      "source_slug": "hand-drawn-scroll-explainer",
+      "source_category": "Interactive Explainers & Slides",
+      "source_styles": [
+        "Playful",
+        "Hand-drawn"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Text Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "fb27e7366e078ada75d0bdffecb30e22b5cf9938"
+    },
+    {
+      "fingerprint_id": "tf-117",
+      "source_slug": "harbor-town-delivery-game",
+      "source_category": "Games, 3D & Interactive Toys",
+      "source_styles": [
+        "Playful"
+      ],
+      "source_effects": [
+        "3D / WebGL",
+        "Micro-interactions"
+      ],
+      "sha1": "c1329c31a032e1f4a06121daf624ba0edb462a77"
+    },
+    {
+      "fingerprint_id": "tf-118",
+      "source_slug": "help-center-knowledge-base",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Minimal",
+        "Swiss"
+      ],
+      "source_effects": [
+        "Micro-interactions"
+      ],
+      "sha1": "5e184f3af0d02efc7b9b74ad5becc6fec825daf2"
+    },
+    {
+      "fingerprint_id": "tf-119",
+      "source_slug": "holographic-trading-card-showcase",
+      "source_category": "E-commerce & Product Pages",
+      "source_styles": [
+        "Playful",
+        "Dark",
+        "Luxury"
+      ],
+      "source_effects": [
+        "Cursor Effects",
+        "3D / WebGL",
+        "Micro-interactions"
+      ],
+      "sha1": "fc220921515d24fc19c054b298fa120a17166193"
+    },
+    {
+      "fingerprint_id": "tf-120",
+      "source_slug": "home-energy-dashboard",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Minimal",
+        "Dark"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "59894e5a0fc06231c01ed78473849b84a09d9d6e"
+    },
+    {
+      "fingerprint_id": "tf-121",
+      "source_slug": "home-services-quote-landing-page",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Swiss"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "a9ed39eef1ed14d46c3fb374ba52cfe5b4840f87"
+    },
+    {
+      "fingerprint_id": "tf-122",
+      "source_slug": "hospital-website",
+      "source_category": "More Landing Pages",
+      "source_styles": [
+        "Minimal",
+        "Clean",
+        "Modern"
+      ],
+      "source_effects": [
+        "Micro-interactions"
+      ],
+      "sha1": "f290b4ddf3644776ebc67664152e15e5bbe35b38"
+    },
+    {
+      "fingerprint_id": "tf-123",
+      "source_slug": "hot-air-balloon-rides-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Aurora",
+        "Minimal"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "85b1427fedfe0c3d3499d55bb4dbc37bfbec7a6d"
+    },
+    {
+      "fingerprint_id": "tf-124",
+      "source_slug": "how-a-mechanical-watch-works",
+      "source_category": "Interactive Explainers & Slides",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "3D / WebGL",
+        "Micro-interactions"
+      ],
+      "sha1": "647eca785eef3988783f5eaf1297c21e032a481c"
+    },
+    {
+      "fingerprint_id": "tf-125",
+      "source_slug": "how-large-language-models-work",
+      "source_category": "Interactive Explainers & Slides",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "2606117d38d3dae2d6cab64371b254914ebd7758"
+    },
+    {
+      "fingerprint_id": "tf-126",
+      "source_slug": "how-the-human-heart-works",
+      "source_category": "Interactive Explainers & Slides",
+      "source_styles": [
+        "Editorial",
+        "Dark"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "b2d53be2f1d35a3741920b7b85d746dcadcf758c"
+    },
+    {
+      "fingerprint_id": "tf-127",
+      "source_slug": "how-the-internet-works-explainer",
+      "source_category": "Interactive Explainers & Slides",
+      "source_styles": [
+        "Editorial",
+        "Dark"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "e4ce14b66bdab07dc006bc5d5efe86ac4b21f561"
+    },
+    {
+      "fingerprint_id": "tf-128",
+      "source_slug": "hvac-heating-and-cooling-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Duotone",
+        "Bold"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "6699dd8c3e2d3fcc2780e66de752cac51fdd2549"
+    },
+    {
+      "fingerprint_id": "tf-129",
+      "source_slug": "independent-bookstore-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Retro",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "b9662b2c6c958474496d3d10f455ee68884741e1"
+    },
+    {
+      "fingerprint_id": "tf-130",
+      "source_slug": "independent-pharmacy-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Playful",
+        "Minimal"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "3632103da532d595e1e7a7405f7a887686edb7ae"
+    },
+    {
+      "fingerprint_id": "tf-131",
+      "source_slug": "indie-game-launch-page",
+      "source_category": "Games, 3D & Interactive Toys",
+      "source_styles": [
+        "Dark",
+        "Hand-drawn"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Parallax",
+        "Micro-interactions"
+      ],
+      "sha1": "537e11aaf79ca2bfad2b6e4d644c6691867245e0"
+    },
+    {
+      "fingerprint_id": "tf-132",
+      "source_slug": "indie-record-label-website",
+      "source_category": "E-commerce & Product Pages",
+      "source_styles": [
+        "Retro",
+        "Brutalist"
+      ],
+      "source_effects": [
+        "Marquee",
+        "Generative / Canvas",
+        "Micro-interactions"
+      ],
+      "sha1": "3f37f262de018a7d591df193abc9d5cbaeaac439"
+    },
+    {
+      "fingerprint_id": "tf-133",
+      "source_slug": "industrial-manufacturing-company-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Minimal",
+        "Industrial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "306e449be0b494bfe2103ca1f41a9472c5805107"
+    },
+    {
+      "fingerprint_id": "tf-134",
+      "source_slug": "industrial-robotics-company-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Minimal",
+        "Swiss"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "c8e44f125428aa17026209ce8ab7ad8b882368b9"
+    },
+    {
+      "fingerprint_id": "tf-135",
+      "source_slug": "infinite-canvas-moodboard",
+      "source_category": "Games, 3D & Interactive Toys",
+      "source_styles": [
+        "Playful"
+      ],
+      "source_effects": [
+        "Drag & Physics",
+        "Micro-interactions"
+      ],
+      "sha1": "565c7b749caca4574308e9985ea8612b5b68b785"
+    },
+    {
+      "fingerprint_id": "tf-136",
+      "source_slug": "ink-wash-mountain-adventure",
+      "source_category": "Games, 3D & Interactive Toys",
+      "source_styles": [
+        "Minimal",
+        "Dark",
+        "Hand-drawn"
+      ],
+      "source_effects": [
+        "Generative / Canvas",
+        "3D / WebGL",
+        "Micro-interactions"
+      ],
+      "sha1": "199dbb87dcbb374fcf1d453a1c301323d0179601"
+    },
+    {
+      "fingerprint_id": "tf-137",
+      "source_slug": "insurance-agency-quote-website",
+      "source_category": "Portfolios, Studios & Blogs",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "3c64835b9d9a33c0cb0151fc006a59b23548fc28"
+    },
+    {
+      "fingerprint_id": "tf-138",
+      "source_slug": "interactive-3d-globe-travel-journal",
+      "source_category": "Portfolios, Studios & Blogs",
+      "source_styles": [
+        "Editorial",
+        "Dark"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "3D / WebGL",
+        "Micro-interactions"
+      ],
+      "sha1": "64dc306dac23e99efa85f75dbb3208d368bb4450"
+    },
+    {
+      "fingerprint_id": "tf-139",
+      "source_slug": "interactive-3d-stream-diorama",
+      "source_category": "Games, 3D & Interactive Toys",
+      "source_styles": [
+        "Minimal",
+        "Glass"
+      ],
+      "source_effects": [
+        "Drag & Physics",
+        "3D / WebGL",
+        "Micro-interactions"
+      ],
+      "sha1": "7157c8f1563f2658fbb99eabc94da23d076cd5cb"
+    },
+    {
+      "fingerprint_id": "tf-140",
+      "source_slug": "interactive-apartment-floor-plan-tour",
+      "source_category": "Interactive Explainers & Slides",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Drag & Physics",
+        "3D / WebGL",
+        "Micro-interactions"
+      ],
+      "sha1": "2f31021643302ab37e515ddc1abe89536e1ecc2f"
+    },
+    {
+      "fingerprint_id": "tf-141",
+      "source_slug": "interactive-lesson-slides",
+      "source_category": "Interactive Explainers & Slides",
+      "source_styles": [
+        "Playful",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Drag & Physics",
+        "Page Transitions",
+        "Micro-interactions"
+      ],
+      "sha1": "18e64a8bdb636c709bd5067cda78e73a64352493"
+    },
+    {
+      "fingerprint_id": "tf-142",
+      "source_slug": "interactive-product-tour-page",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Minimal",
+        "Editorial",
+        "Dark"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "fc85ec7da4d9e86da85383ab4ce28a1f09535c66"
+    },
+    {
+      "fingerprint_id": "tf-143",
+      "source_slug": "interactive-science-explainer",
+      "source_category": "Interactive Explainers & Slides",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Drag & Physics",
+        "Micro-interactions"
+      ],
+      "sha1": "bf74d08d2fc1d7577d5e7382a5e0d37a67357ad9"
+    },
+    {
+      "fingerprint_id": "tf-144",
+      "source_slug": "interactive-synth-web-toy",
+      "source_category": "Games, 3D & Interactive Toys",
+      "source_styles": [
+        "Playful",
+        "Dark"
+      ],
+      "source_effects": [
+        "Drag & Physics",
+        "Web Audio",
+        "Micro-interactions"
+      ],
+      "sha1": "6de7dd74fb504dddd240a0265320ae5495174e25"
+    },
+    {
+      "fingerprint_id": "tf-145",
+      "source_slug": "interior-design-studio-website",
+      "source_category": "Portfolios, Studios & Blogs",
+      "source_styles": [
+        "Editorial",
+        "Luxury"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Drag & Physics",
+        "Micro-interactions"
+      ],
+      "sha1": "5d244e9761e44c8708febb6b3087a8611dbe286e"
+    },
+    {
+      "fingerprint_id": "tf-146",
+      "source_slug": "invoice-generator-tool",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Minimal",
+        "Swiss",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Micro-interactions"
+      ],
+      "sha1": "62759a12e44687ba85f05c5d57d4b220b44e2349"
+    },
+    {
+      "fingerprint_id": "tf-147",
+      "source_slug": "island-postal-route-game",
+      "source_category": "Games, 3D & Interactive Toys",
+      "source_styles": [
+        "Playful",
+        "Hand-drawn"
+      ],
+      "source_effects": [
+        "3D / WebGL",
+        "Micro-interactions"
+      ],
+      "sha1": "41868fa2c76050eae86b30f4a9b913585e926786"
+    },
+    {
+      "fingerprint_id": "tf-148",
+      "source_slug": "isometric-3d-room-portfolio",
+      "source_category": "Portfolios, Studios & Blogs",
+      "source_styles": [
+        "Playful",
+        "Isometric"
+      ],
+      "source_effects": [
+        "3D / WebGL",
+        "Micro-interactions"
+      ],
+      "sha1": "f21b2f2650889e676cefe3a7f0704fb8366f6e27"
+    },
+    {
+      "fingerprint_id": "tf-149",
+      "source_slug": "jelly-squish-physics-toy",
+      "source_category": "Games, 3D & Interactive Toys",
+      "source_styles": [
+        "Playful",
+        "Minimal"
+      ],
+      "source_effects": [
+        "Drag & Physics",
+        "3D / WebGL",
+        "Micro-interactions"
+      ],
+      "sha1": "d87b05424a5c6b7cc6df7e8909eaebf0d2be19a6"
+    },
+    {
+      "fingerprint_id": "tf-150",
+      "source_slug": "jet-engine-interactive-explainer",
+      "source_category": "Interactive Explainers & Slides",
+      "source_styles": [
+        "Swiss",
+        "Dark"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "3D / WebGL",
+        "Micro-interactions"
+      ],
+      "sha1": "17dbfabd082e9015afd6ee8fc63c28fcda7e8209"
+    },
+    {
+      "fingerprint_id": "tf-151",
+      "source_slug": "jewelry-online-store",
+      "source_category": "E-commerce & Product Pages",
+      "source_styles": [
+        "Minimal",
+        "Editorial",
+        "Luxury"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "05192c08f661a16f3ac24771338c43ccd8d18742"
+    },
+    {
+      "fingerprint_id": "tf-152",
+      "source_slug": "job-board-website",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "51ce21f1002c32001ed80ea05db76c7df23b23af"
+    },
+    {
+      "fingerprint_id": "tf-153",
+      "source_slug": "kanban-project-board-app",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Playful",
+        "Minimal"
+      ],
+      "source_effects": [
+        "Drag & Physics",
+        "Micro-interactions"
+      ],
+      "sha1": "bcb9c13365584c074ae60cab2801a185478a864b"
+    },
+    {
+      "fingerprint_id": "tf-154",
+      "source_slug": "kids-learning-app-landing-page",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Playful"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "d877f96ea798397b1e5ec660a2a3972e0897f32a"
+    },
+    {
+      "fingerprint_id": "tf-155",
+      "source_slug": "kinetic-typography-portfolio",
+      "source_category": "Portfolios, Studios & Blogs",
+      "source_styles": [
+        "Editorial",
+        "Dark"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Text Animation",
+        "Cursor Effects"
+      ],
+      "sha1": "215200e75dd5a18e058715c669374e252325a8fc"
+    },
+    {
+      "fingerprint_id": "tf-156",
+      "source_slug": "koi-pond-web-toy",
+      "source_category": "Games, 3D & Interactive Toys",
+      "source_styles": [
+        "Minimal",
+        "Dark"
+      ],
+      "source_effects": [
+        "Generative / Canvas",
+        "Drag & Physics",
+        "Micro-interactions"
+      ],
+      "sha1": "07757e4740386245f8b727d0259d490dafcb3e74"
+    },
+    {
+      "fingerprint_id": "tf-157",
+      "source_slug": "landscaping-and-lawn-care-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Earthy"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "9855d03bfbfd39bd3ce2b0fdd3951f9a26609e98"
+    },
+    {
+      "fingerprint_id": "tf-158",
+      "source_slug": "language-school-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Playful",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "ff176cba14d7b5d1dbfc6cd14df7aebc40f1dac3"
+    },
+    {
+      "fingerprint_id": "tf-159",
+      "source_slug": "lifestyle-notes-community",
+      "source_category": "Events & Communities",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Drag & Physics",
+        "Page Transitions",
+        "Micro-interactions"
+      ],
+      "sha1": "2f7977293ca0551a81440f03730ddc1fb6da9312"
+    },
+    {
+      "fingerprint_id": "tf-160",
+      "source_slug": "light-beam-lens-puzzle-game",
+      "source_category": "Games, 3D & Interactive Toys",
+      "source_styles": [
+        "Aurora",
+        "Glass",
+        "Dark"
+      ],
+      "source_effects": [
+        "Generative / Canvas",
+        "3D / WebGL",
+        "Micro-interactions"
+      ],
+      "sha1": "25d16855e19cca8436d377e91ca86fd5c50d1326"
+    },
+    {
+      "fingerprint_id": "tf-161",
+      "source_slug": "link-in-bio-page",
+      "source_category": "Portfolios, Studios & Blogs",
+      "source_styles": [
+        "Playful",
+        "Minimal"
+      ],
+      "source_effects": [
+        "Micro-interactions"
+      ],
+      "sha1": "1edaa71db1a712b401c3b7e69527ecccf66e3c4e"
+    },
+    {
+      "fingerprint_id": "tf-162",
+      "source_slug": "liquid-glass-product-page",
+      "source_category": "E-commerce & Product Pages",
+      "source_styles": [
+        "Minimal",
+        "Glass",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Cursor Effects",
+        "Micro-interactions"
+      ],
+      "sha1": "92393f52f9b92b3fbcc9b5754000cf92171b9109"
+    },
+    {
+      "fingerprint_id": "tf-163",
+      "source_slug": "live-shopping-stream-page",
+      "source_category": "Games, 3D & Interactive Toys",
+      "source_styles": [
+        "Playful",
+        "Editorial",
+        "Dark"
+      ],
+      "source_effects": [
+        "Parallax",
+        "Micro-interactions"
+      ],
+      "sha1": "c279fd7e0dbae7fa70b8658723d1ed18e53a69ea"
+    },
+    {
+      "fingerprint_id": "tf-164",
+      "source_slug": "lo-fi-room-ambience-mixer",
+      "source_category": "Games, 3D & Interactive Toys",
+      "source_styles": [
+        "Retro",
+        "Playful",
+        "Hand-drawn"
+      ],
+      "source_effects": [
+        "Micro-interactions"
+      ],
+      "sha1": "24361204c1e14e2118b9f293333d11c888e315b4"
+    },
+    {
+      "fingerprint_id": "tf-165",
+      "source_slug": "logistics-and-freight-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Dark",
+        "Brutalist"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Marquee",
+        "Micro-interactions"
+      ],
+      "sha1": "89fc537b3b24c507d6e2694ecaf4afde9f6c8d89"
+    },
+    {
+      "fingerprint_id": "tf-166",
+      "source_slug": "luxury-watch-brand-website",
+      "source_category": "Landing Pages & Product Launches",
+      "source_styles": [
+        "Minimal",
+        "Dark",
+        "Luxury"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Parallax",
+        "Micro-interactions"
+      ],
+      "sha1": "212bfdaef990b35a377c53b3e46e5d9865d60ab0"
+    },
+    {
+      "fingerprint_id": "tf-167",
+      "source_slug": "management-consulting-firm-website",
+      "source_category": "Portfolios, Studios & Blogs",
+      "source_styles": [
+        "Swiss",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "1a5faedec697c17119679683808e0ff43ff806bb"
+    },
+    {
+      "fingerprint_id": "tf-168",
+      "source_slug": "marketplace-shopping-app",
+      "source_category": "E-commerce & Product Pages",
+      "source_styles": [
+        "Playful",
+        "Bento Grid"
+      ],
+      "source_effects": [
+        "Page Transitions",
+        "Micro-interactions"
+      ],
+      "sha1": "65e8d076198bf105c979b5172f4ad9139a79b540"
+    },
+    {
+      "fingerprint_id": "tf-169",
+      "source_slug": "mars-colony-builder-game",
+      "source_category": "Games, 3D & Interactive Toys",
+      "source_styles": [
+        "Glass",
+        "Dark"
+      ],
+      "source_effects": [
+        "Micro-interactions"
+      ],
+      "sha1": "5ed323cea503cd9fc085d05da990d707238844a3"
+    },
+    {
+      "fingerprint_id": "tf-170",
+      "source_slug": "martial-arts-dojo-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Dark",
+        "Bold"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "3fc9cff5fdb53cd5f9f5b15db64fa51099932cad"
+    },
+    {
+      "fingerprint_id": "tf-171",
+      "source_slug": "meal-kit-subscription-landing-page",
+      "source_category": "Landing Pages & Product Launches",
+      "source_styles": [
+        "Playful",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "48d22e47a0c8c29a6c5db07dc1eb9519b098f735"
+    },
+    {
+      "fingerprint_id": "tf-172",
+      "source_slug": "meditation-app-landing-page",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Aurora",
+        "Minimal"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "21651a6f8cabf25f282b46320bd27ec83f3e5d8c"
+    },
+    {
+      "fingerprint_id": "tf-173",
+      "source_slug": "meeting-scheduler-booking-page",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Minimal"
+      ],
+      "source_effects": [
+        "Page Transitions",
+        "Micro-interactions"
+      ],
+      "sha1": "a80a9e03968fda1aeaa7237a55075683744a6b2f"
+    },
+    {
+      "fingerprint_id": "tf-174",
+      "source_slug": "minimal-developer-portfolio",
+      "source_category": "Portfolios, Studios & Blogs",
+      "source_styles": [
+        "Minimal",
+        "Terminal"
+      ],
+      "source_effects": [
+        "Micro-interactions"
+      ],
+      "sha1": "a7efa962de997b7fd8868e9616b5f9b3900af1dc"
+    },
+    {
+      "fingerprint_id": "tf-175",
+      "source_slug": "mortgage-broker-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "247cf83e122911ce089ccd66ba23920c80e3677c"
+    },
+    {
+      "fingerprint_id": "tf-176",
+      "source_slug": "movie-promo-website",
+      "source_category": "More Landing Pages",
+      "source_styles": [
+        "Editorial",
+        "Dark",
+        "Cinematic"
+      ],
+      "source_effects": [
+        "Parallax",
+        "Audio",
+        "Micro-interactions"
+      ],
+      "sha1": "aebd2cfd4d117bba8e9d8d71e8e5762f1c92fe65"
+    },
+    {
+      "fingerprint_id": "tf-177",
+      "source_slug": "movie-rating-community",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Retro",
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Page Transitions",
+        "Micro-interactions"
+      ],
+      "sha1": "28c478aec732218688d6b6baa48ab77ff2e3fd06"
+    },
+    {
+      "fingerprint_id": "tf-178",
+      "source_slug": "movie-theater-showtimes-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Retro",
+        "Dark"
+      ],
+      "source_effects": [
+        "Marquee",
+        "Micro-interactions"
+      ],
+      "sha1": "119b5cc85ad56ba92ff97a0f4b92356fa09499f3"
+    },
+    {
+      "fingerprint_id": "tf-179",
+      "source_slug": "moving-company-quote-page",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "bf9023bbcbb8b386c1f0ebbae8def6b1d45eb437"
+    },
+    {
+      "fingerprint_id": "tf-180",
+      "source_slug": "museum-exhibition-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Drag & Physics",
+        "Micro-interactions"
+      ],
+      "sha1": "ffd216b14dfe29246a6466b21ec919f59f556387"
+    },
+    {
+      "fingerprint_id": "tf-181",
+      "source_slug": "music-audio-visualizer",
+      "source_category": "Games, 3D & Interactive Toys",
+      "source_styles": [
+        "Aurora",
+        "Minimal",
+        "Dark"
+      ],
+      "source_effects": [
+        "Generative / Canvas",
+        "3D / WebGL",
+        "Micro-interactions"
+      ],
+      "sha1": "645158b6c56d12f4bdc771d5bec3ca971c29b31a"
+    },
+    {
+      "fingerprint_id": "tf-182",
+      "source_slug": "music-festival-website",
+      "source_category": "Events & Communities",
+      "source_styles": [
+        "Playful",
+        "Dark"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Marquee",
+        "Generative / Canvas"
+      ],
+      "sha1": "7c6c7166818c3030cfb5a31d5c3d1d99e506e198"
+    },
+    {
+      "fingerprint_id": "tf-183",
+      "source_slug": "music-lessons-school-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "ae11016a80b33cadd15e88f3fc1713bee3bcfdd0"
+    },
+    {
+      "fingerprint_id": "tf-184",
+      "source_slug": "music-streaming-app-with-lyrics",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Editorial",
+        "Dark"
+      ],
+      "source_effects": [
+        "Text Animation",
+        "Page Transitions",
+        "Micro-interactions"
+      ],
+      "sha1": "4940d4e3ec31c7ba108740cf63f2fafaeba874d7"
+    },
+    {
+      "fingerprint_id": "tf-185",
+      "source_slug": "music-theory-interactive-lesson",
+      "source_category": "Interactive Explainers & Slides",
+      "source_styles": [
+        "Playful",
+        "Dark"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Drag & Physics",
+        "Micro-interactions"
+      ],
+      "sha1": "e7c52e180e9ce23ecdfbec3627cd491625ce987d"
+    },
+    {
+      "fingerprint_id": "tf-186",
+      "source_slug": "musician-website",
+      "source_category": "Portfolios, Studios & Blogs",
+      "source_styles": [
+        "Editorial",
+        "Dark"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "2f6db1dcf16a39807575c1fd07a05cf0ea9d2a0d"
+    },
+    {
+      "fingerprint_id": "tf-187",
+      "source_slug": "neo-brutalist-blog-and-portfolio",
+      "source_category": "Portfolios, Studios & Blogs",
+      "source_styles": [
+        "Playful",
+        "Brutalist"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Marquee",
+        "Micro-interactions"
+      ],
+      "sha1": "be2889591df53688125e7a6b0b61e045ea2c1603"
+    },
+    {
+      "fingerprint_id": "tf-188",
+      "source_slug": "neon-hovercar-city-runner",
+      "source_category": "Games, 3D & Interactive Toys",
+      "source_styles": [
+        "Dark"
+      ],
+      "source_effects": [
+        "3D / WebGL",
+        "Micro-interactions"
+      ],
+      "sha1": "6c6a3f6b2e211b1bf898c2342b793bda69fa292e"
+    },
+    {
+      "fingerprint_id": "tf-189",
+      "source_slug": "neon-snake-3d-game",
+      "source_category": "Games, 3D & Interactive Toys",
+      "source_styles": [
+        "Glass",
+        "Dark"
+      ],
+      "source_effects": [
+        "3D / WebGL",
+        "Micro-interactions"
+      ],
+      "sha1": "4d9f388b7ae64395d23101e1adfa3c9ff19a5783"
+    },
+    {
+      "fingerprint_id": "tf-190",
+      "source_slug": "new-home-development-website",
+      "source_category": "E-commerce & Product Pages",
+      "source_styles": [
+        "Minimal",
+        "Editorial",
+        "Luxury"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "3D / WebGL",
+        "Micro-interactions"
+      ],
+      "sha1": "2e7735924c40f93d58966b11466821cdd56a23f8"
+    },
+    {
+      "fingerprint_id": "tf-191",
+      "source_slug": "news-magazine-homepage",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Swiss",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "e1fc46bea192bc582e7ee5ec77ab2fb81d4c5462"
+    },
+    {
+      "fingerprint_id": "tf-192",
+      "source_slug": "newsletter-landing-page",
+      "source_category": "Portfolios, Studios & Blogs",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "d3a3757d3f2b0a3505fae2961611d0e92b0fd793"
+    },
+    {
+      "fingerprint_id": "tf-193",
+      "source_slug": "night-market-food-festival",
+      "source_category": "Events & Communities",
+      "source_styles": [
+        "Playful",
+        "Dark"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "4dbfe1e84fe0087841d161dfd4af7278a3906fda"
+    },
+    {
+      "fingerprint_id": "tf-194",
+      "source_slug": "nonprofit-donation-page",
+      "source_category": "Landing Pages & Product Launches",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "8d1fb884baa7f2325bbb6c6ddf556b434b4cf74b"
+    },
+    {
+      "fingerprint_id": "tf-195",
+      "source_slug": "nutritionist-website-with-plate-builder",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Playful",
+        "Minimal"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "4b1b16819bd9320ebac2907f84143f5d51d0eb08"
+    },
+    {
+      "fingerprint_id": "tf-196",
+      "source_slug": "ocean-depth-scroll-explainer",
+      "source_category": "Interactive Explainers & Slides",
+      "source_styles": [
+        "Editorial",
+        "Dark"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Cursor Effects",
+        "Generative / Canvas"
+      ],
+      "sha1": "828ba3fddfad59df28120a31d3c6890471eaad57"
+    },
+    {
+      "fingerprint_id": "tf-197",
+      "source_slug": "online-code-playground",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Dark",
+        "Technical"
+      ],
+      "source_effects": [
+        "3D / WebGL",
+        "Micro-interactions"
+      ],
+      "sha1": "2ff1c413b26a96a016ec9e874dd8bf0fc2191c96"
+    },
+    {
+      "fingerprint_id": "tf-198",
+      "source_slug": "online-course-sales-page",
+      "source_category": "More Landing Pages",
+      "source_styles": [
+        "Playful",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "b812f461d53a14fefca8c199327bde65bbe0ae15"
+    },
+    {
+      "fingerprint_id": "tf-199",
+      "source_slug": "online-learning-platform",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Playful",
+        "Editorial",
+        "Clean"
+      ],
+      "source_effects": [
+        "Interactive Canvas",
+        "Micro-interactions"
+      ],
+      "sha1": "5b72ac3245f7162a0e52805601e91a5c1e7c9767"
+    },
+    {
+      "fingerprint_id": "tf-200",
+      "source_slug": "open-source-project-homepage",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Minimal",
+        "Terminal"
+      ],
+      "source_effects": [
+        "Micro-interactions"
+      ],
+      "sha1": "e6d2d04caa56c66cd0b3e3e8aea304b17ebe96fd"
+    },
+    {
+      "fingerprint_id": "tf-201",
+      "source_slug": "open-world-city-driving-game",
+      "source_category": "Games, 3D & Interactive Toys",
+      "source_styles": [
+        "Playful",
+        "Dark"
+      ],
+      "source_effects": [
+        "3D / WebGL",
+        "Micro-interactions"
+      ],
+      "sha1": "93042d1f3416639666b212b3c986f8765c94e74f"
+    },
+    {
+      "fingerprint_id": "tf-202",
+      "source_slug": "painter-portfolio-and-print-shop",
+      "source_category": "E-commerce & Product Pages",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "26db4dbcfd48af5a0288ab049315dd8f93609568"
+    },
+    {
+      "fingerprint_id": "tf-203",
+      "source_slug": "paper-lantern-festival-page",
+      "source_category": "Games, 3D & Interactive Toys",
+      "source_styles": [
+        "Playful",
+        "Editorial",
+        "Dark"
+      ],
+      "source_effects": [
+        "Generative / Canvas",
+        "Parallax",
+        "Micro-interactions"
+      ],
+      "sha1": "08288f8c62c51d944432e2181bcc71fcb9a4c28b"
+    },
+    {
+      "fingerprint_id": "tf-204",
+      "source_slug": "parametric-lamp-designer",
+      "source_category": "Games, 3D & Interactive Toys",
+      "source_styles": [
+        "Minimal",
+        "Dark"
+      ],
+      "source_effects": [
+        "Generative / Canvas",
+        "Drag & Physics",
+        "3D / WebGL"
+      ],
+      "sha1": "87dc009f49d582c21e0292fc1e41ee7388aa9e29"
+    },
+    {
+      "fingerprint_id": "tf-205",
+      "source_slug": "particle-morph-3d-landing-page",
+      "source_category": "More Landing Pages",
+      "source_styles": [
+        "Dark",
+        "Futuristic"
+      ],
+      "source_effects": [
+        "3D / WebGL",
+        "Particle Morph",
+        "Scroll 3d",
+        "Webgl Shaders"
+      ],
+      "sha1": "697761766bc4e68b9c2603e1e7f0c5f4f91e6314"
+    },
+    {
+      "fingerprint_id": "tf-206",
+      "source_slug": "pathfinding-algorithms-visualizer",
+      "source_category": "Interactive Explainers & Slides",
+      "source_styles": [
+        "Minimal",
+        "Editorial",
+        "Clean"
+      ],
+      "source_effects": [
+        "Interactive Canvas",
+        "Micro-interactions"
+      ],
+      "sha1": "7cb2e676830cb679f41332cfc62a20bee9953d3e"
+    },
+    {
+      "fingerprint_id": "tf-207",
+      "source_slug": "perfume-product-page",
+      "source_category": "Landing Pages & Product Launches",
+      "source_styles": [
+        "Aurora",
+        "Minimal",
+        "Luxury"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Parallax",
+        "Micro-interactions"
+      ],
+      "sha1": "8edddec18ac0c2d1cd530f03308e0c148ceb3d1c"
+    },
+    {
+      "fingerprint_id": "tf-208",
+      "source_slug": "personal-blog-website",
+      "source_category": "Portfolios, Studios & Blogs",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Page Transitions",
+        "Micro-interactions"
+      ],
+      "sha1": "bfb0ba605ae2e1a1ba463f9f48bbf8368076dbfc"
+    },
+    {
+      "fingerprint_id": "tf-209",
+      "source_slug": "personal-budget-dashboard",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Micro-interactions"
+      ],
+      "sha1": "19532f94322f2dc1934aee839e98a6ec02f54f17"
+    },
+    {
+      "fingerprint_id": "tf-210",
+      "source_slug": "personal-chef-service-website",
+      "source_category": "Restaurants, Hotels & Travel",
+      "source_styles": [
+        "Editorial",
+        "Dark",
+        "Luxury"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "28a9b49de54fa9947dc47463ec099c27e7a7e823"
+    },
+    {
+      "fingerprint_id": "tf-211",
+      "source_slug": "personal-resume-website",
+      "source_category": "Portfolios, Studios & Blogs",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "e891ee0a9cd96508d6a9f857fbae56ad3926b062"
+    },
+    {
+      "fingerprint_id": "tf-212",
+      "source_slug": "personality-quiz-funnel-page",
+      "source_category": "Games, 3D & Interactive Toys",
+      "source_styles": [
+        "Playful",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Page Transitions",
+        "Micro-interactions"
+      ],
+      "sha1": "09317ae92199370829b7a43b9f7503639f8da068"
+    },
+    {
+      "fingerprint_id": "tf-213",
+      "source_slug": "pest-control-service-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Playful",
+        "Minimal"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "ab6fab0a8cd5a894b7655a54947459569e607a27"
+    },
+    {
+      "fingerprint_id": "tf-214",
+      "source_slug": "pet-food-subscription-page",
+      "source_category": "More Landing Pages",
+      "source_styles": [
+        "Playful"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "57e1dc8f5fe89321aeb63903ab52f7dbf9a4332e"
+    },
+    {
+      "fingerprint_id": "tf-215",
+      "source_slug": "pet-grooming-and-boarding-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Playful"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "5beb62877d713806b345376c7cb9415d739cc3f9"
+    },
+    {
+      "fingerprint_id": "tf-216",
+      "source_slug": "physical-therapy-clinic-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "171ce14e6f17fdca2a41f97332ba4fdfa74f9582"
+    },
+    {
+      "fingerprint_id": "tf-217",
+      "source_slug": "physics-playground-landing-page",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Playful",
+        "Brutalist"
+      ],
+      "source_effects": [
+        "Marquee",
+        "Drag & Physics",
+        "Micro-interactions"
+      ],
+      "sha1": "78d7a20184810733c901b4126b2a059e5532476a"
+    },
+    {
+      "fingerprint_id": "tf-218",
+      "source_slug": "pizza-ordering-website",
+      "source_category": "E-commerce & Product Pages",
+      "source_styles": [
+        "Playful",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "8e46cc4acf2c323bdfaf9ba9ede6e884877040e3"
+    },
+    {
+      "fingerprint_id": "tf-219",
+      "source_slug": "plant-shop-website",
+      "source_category": "E-commerce & Product Pages",
+      "source_styles": [
+        "Playful",
+        "Minimal"
+      ],
+      "source_effects": [
+        "Micro-interactions"
+      ],
+      "sha1": "9640cec906506d048c309430881f6c482e584968"
+    },
+    {
+      "fingerprint_id": "tf-220",
+      "source_slug": "podcast-episode-companion-page",
+      "source_category": "Interactive Explainers & Slides",
+      "source_styles": [
+        "Editorial",
+        "Hand-drawn"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "c651b44c631d3024ebd77c408c01e56ed4356a47"
+    },
+    {
+      "fingerprint_id": "tf-221",
+      "source_slug": "podcast-show-website",
+      "source_category": "Portfolios, Studios & Blogs",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "ae7ecc72ef4cf70f958b565f017aea39f82ed747"
+    },
+    {
+      "fingerprint_id": "tf-222",
+      "source_slug": "preschool-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Playful",
+        "Minimal"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "69df743f10c0e7cec44d35e772ca89195c6dce9b"
+    },
+    {
+      "fingerprint_id": "tf-223",
+      "source_slug": "private-k-12-school-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "7dce46749e636a954464c8a276034c6df90badde"
+    },
+    {
+      "fingerprint_id": "tf-224",
+      "source_slug": "private-tutor-website",
+      "source_category": "Portfolios, Studios & Blogs",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "caaa47365a06013b9ff4c74fa0c5a041ae8807b3"
+    },
+    {
+      "fingerprint_id": "tf-225",
+      "source_slug": "product-changelog-page",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Minimal",
+        "Swiss"
+      ],
+      "source_effects": [
+        "Micro-interactions"
+      ],
+      "sha1": "6c2b4a7132a14e3fa180b72639b9ecb2ae6961a3"
+    },
+    {
+      "fingerprint_id": "tf-226",
+      "source_slug": "product-documentation-website",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Minimal",
+        "Editorial",
+        "Dark"
+      ],
+      "source_effects": [
+        "Page Transitions",
+        "Micro-interactions"
+      ],
+      "sha1": "1712eb7f4ae2b6a2c39e288764decd4c2e77f2d4"
+    },
+    {
+      "fingerprint_id": "tf-227",
+      "source_slug": "product-launch-keynote-slides",
+      "source_category": "Interactive Explainers & Slides",
+      "source_styles": [
+        "Minimal",
+        "Dark"
+      ],
+      "source_effects": [
+        "Text Animation",
+        "Page Transitions",
+        "Micro-interactions"
+      ],
+      "sha1": "3724e79f804a2121035d0f6e6960156c38fbe5c7"
+    },
+    {
+      "fingerprint_id": "tf-228",
+      "source_slug": "product-review-blog",
+      "source_category": "Portfolios, Studios & Blogs",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "56ce06c752e6c8b4a928cc1a65da653281365136"
+    },
+    {
+      "fingerprint_id": "tf-229",
+      "source_slug": "property-management-company-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "307eeaef00ca7e22920c1dc6987e7caa807ba7c1"
+    },
+    {
+      "fingerprint_id": "tf-230",
+      "source_slug": "q-a-community-website",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Page Transitions",
+        "Micro-interactions"
+      ],
+      "sha1": "1309f25e1db969a4d729bbbcbbd6d78c2bd38c63"
+    },
+    {
+      "fingerprint_id": "tf-231",
+      "source_slug": "quirky-gadget-product-launch-page",
+      "source_category": "Landing Pages & Product Launches",
+      "source_styles": [
+        "Playful",
+        "Memphis"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Drag & Physics",
+        "3D / WebGL"
+      ],
+      "sha1": "358c1dbd4ca3470f0091c7938e5438012a4d5913"
+    },
+    {
+      "fingerprint_id": "tf-232",
+      "source_slug": "racing-driver-personal-website",
+      "source_category": "Portfolios, Studios & Blogs",
+      "source_styles": [
+        "Editorial",
+        "Dark"
+      ],
+      "source_effects": [
+        "3D / WebGL",
+        "Scroll Scrub"
+      ],
+      "sha1": "532c64b2d0c46056ee47c568f532fc72bcabb8ee"
+    },
+    {
+      "fingerprint_id": "tf-233",
+      "source_slug": "recipe-blog-website",
+      "source_category": "Portfolios, Studios & Blogs",
+      "source_styles": [
+        "Editorial",
+        "Warm"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "7895ae49118943c900a1bb74b6afd09bb483fd14"
+    },
+    {
+      "fingerprint_id": "tf-234",
+      "source_slug": "restaurant-qr-menu-page",
+      "source_category": "Restaurants, Hotels & Travel",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "a2d16693515ba7b0ca9bd45e28cde67ebfadcc2d"
+    },
+    {
+      "fingerprint_id": "tf-235",
+      "source_slug": "resume-builder-web-app",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Drag & Physics",
+        "Micro-interactions"
+      ],
+      "sha1": "15152a30a2d63a9f6c50cb8f83d3b61255fb6d83"
+    },
+    {
+      "fingerprint_id": "tf-236",
+      "source_slug": "retro-desktop-os-portfolio",
+      "source_category": "Portfolios, Studios & Blogs",
+      "source_styles": [
+        "Retro OS",
+        "Playful",
+        "Pixel Art"
+      ],
+      "source_effects": [
+        "Text Animation",
+        "Drag & Physics",
+        "Micro-interactions"
+      ],
+      "sha1": "634749fdb3e4508cbe14756866561a5f22393c9d"
+    },
+    {
+      "fingerprint_id": "tf-237",
+      "source_slug": "retro-roller-rink-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Retro",
+        "Playful"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "3137b883933af0cf44766a65a6495f668d078428"
+    },
+    {
+      "fingerprint_id": "tf-238",
+      "source_slug": "risograph-indie-magazine-website",
+      "source_category": "Portfolios, Studios & Blogs",
+      "source_styles": [
+        "Retro",
+        "Playful",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Page Transitions",
+        "Micro-interactions"
+      ],
+      "sha1": "806548eef66b4d4fb1e21febdd6a0cd744680c87"
+    },
+    {
+      "fingerprint_id": "tf-239",
+      "source_slug": "rocket-launch-countdown-page",
+      "source_category": "Events & Communities",
+      "source_styles": [
+        "Dark"
+      ],
+      "source_effects": [
+        "Drag & Physics",
+        "3D / WebGL"
+      ],
+      "sha1": "c16e5e3cf4003339020012373a7182cffde873d6"
+    },
+    {
+      "fingerprint_id": "tf-240",
+      "source_slug": "roguelike-deckbuilder-card-game",
+      "source_category": "Games, 3D & Interactive Toys",
+      "source_styles": [
+        "Dark",
+        "Nautical",
+        "Tactical"
+      ],
+      "source_effects": [
+        "Card Animations",
+        "Interactive Map",
+        "Procedural Svg"
+      ],
+      "sha1": "9e39a5aef062a6fbd831186267f7524973df7b77"
+    },
+    {
+      "fingerprint_id": "tf-241",
+      "source_slug": "roofing-company-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Industrial",
+        "Bold"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "af4f0ba2002a00c37a61689c9fe49796b2d3cbd7"
+    },
+    {
+      "fingerprint_id": "tf-242",
+      "source_slug": "running-shoe-product-launch-page",
+      "source_category": "E-commerce & Product Pages",
+      "source_styles": [
+        "Playful",
+        "Brutalist"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Drag & Physics",
+        "3D / WebGL"
+      ],
+      "sha1": "2193132761f268e669a3e4699adb0762a3250c16"
+    },
+    {
+      "fingerprint_id": "tf-243",
+      "source_slug": "saas-app-dashboard-starter",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Minimal",
+        "Dark"
+      ],
+      "source_effects": [
+        "Page Transitions",
+        "Micro-interactions"
+      ],
+      "sha1": "ca2c29bc4d7cabfda4839b028832560b687e0654"
+    },
+    {
+      "fingerprint_id": "tf-244",
+      "source_slug": "saas-pricing-page",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Minimal",
+        "Swiss"
+      ],
+      "source_effects": [
+        "Micro-interactions"
+      ],
+      "sha1": "d2699159e3cb4577a63c9e804116d73000336192"
+    },
+    {
+      "fingerprint_id": "tf-245",
+      "source_slug": "safari-lodge-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Editorial",
+        "Dark",
+        "Luxury"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Parallax",
+        "Micro-interactions"
+      ],
+      "sha1": "cd714f5516ef2aa72fe00ac2c0f36e5ba816eac6"
+    },
+    {
+      "fingerprint_id": "tf-246",
+      "source_slug": "sales-crm-dashboard",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Minimal"
+      ],
+      "source_effects": [
+        "Drag & Physics",
+        "Micro-interactions"
+      ],
+      "sha1": "9e2c9aa778296c455656cb3e09cfb1082f8069c0"
+    },
+    {
+      "fingerprint_id": "tf-247",
+      "source_slug": "sci-fi-arena-wave-survival-game",
+      "source_category": "Games, 3D & Interactive Toys",
+      "source_styles": [
+        "Dark"
+      ],
+      "source_effects": [
+        "3D / WebGL",
+        "Micro-interactions"
+      ],
+      "sha1": "a7919e1b843bab86e368c24a146a3a2bbf08d003"
+    },
+    {
+      "fingerprint_id": "tf-248",
+      "source_slug": "sea-salt-brand-website",
+      "source_category": "E-commerce & Product Pages",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Cursor Effects",
+        "3D / WebGL"
+      ],
+      "sha1": "1edbed37a5df95e54c8f42117a79275693b11ec4"
+    },
+    {
+      "fingerprint_id": "tf-249",
+      "source_slug": "self-storage-facility-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Playful",
+        "Bold"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "2793cf1b41a4e097f097f26a4140666018d31ac8"
+    },
+    {
+      "fingerprint_id": "tf-250",
+      "source_slug": "senior-living-community-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "4481366e085e166fc27e68e883024f4c812a9c6e"
+    },
+    {
+      "fingerprint_id": "tf-251",
+      "source_slug": "service-status-page",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Minimal",
+        "Swiss"
+      ],
+      "source_effects": [
+        "Micro-interactions"
+      ],
+      "sha1": "5b5acf47dd2256ed4df42cb66f0a8ce638e36690"
+    },
+    {
+      "fingerprint_id": "tf-252",
+      "source_slug": "short-video-feed-app",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Editorial",
+        "Dark"
+      ],
+      "source_effects": [
+        "Parallax",
+        "Page Transitions",
+        "Micro-interactions"
+      ],
+      "sha1": "9308c8a5a40f4a1a8a4c7558752ae400bcdbfc28"
+    },
+    {
+      "fingerprint_id": "tf-253",
+      "source_slug": "single-property-listing-page",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Minimal",
+        "Editorial",
+        "Luxury"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "c18233992d254ca3efcc8c6aa9dd9dbc48c9f3e0"
+    },
+    {
+      "fingerprint_id": "tf-254",
+      "source_slug": "ski-resort-website",
+      "source_category": "Restaurants, Hotels & Travel",
+      "source_styles": [
+        "Editorial",
+        "Luxury"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "b4d46b2e6972672f69c9fe16f189d0a9d0e5ef52"
+    },
+    {
+      "fingerprint_id": "tf-255",
+      "source_slug": "skincare-brand-shop",
+      "source_category": "E-commerce & Product Pages",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "407c44d4c9f0a3b9cf8066364e168c2f2269e6c5"
+    },
+    {
+      "fingerprint_id": "tf-256",
+      "source_slug": "smart-home-product-landing-page",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Playful",
+        "Minimal"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "09f241365f7d2b0bed2df7ce7d308a274efd1746"
+    },
+    {
+      "fingerprint_id": "tf-257",
+      "source_slug": "snow-globe-toy",
+      "source_category": "Games, 3D & Interactive Toys",
+      "source_styles": [
+        "Playful",
+        "Minimal",
+        "Glass"
+      ],
+      "source_effects": [
+        "Generative / Canvas",
+        "Drag & Physics",
+        "3D / WebGL"
+      ],
+      "sha1": "173d44fec524c7c26dbd3172e60e6cbc07fe77e1"
+    },
+    {
+      "fingerprint_id": "tf-258",
+      "source_slug": "social-media-content-calendar",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Playful",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Drag & Physics",
+        "Micro-interactions"
+      ],
+      "sha1": "09f39aba6b4c66d608637974edd521bc25d7df89"
+    },
+    {
+      "fingerprint_id": "tf-259",
+      "source_slug": "solar-installer-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "5878e1f6d052002653b02104cca7a7f5557775e8"
+    },
+    {
+      "fingerprint_id": "tf-260",
+      "source_slug": "solar-system-3d-explainer",
+      "source_category": "Interactive Explainers & Slides",
+      "source_styles": [
+        "Minimal",
+        "Dark"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "3D / WebGL",
+        "Micro-interactions"
+      ],
+      "sha1": "db02489907d0d92c44369997bc91c13f819e0b1b"
+    },
+    {
+      "fingerprint_id": "tf-261",
+      "source_slug": "sorting-algorithms-visualizer",
+      "source_category": "Games, 3D & Interactive Toys",
+      "source_styles": [
+        "Minimal",
+        "Dark"
+      ],
+      "source_effects": [
+        "Micro-interactions"
+      ],
+      "sha1": "a1aeb82a6e22423309171fcf540b9b6272c5d6de"
+    },
+    {
+      "fingerprint_id": "tf-262",
+      "source_slug": "spa-and-massage-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Minimal",
+        "Editorial",
+        "Luxury"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "5c106b7e2f125685f63161391014cb7e1b0f11a6"
+    },
+    {
+      "fingerprint_id": "tf-263",
+      "source_slug": "space-dogfight-arcade-game",
+      "source_category": "Games, 3D & Interactive Toys",
+      "source_styles": [
+        "Minimal",
+        "Glass",
+        "Dark"
+      ],
+      "source_effects": [
+        "3D / WebGL",
+        "Micro-interactions"
+      ],
+      "sha1": "b32a32d0241464475d4d2f0dd5400bc889ee9f6b"
+    },
+    {
+      "fingerprint_id": "tf-264",
+      "source_slug": "space-tech-startup-website",
+      "source_category": "Landing Pages & Product Launches",
+      "source_styles": [
+        "Minimal",
+        "Dark"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Parallax",
+        "Micro-interactions"
+      ],
+      "sha1": "e6c03ddd09589b6b3ac2ee89bd8d768c8dbd98ec"
+    },
+    {
+      "fingerprint_id": "tf-265",
+      "source_slug": "spend-a-billion-dollars-game",
+      "source_category": "Games, 3D & Interactive Toys",
+      "source_styles": [
+        "Playful",
+        "Editorial",
+        "Colorful"
+      ],
+      "source_effects": [
+        "Number Counter",
+        "Canvas Export",
+        "Interactive Scale"
+      ],
+      "sha1": "c74e2b2569280177280dbd576ac123f88cc245f6"
+    },
+    {
+      "fingerprint_id": "tf-266",
+      "source_slug": "spinning-hexagon-physics-toy",
+      "source_category": "Games, 3D & Interactive Toys",
+      "source_styles": [
+        "Playful",
+        "Dark"
+      ],
+      "source_effects": [
+        "Generative / Canvas",
+        "Micro-interactions"
+      ],
+      "sha1": "808abb9ac06f05b79461bc62deb037ff061c938b"
+    },
+    {
+      "fingerprint_id": "tf-267",
+      "source_slug": "startup-pitch-deck-website",
+      "source_category": "Interactive Explainers & Slides",
+      "source_styles": [
+        "Minimal",
+        "Editorial",
+        "Dark"
+      ],
+      "source_effects": [
+        "Page Transitions",
+        "Micro-interactions"
+      ],
+      "sha1": "c3a7d917abc41f2a041ad3635490b85dbbf83d44"
+    },
+    {
+      "fingerprint_id": "tf-268",
+      "source_slug": "startup-waitlist-landing-page",
+      "source_category": "Landing Pages & Product Launches",
+      "source_styles": [
+        "Minimal",
+        "Dark",
+        "Brutalist"
+      ],
+      "source_effects": [
+        "Generative / Canvas",
+        "Micro-interactions"
+      ],
+      "sha1": "7dcacd38aabe1c6c76facd5f7d4bdcc14f4dff4d"
+    },
+    {
+      "fingerprint_id": "tf-269",
+      "source_slug": "sticker-shop-website",
+      "source_category": "E-commerce & Product Pages",
+      "source_styles": [
+        "Playful",
+        "Brutalist"
+      ],
+      "source_effects": [
+        "Drag & Physics",
+        "Micro-interactions"
+      ],
+      "sha1": "5e0c89ff2ae0073ffd8020b16ffa1c4193d1e134"
+    },
+    {
+      "fingerprint_id": "tf-270",
+      "source_slug": "summer-camp-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Playful",
+        "Hand-drawn"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Parallax",
+        "Micro-interactions"
+      ],
+      "sha1": "20d31b3d364db3ced77be98457112d67e59c2273"
+    },
+    {
+      "fingerprint_id": "tf-271",
+      "source_slug": "surf-school-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Retro",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Parallax",
+        "Micro-interactions"
+      ],
+      "sha1": "3bfec3213b148f03e2a6e3917a6ba1ecbc7e372c"
+    },
+    {
+      "fingerprint_id": "tf-272",
+      "source_slug": "sushi-omakase-restaurant-website",
+      "source_category": "Restaurants, Hotels & Travel",
+      "source_styles": [
+        "Editorial",
+        "Dark",
+        "Luxury"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Parallax",
+        "Micro-interactions"
+      ],
+      "sha1": "fc3de23808bef56212109abf5b38fa71062f6390"
+    },
+    {
+      "fingerprint_id": "tf-273",
+      "source_slug": "swiss-design-agency-portfolio",
+      "source_category": "Portfolios, Studios & Blogs",
+      "source_styles": [
+        "Minimal",
+        "Swiss"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Text Animation",
+        "Page Transitions"
+      ],
+      "sha1": "3f3b3ac7746293170eef0bd3078a9a50dbc41871"
+    },
+    {
+      "fingerprint_id": "tf-274",
+      "source_slug": "tattoo-studio-website",
+      "source_category": "Portfolios, Studios & Blogs",
+      "source_styles": [
+        "Editorial",
+        "Dark",
+        "Luxury"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Page Transitions",
+        "Micro-interactions"
+      ],
+      "sha1": "abeda8edc59ab1135ddaa0403e3a1777de9abff6"
+    },
+    {
+      "fingerprint_id": "tf-275",
+      "source_slug": "tea-shop-website",
+      "source_category": "E-commerce & Product Pages",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Micro-interactions"
+      ],
+      "sha1": "ba903b3706a973969d65ab5bfec6b63f5dd5b290"
+    },
+    {
+      "fingerprint_id": "tf-276",
+      "source_slug": "team-chat-app-interface",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Minimal",
+        "Dark"
+      ],
+      "source_effects": [
+        "Micro-interactions"
+      ],
+      "sha1": "009db9f6e00e3c048fe2038ac39fcb7314bede75"
+    },
+    {
+      "fingerprint_id": "tf-277",
+      "source_slug": "team-wiki-workspace-app",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Minimal",
+        "Editorial",
+        "Dark"
+      ],
+      "source_effects": [
+        "Drag & Physics",
+        "Micro-interactions"
+      ],
+      "sha1": "b055fd897bfc0832ed8eafb45176a3a76eb3f2c7"
+    },
+    {
+      "fingerprint_id": "tf-278",
+      "source_slug": "techno-club-night-event-page",
+      "source_category": "Events & Communities",
+      "source_styles": [
+        "Retro",
+        "Dark",
+        "Brutalist"
+      ],
+      "source_effects": [
+        "Text Animation",
+        "Generative / Canvas",
+        "Micro-interactions"
+      ],
+      "sha1": "be1936b77783de0c573d1767a592ed846d898ac1"
+    },
+    {
+      "fingerprint_id": "tf-279",
+      "source_slug": "telehealth-app-landing-page",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "0b55fdc74d3bb896aa4da6aa5c5a7d78e2d5846f"
+    },
+    {
+      "fingerprint_id": "tf-280",
+      "source_slug": "template-library-landing-page",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Aurora",
+        "Dark"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Marquee"
+      ],
+      "sha1": "39fd28c947e5c9bd79a85953b2df2f59b2d7940d"
+    },
+    {
+      "fingerprint_id": "tf-281",
+      "source_slug": "terminal-style-docs-site",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Minimal",
+        "Terminal",
+        "Dark"
+      ],
+      "source_effects": [
+        "Text Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "264600e45af44d243d9fb0c630dae190c7b20409"
+    },
+    {
+      "fingerprint_id": "tf-282",
+      "source_slug": "theme-park-website",
+      "source_category": "More Landing Pages",
+      "source_styles": [
+        "Playful",
+        "Bento Grid"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "1080fb063350bd27313f03f1cd5ff244f0ddaa31"
+    },
+    {
+      "fingerprint_id": "tf-283",
+      "source_slug": "therapist-private-practice-website",
+      "source_category": "Portfolios, Studios & Blogs",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "cf0f20863b613c56514a1654dc25f96ee5436ed8"
+    },
+    {
+      "fingerprint_id": "tf-284",
+      "source_slug": "travel-agency-tour-packages-website",
+      "source_category": "Portfolios, Studios & Blogs",
+      "source_styles": [
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "546e2906123d9e41c0f00b9eda93197862c01c78"
+    },
+    {
+      "fingerprint_id": "tf-285",
+      "source_slug": "trending-topics-microblog",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Minimal",
+        "Bento Grid",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Page Transitions",
+        "Micro-interactions"
+      ],
+      "sha1": "4f295a7c6b8e09ff7187b7911b326e485263f44a"
+    },
+    {
+      "fingerprint_id": "tf-286",
+      "source_slug": "typing-speed-race-game",
+      "source_category": "Games, 3D & Interactive Toys",
+      "source_styles": [
+        "Retro",
+        "Playful",
+        "Dark"
+      ],
+      "source_effects": [
+        "Text Animation",
+        "Generative / Canvas",
+        "Micro-interactions"
+      ],
+      "sha1": "ead390d84c299eec41884d9b94f7bf9a7578a540"
+    },
+    {
+      "fingerprint_id": "tf-287",
+      "source_slug": "university-admissions-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Swiss",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "5354ae30357043ce0d194fa578561989ef5b4342"
+    },
+    {
+      "fingerprint_id": "tf-288",
+      "source_slug": "used-car-dealership-website",
+      "source_category": "E-commerce & Product Pages",
+      "source_styles": [
+        "Minimal",
+        "Bold"
+      ],
+      "source_effects": [
+        "Page Transitions",
+        "Micro-interactions"
+      ],
+      "sha1": "1ca81cd1c7dd2e00d768f70c49c2f50b82098952"
+    },
+    {
+      "fingerprint_id": "tf-289",
+      "source_slug": "ux-designer-case-study-portfolio",
+      "source_category": "Portfolios, Studios & Blogs",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Drag & Physics",
+        "Micro-interactions"
+      ],
+      "sha1": "169930d3ed1faec61c46af954fccf74a911860a3"
+    },
+    {
+      "fingerprint_id": "tf-290",
+      "source_slug": "vacation-rental-booking-page",
+      "source_category": "Restaurants, Hotels & Travel",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "5edcf2bdebdb9f24265631476eee04298bd1a6e6"
+    },
+    {
+      "fingerprint_id": "tf-291",
+      "source_slug": "veterinary-clinic-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Playful",
+        "Minimal"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "e0db2ac318e61b7ddf0b09c1cc10ac829bdf511a"
+    },
+    {
+      "fingerprint_id": "tf-292",
+      "source_slug": "video-production-company-website",
+      "source_category": "Portfolios, Studios & Blogs",
+      "source_styles": [
+        "Editorial",
+        "Dark",
+        "Luxury"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Page Transitions",
+        "Micro-interactions"
+      ],
+      "sha1": "2ff80cabd3d6352db79f1fc7d9170af100ad06b2"
+    },
+    {
+      "fingerprint_id": "tf-293",
+      "source_slug": "virtual-pet-companion",
+      "source_category": "Games, 3D & Interactive Toys",
+      "source_styles": [
+        "Retro",
+        "Playful",
+        "Pixel Art"
+      ],
+      "source_effects": [
+        "Generative / Canvas",
+        "Micro-interactions"
+      ],
+      "sha1": "c910ba495c51767c977b96bb7919d4d9f9a1b8a4"
+    },
+    {
+      "fingerprint_id": "tf-294",
+      "source_slug": "voxel-sandbox-building-game",
+      "source_category": "Games, 3D & Interactive Toys",
+      "source_styles": [
+        "Playful",
+        "Minimal"
+      ],
+      "source_effects": [
+        "Generative / Canvas",
+        "3D / WebGL",
+        "Micro-interactions"
+      ],
+      "sha1": "ea110f4441355f8d36ecde42bd45b62a1b7b8c72"
+    },
+    {
+      "fingerprint_id": "tf-295",
+      "source_slug": "weather-forecast-app",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Minimal",
+        "Glassmorphism"
+      ],
+      "source_effects": [
+        "Micro-interactions"
+      ],
+      "sha1": "48d753fb7365465ebf1aaa269b900a5ab255a41a"
+    },
+    {
+      "fingerprint_id": "tf-296",
+      "source_slug": "webgl-gradient-saas-landing-page",
+      "source_category": "SaaS, AI & App Sites",
+      "source_styles": [
+        "Aurora",
+        "Minimal",
+        "Glass"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Cursor Effects",
+        "Generative / Canvas"
+      ],
+      "sha1": "c89087259a5363265a1f86f10f2b0dd481d7d0b3"
+    },
+    {
+      "fingerprint_id": "tf-297",
+      "source_slug": "webinar-registration-page",
+      "source_category": "Landing Pages & Product Launches",
+      "source_styles": [
+        "Minimal",
+        "Dark"
+      ],
+      "source_effects": [
+        "Countdown",
+        "Micro-interactions"
+      ],
+      "sha1": "fdcff6766f30799471ffb1cff43f4c56b1da9d1f"
+    },
+    {
+      "fingerprint_id": "tf-298",
+      "source_slug": "wedding-invitation-and-rsvp-website",
+      "source_category": "Events & Communities",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "7b24a754fbec796c2ee961ee22d325058d557964"
+    },
+    {
+      "fingerprint_id": "tf-299",
+      "source_slug": "wedding-photographer-portfolio",
+      "source_category": "Portfolios, Studios & Blogs",
+      "source_styles": [
+        "Minimal",
+        "Editorial",
+        "Dark"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Page Transitions",
+        "Micro-interactions"
+      ],
+      "sha1": "01606b49f5199d8d10064f091413b09b1c4e5fe6"
+    },
+    {
+      "fingerprint_id": "tf-300",
+      "source_slug": "y2k-chrome-fashion-drop-page",
+      "source_category": "E-commerce & Product Pages",
+      "source_styles": [
+        "Retro",
+        "Dark",
+        "Y2k"
+      ],
+      "source_effects": [
+        "Marquee",
+        "Drag & Physics",
+        "3D / WebGL"
+      ],
+      "sha1": "ff8d34e252511939149179b075c9d8faf0a53b13"
+    },
+    {
+      "fingerprint_id": "tf-301",
+      "source_slug": "yacht-charter-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Minimal",
+        "Swiss",
+        "Luxury"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "65e88f6ba9d130a05dcd9eefda0655d9a294e37e"
+    },
+    {
+      "fingerprint_id": "tf-302",
+      "source_slug": "yoga-studio-website",
+      "source_category": "Local Business & Services",
+      "source_styles": [
+        "Minimal",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "3b19760f7b914ebfa5c32be87da2d5a0a9bd590e"
+    },
+    {
+      "fingerprint_id": "tf-303",
+      "source_slug": "youth-sports-club-website",
+      "source_category": "Events & Communities",
+      "source_styles": [
+        "Playful",
+        "Editorial"
+      ],
+      "source_effects": [
+        "Scroll Animation",
+        "Micro-interactions"
+      ],
+      "sha1": "4ad9e182edefaa536c1d4a63a54988b3934fca76"
+    }
+  ]
+}

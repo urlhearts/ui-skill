@@ -1,0 +1,5714 @@
+{
+  "source": "https://github.com/liyupi/awesome-vibe-coding-websites",
+  "source_license": "CC BY-NC 4.0",
+  "note": "Compact faceted metadata only. No template copy, prompt, layout, palette, or asset is included.",
+  "count": 303,
+  "templates": [
+    {
+      "slug": "3d-flower-garden-toy",
+      "title": "3D Flower Garden Toy",
+      "tagline": "Plant a living 3D meadow, tune the wind, and save your garden as a snapshot.",
+      "category": "games-3d-toys",
+      "site_types": [
+        "toy"
+      ],
+      "styles": [
+        "playful"
+      ],
+      "effects": [
+        "generative",
+        "3d",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "cinematic-scroll-product-story",
+      "title": "Cinematic Scroll Product Story",
+      "tagline": "A film-style scroll story for a hardware launch: pinned scenes, typed captions, counting specs and preorder.",
+      "category": "ecommerce",
+      "site_types": [
+        "landing-page",
+        "ecommerce"
+      ],
+      "styles": [
+        "editorial",
+        "dark"
+      ],
+      "effects": [
+        "scroll-animation",
+        "text-animation",
+        "parallax"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "aquarium-exhibits-and-tickets-website",
+      "title": "Aquarium Exhibits and Tickets Website",
+      "tagline": "A deep-blue aquarium site with drifting caustic light, zone exhibits, a feeding schedule and timed tickets.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "glass",
+        "dark"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "webgl-gradient-saas-landing-page",
+      "title": "WebGL Gradient SaaS Landing Page",
+      "tagline": "Bright SaaS landing page with a cursor-reactive WebGL gradient hero and floating code-drawn product panels.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "saas",
+        "landing-page"
+      ],
+      "styles": [
+        "aurora",
+        "minimal",
+        "glass"
+      ],
+      "effects": [
+        "scroll-animation",
+        "cursor",
+        "generative"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "3d-photo-gallery",
+      "title": "3D Photo Gallery",
+      "tagline": "An endless 3D corridor of framed photographs you walk through, with rooms, a lightbox and full credits.",
+      "category": "portfolios-blogs",
+      "site_types": [
+        "portfolio"
+      ],
+      "styles": [
+        "minimal",
+        "editorial",
+        "dark"
+      ],
+      "effects": [
+        "cursor",
+        "drag",
+        "3d"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "y2k-chrome-fashion-drop-page",
+      "title": "Y2K Chrome Fashion Drop Page",
+      "tagline": "A limited clothing drop page with a liquid-metal 3D wordmark, live countdown and sticker-slapped products.",
+      "category": "ecommerce",
+      "site_types": [
+        "landing-page",
+        "ecommerce"
+      ],
+      "styles": [
+        "retro",
+        "dark",
+        "y2k"
+      ],
+      "effects": [
+        "marquee",
+        "drag",
+        "3d"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "hot-air-balloon-rides-website",
+      "title": "Hot Air Balloon Rides Website",
+      "tagline": "A dawn-soft balloon ride site with a flight timeline, packages, gift vouchers, and a saved booking request.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "aurora",
+        "minimal"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "home-energy-dashboard",
+      "title": "Home Energy Dashboard",
+      "tagline": "A dark home-energy dashboard with hand-built SVG charts, a range switcher and live device toggles.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "dashboard"
+      ],
+      "styles": [
+        "minimal",
+        "dark"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "interactive-3d-globe-travel-journal",
+      "title": "Interactive 3D Globe Travel Journal",
+      "tagline": "A travel writer's journal where routes arc across a dotted 3D globe as readers scroll from stop to stop.",
+      "category": "portfolios-blogs",
+      "site_types": [
+        "personal",
+        "blog"
+      ],
+      "styles": [
+        "editorial",
+        "dark"
+      ],
+      "effects": [
+        "scroll-animation",
+        "3d",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "indie-game-launch-page",
+      "title": "Indie Game Launch Page",
+      "tagline": "A painterly indie game launch page with parallax scenes, a world map teaser and a wishlist close.",
+      "category": "games-3d-toys",
+      "site_types": [
+        "landing-page",
+        "game"
+      ],
+      "styles": [
+        "dark",
+        "hand-drawn"
+      ],
+      "effects": [
+        "scroll-animation",
+        "parallax",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "e-commerce-admin-dashboard",
+      "title": "E-commerce Admin Dashboard",
+      "tagline": "Clean store-admin app: KPI cards, a hand-rolled revenue chart, orders table with filters, product editor and inventory alerts.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "dashboard",
+        "ecommerce",
+        "app"
+      ],
+      "styles": [
+        "minimal",
+        "swiss"
+      ],
+      "effects": [
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "fashion-lookbook-website",
+      "title": "Fashion Lookbook Website",
+      "tagline": "A monochrome fashion lookbook with vertical-scroll horizontal chapters and spec-card look overlays.",
+      "category": "portfolios-blogs",
+      "site_types": [
+        "portfolio",
+        "landing-page"
+      ],
+      "styles": [
+        "minimal",
+        "editorial",
+        "brutalist"
+      ],
+      "effects": [
+        "scroll-animation",
+        "parallax",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "snow-globe-toy",
+      "title": "Snow Globe Toy",
+      "tagline": "Shake a miniature world, watch the snow settle, and leave a message on its brass base.",
+      "category": "games-3d-toys",
+      "site_types": [
+        "toy"
+      ],
+      "styles": [
+        "playful",
+        "minimal",
+        "glass"
+      ],
+      "effects": [
+        "generative",
+        "drag",
+        "3d"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "solar-system-3d-explainer",
+      "title": "Solar System 3D Explainer",
+      "tagline": "Fly through a 3D solar system, flip to true scale and watch the planets vanish into the dark.",
+      "category": "explainers-slides",
+      "site_types": [
+        "explainer"
+      ],
+      "styles": [
+        "minimal",
+        "dark"
+      ],
+      "effects": [
+        "scroll-animation",
+        "3d",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "luxury-watch-brand-website",
+      "title": "Luxury Watch Brand Website",
+      "tagline": "A quiet-luxury watch brand site with a craft scroll story and a dial-and-strap configurator.",
+      "category": "launch",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "minimal",
+        "dark",
+        "luxury"
+      ],
+      "effects": [
+        "scroll-animation",
+        "parallax",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "harbor-town-delivery-game",
+      "title": "Harbor Town Delivery Game",
+      "tagline": "Drive a tiny van, follow the tram lines, and finish six cozy harbor deliveries before time runs out.",
+      "category": "games-3d-toys",
+      "site_types": [
+        "game"
+      ],
+      "styles": [
+        "playful"
+      ],
+      "effects": [
+        "3d",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "saas-app-dashboard-starter",
+      "title": "SaaS App Dashboard Starter",
+      "tagline": "A working analytics app with onboarding, account tables, team settings, keys, and local billing flows.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "dashboard",
+        "saas"
+      ],
+      "styles": [
+        "minimal",
+        "dark"
+      ],
+      "effects": [
+        "page-transitions",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "liquid-glass-product-page",
+      "title": "Liquid Glass Product Page",
+      "tagline": "A liquid-glass preorder page for premium hardware: refractive panels over product photos, specs and editions.",
+      "category": "ecommerce",
+      "site_types": [
+        "landing-page",
+        "ecommerce"
+      ],
+      "styles": [
+        "minimal",
+        "glass",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "cursor",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "3d-cathedral-light-tour",
+      "title": "3D Cathedral Light Tour",
+      "tagline": "Walk through a procedural Gothic nave and reshape its colored daylight, one architectural stop at a time.",
+      "category": "explainers-slides",
+      "site_types": [
+        "explainer"
+      ],
+      "styles": [
+        "editorial",
+        "dark"
+      ],
+      "effects": [
+        "scroll-animation",
+        "3d",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "3d-colosseum-history-explorer",
+      "title": "3D Colosseum History Explorer",
+      "tagline": "Explore an ancient amphitheater through arches, cutaways and changing construction states.",
+      "category": "explainers-slides",
+      "site_types": [
+        "explainer"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "drag",
+        "3d",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "industrial-manufacturing-company-website",
+      "title": "Industrial Manufacturing Company Website",
+      "tagline": "A precision machine-shop site with spec-sheet capabilities, an equipment table and an RFQ flow that estimates lead time.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "minimal",
+        "industrial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "kinetic-typography-portfolio",
+      "title": "Kinetic Typography Portfolio",
+      "tagline": "A motion designer portfolio where giant variable type splits, stretches and re-forms as you scroll.",
+      "category": "portfolios-blogs",
+      "site_types": [
+        "personal",
+        "portfolio"
+      ],
+      "styles": [
+        "editorial",
+        "dark"
+      ],
+      "effects": [
+        "scroll-animation",
+        "text-animation",
+        "cursor"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "3d-product-configurator-page",
+      "title": "3D Product Configurator Page",
+      "tagline": "Drag a code-built 3D headphone, pick finish, cushions and engraving, then scroll to take it apart.",
+      "category": "ecommerce",
+      "site_types": [
+        "landing-page",
+        "ecommerce"
+      ],
+      "styles": [
+        "minimal"
+      ],
+      "effects": [
+        "scroll-animation",
+        "drag",
+        "3d"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "roofing-company-website",
+      "title": "Roofing Company Website",
+      "tagline": "A confident charcoal-and-orange contractor site with a roof cost estimator homeowners can actually trust.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "industrial",
+        "bold"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "travel-agency-tour-packages-website",
+      "title": "Travel Agency Tour Packages Website",
+      "tagline": "Three-page tour operator site with filterable packages, day-by-day itineraries, drawn route maps and booking requests.",
+      "category": "portfolios-blogs",
+      "site_types": [
+        "agency"
+      ],
+      "styles": [
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "music-festival-website",
+      "title": "Music Festival Website",
+      "tagline": "A three-page festival site with a sound-reactive hero, filterable line-up, illustrated map and ticket table.",
+      "category": "events",
+      "site_types": [
+        "event"
+      ],
+      "styles": [
+        "playful",
+        "dark"
+      ],
+      "effects": [
+        "scroll-animation",
+        "marquee",
+        "generative"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "generative-art-studio-website",
+      "title": "Generative Art Studio Website",
+      "tagline": "A studio site where every background is seeded code, with a live gallery and a framed print shop.",
+      "category": "ecommerce",
+      "site_types": [
+        "portfolio",
+        "ecommerce"
+      ],
+      "styles": [
+        "playful",
+        "dark"
+      ],
+      "effects": [
+        "scroll-animation",
+        "generative",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "template-library-landing-page",
+      "title": "Template Library Landing Page",
+      "tagline": "Near-black template-library landing with an auto-scrolling wall of browser demos and one acid-lime accent.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "aurora",
+        "dark"
+      ],
+      "effects": [
+        "scroll-animation",
+        "marquee"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "isometric-3d-room-portfolio",
+      "title": "Isometric 3D Room Portfolio",
+      "tagline": "A developer portfolio set in a cozy 3D room where each object opens a section and a lamp turns on night.",
+      "category": "portfolios-blogs",
+      "site_types": [
+        "personal",
+        "portfolio"
+      ],
+      "styles": [
+        "playful",
+        "isometric"
+      ],
+      "effects": [
+        "3d",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "custom-cake-bakery-website",
+      "title": "Custom Cake Bakery Website",
+      "tagline": "Design a celebration cake, see the price, and prepare a pickup request in one warm, interactive bakery site.",
+      "category": "ecommerce",
+      "site_types": [
+        "restaurant",
+        "ecommerce"
+      ],
+      "styles": [
+        "playful",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "boutique-hotel-website",
+      "title": "Boutique Hotel Website",
+      "tagline": "A three-page boutique hotel site with real coastal photos, a rooms catalogue and a working booking widget.",
+      "category": "food-travel",
+      "site_types": [
+        "hotel"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "parallax",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "perfume-product-page",
+      "title": "Perfume Product Page",
+      "tagline": "A blush-and-amber perfume page with an unfolding scent pyramid and mood photography.",
+      "category": "launch",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "aurora",
+        "minimal",
+        "luxury"
+      ],
+      "effects": [
+        "scroll-animation",
+        "parallax",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "3d-wooden-fish-tapping-toy",
+      "title": "3D Wooden Fish Tapping Toy",
+      "tagline": "Tap a sculpted wooden fish and settle into a small, resonant ritual.",
+      "category": "games-3d-toys",
+      "site_types": [
+        "toy"
+      ],
+      "styles": [
+        "minimal",
+        "dark"
+      ],
+      "effects": [
+        "generative",
+        "3d",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "retro-desktop-os-portfolio",
+      "title": "Retro Desktop OS Portfolio",
+      "tagline": "A fictional 90s-style desktop OS portfolio with draggable windows, a start menu and looping motion previews.",
+      "category": "portfolios-blogs",
+      "site_types": [
+        "personal",
+        "portfolio"
+      ],
+      "styles": [
+        "retro-os",
+        "playful",
+        "pixel"
+      ],
+      "effects": [
+        "text-animation",
+        "drag",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "boxing-and-strength-gym-website",
+      "title": "Boxing and Strength Gym Website",
+      "tagline": "Gritty two-page gym site with a filterable class timetable, pricing toggle and free-trial booking form.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "dark",
+        "brutalist"
+      ],
+      "effects": [
+        "text-animation",
+        "marquee",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "ai-tools-directory-website",
+      "title": "AI Tools Directory Website",
+      "tagline": "A lime-and-lilac directory with 64 fictional tools, live filters, saved picks and useful comparisons.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "web-app",
+        "directory"
+      ],
+      "styles": [
+        "bento",
+        "editorial",
+        "dark"
+      ],
+      "effects": [
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "bento-grid-saas-landing-page",
+      "title": "Bento Grid SaaS Landing Page",
+      "tagline": "A warm cream bento SaaS homepage with live tiles, a working command palette and a yearly pricing switch.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "saas",
+        "landing-page"
+      ],
+      "styles": [
+        "minimal",
+        "bento"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "infinite-canvas-moodboard",
+      "title": "Infinite Canvas Moodboard",
+      "tagline": "A studio table you can pan, zoom and rearrange: boards, notes and swatches that move like real paper.",
+      "category": "games-3d-toys",
+      "site_types": [
+        "agency",
+        "toy"
+      ],
+      "styles": [
+        "playful"
+      ],
+      "effects": [
+        "drag",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "neo-brutalist-blog-and-portfolio",
+      "title": "Neo-Brutalist Blog and Portfolio",
+      "tagline": "A neo-brutalist home and blog for a writer-illustrator: thick borders, hard shadows and one loud orange.",
+      "category": "portfolios-blogs",
+      "site_types": [
+        "personal",
+        "blog"
+      ],
+      "styles": [
+        "playful",
+        "brutalist"
+      ],
+      "effects": [
+        "scroll-animation",
+        "marquee",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "marketplace-shopping-app",
+      "title": "Marketplace Shopping App",
+      "tagline": "A lively multi-store marketplace with connected product, coupon, and cart interactions.",
+      "category": "ecommerce",
+      "site_types": [
+        "ecommerce"
+      ],
+      "styles": [
+        "playful",
+        "bento"
+      ],
+      "effects": [
+        "page-transitions",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "ai-chat-app-interface",
+      "title": "AI Chat App Interface",
+      "tagline": "A warm AI workspace with streaming replies, useful history, editable profiles, and local attachments.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "web-app"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "text-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "drone-services-company-website",
+      "title": "Drone Services Company Website",
+      "tagline": "A crisp drone-services site with full-bleed aerial photography and a draggable before/after mapping slider.",
+      "category": "portfolios-blogs",
+      "site_types": [
+        "agency",
+        "landing-page"
+      ],
+      "styles": [
+        "minimal",
+        "swiss"
+      ],
+      "effects": [
+        "parallax",
+        "drag"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "physics-playground-landing-page",
+      "title": "Physics Playground Landing Page",
+      "tagline": "A design tool landing page whose headline letters and UI chips fall, stack and fly when you grab them.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "saas",
+        "landing-page"
+      ],
+      "styles": [
+        "playful",
+        "brutalist"
+      ],
+      "effects": [
+        "marquee",
+        "drag",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "interactive-lesson-slides",
+      "title": "Interactive Lesson Slides",
+      "tagline": "A working lesson deck with instant quizzes, a live code slide, drawing tools and a link to every slide.",
+      "category": "explainers-slides",
+      "site_types": [
+        "slides",
+        "explainer"
+      ],
+      "styles": [
+        "playful",
+        "editorial"
+      ],
+      "effects": [
+        "drag",
+        "page-transitions",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "3d-product-launch-page",
+      "title": "3D Product Launch Page",
+      "tagline": "A dark, cinematic launch page where a code-built 3D lamp tilts and changes color as you scroll.",
+      "category": "launch",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "minimal",
+        "dark"
+      ],
+      "effects": [
+        "scroll-animation",
+        "text-animation",
+        "3d"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "how-a-mechanical-watch-works",
+      "title": "How a Mechanical Watch Works",
+      "tagline": "Interactive editorial explainer with 8 procedural Three.js 3D horology figures you can orbit, scrub, explode, section-cut, and wind.",
+      "category": "explainers-slides",
+      "site_types": [
+        "blog",
+        "explainer"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "3d",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "sushi-omakase-restaurant-website",
+      "title": "Sushi Omakase Restaurant Website",
+      "tagline": "A dark, quiet-luxury omakase counter site with scroll-served courses and a seat-picker diagram.",
+      "category": "food-travel",
+      "site_types": [
+        "restaurant"
+      ],
+      "styles": [
+        "editorial",
+        "dark",
+        "luxury"
+      ],
+      "effects": [
+        "scroll-animation",
+        "parallax",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "flower-anatomy-3d-explainer",
+      "title": "Flower Anatomy 3D Explainer",
+      "tagline": "Explore a living 3D flower, reveal each part, follow pollen, and test what you learned.",
+      "category": "explainers-slides",
+      "site_types": [
+        "explainer"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "drag",
+        "3d",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "interactive-science-explainer",
+      "title": "Interactive Science Explainer",
+      "tagline": "A calm, science-magazine scrollytelling explainer with a live canvas wave, a phase slider and a quiz.",
+      "category": "explainers-slides",
+      "site_types": [
+        "explainer"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "drag",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "personal-budget-dashboard",
+      "title": "Personal Budget Dashboard",
+      "tagline": "Track spending, search transactions, and adjust goals in a warm budget workspace saved in your browser.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "dashboard",
+        "app"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "spinning-hexagon-physics-toy",
+      "title": "Spinning Hexagon Physics Toy",
+      "tagline": "A neon-pop physics playground with twenty candy-colored balls, moving walls and hands-on controls.",
+      "category": "games-3d-toys",
+      "site_types": [
+        "explainer",
+        "toy"
+      ],
+      "styles": [
+        "playful",
+        "dark"
+      ],
+      "effects": [
+        "generative",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "carbon-cycle-scroll-explainer",
+      "title": "Carbon Cycle Scroll Explainer",
+      "tagline": "Illustrated scroll story of the carbon cycle with live particle flows and an emissions scenario slider.",
+      "category": "explainers-slides",
+      "site_types": [
+        "explainer"
+      ],
+      "styles": [
+        "playful",
+        "dark",
+        "illustrated"
+      ],
+      "effects": [
+        "scroll-animation",
+        "generative",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "risograph-indie-magazine-website",
+      "title": "Risograph Indie Magazine Website",
+      "tagline": "A fluorescent print magazine with overprinted cover art, full stories, and a local print subscription demo.",
+      "category": "portfolios-blogs",
+      "site_types": [
+        "blog"
+      ],
+      "styles": [
+        "retro",
+        "playful",
+        "editorial"
+      ],
+      "effects": [
+        "page-transitions",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "sorting-algorithms-visualizer",
+      "title": "Sorting Algorithms Visualizer",
+      "tagline": "Step through five sorting algorithms on a live bar stage, then race any two on the same array.",
+      "category": "games-3d-toys",
+      "site_types": [
+        "explainer",
+        "toy"
+      ],
+      "styles": [
+        "minimal",
+        "dark"
+      ],
+      "effects": [
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "corporate-company-website",
+      "title": "Corporate Company Website",
+      "tagline": "An enterprise corporate site for a diversified industrial group with investor charts, global map, and newsroom.",
+      "category": "portfolios-blogs",
+      "site_types": [
+        "agency",
+        "landing-page"
+      ],
+      "styles": [
+        "minimal",
+        "editorial",
+        "luxury"
+      ],
+      "effects": [
+        "page-transitions",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "car-wash-and-detailing-website",
+      "title": "Car Wash and Detailing Website",
+      "tagline": "A glossy dark-mode car wash site with a live membership picker, size-aware pricing and a paint-correction slider.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "dark",
+        "bold"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "daily-tarot-reading-page",
+      "title": "Daily Tarot Reading Page",
+      "tagline": "Shuffle an original deck, reveal a daily reading, and save a shareable card.",
+      "category": "games-3d-toys",
+      "site_types": [
+        "toy"
+      ],
+      "styles": [
+        "editorial",
+        "dark",
+        "luxury"
+      ],
+      "effects": [
+        "3d",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "interactive-synth-web-toy",
+      "title": "Interactive Synth Web Toy",
+      "tagline": "A playable neon browser synth with a 16-step sequencer, live scope and patterns that share as a link.",
+      "category": "games-3d-toys",
+      "site_types": [
+        "toy"
+      ],
+      "styles": [
+        "playful",
+        "dark"
+      ],
+      "effects": [
+        "drag",
+        "web-audio",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "industrial-robotics-company-website",
+      "title": "Industrial Robotics Company Website",
+      "tagline": "A steel-and-safety-orange robotics site with spec tables, industry proof and a live local ROI calculator.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "minimal",
+        "swiss"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "typing-speed-race-game",
+      "title": "Typing Speed Race Game",
+      "tagline": "Race a ghost car with every keystroke, track live WPM, and beat your personal best.",
+      "category": "games-3d-toys",
+      "site_types": [
+        "game"
+      ],
+      "styles": [
+        "retro",
+        "playful",
+        "dark"
+      ],
+      "effects": [
+        "text-animation",
+        "generative",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "kids-learning-app-landing-page",
+      "title": "Kids Learning App Landing Page",
+      "tagline": "A bright clay learning app page with playful lessons, age-aware paths, and a useful parent view.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "landing-page",
+        "app-landing"
+      ],
+      "styles": [
+        "playful"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "techno-club-night-event-page",
+      "title": "Techno Club Night Event Page",
+      "tagline": "An acid club poster with real audio reaction, set times, a venue diagram, and local ticket planning.",
+      "category": "events",
+      "site_types": [
+        "event",
+        "landing-page"
+      ],
+      "styles": [
+        "retro",
+        "dark",
+        "brutalist"
+      ],
+      "effects": [
+        "text-animation",
+        "generative",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "black-hole-interactive-explainer",
+      "title": "Black Hole Interactive Explainer",
+      "tagline": "Orbit a real-time ray-marched black hole with gravitational lensing, then explore event horizons, time dilation clocks, and cosmic scales.",
+      "category": "explainers-slides",
+      "site_types": [
+        "explainer",
+        "landing"
+      ],
+      "styles": [
+        "editorial",
+        "dark"
+      ],
+      "effects": [
+        "scroll-animation",
+        "3d"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "music-theory-interactive-lesson",
+      "title": "Music Theory Interactive Lesson",
+      "tagline": "Press a key, hear the interval, watch the theory light up: a playable lesson on one long page.",
+      "category": "explainers-slides",
+      "site_types": [
+        "explainer"
+      ],
+      "styles": [
+        "playful",
+        "dark"
+      ],
+      "effects": [
+        "scroll-animation",
+        "drag",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "swiss-design-agency-portfolio",
+      "title": "Swiss Design Agency Portfolio",
+      "tagline": "Swiss-style agency portfolio on a strict 12-column grid, with morphing case-study page transitions.",
+      "category": "portfolios-blogs",
+      "site_types": [
+        "portfolio",
+        "agency"
+      ],
+      "styles": [
+        "minimal",
+        "swiss"
+      ],
+      "effects": [
+        "scroll-animation",
+        "text-animation",
+        "page-transitions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "home-services-quote-landing-page",
+      "title": "Home Services Quote Landing Page",
+      "tagline": "Single-page plumbing and heating lead site with a live quote estimator, ZIP checker and trust guarantees.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "swiss"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "how-the-human-heart-works",
+      "title": "How the Human Heart Works",
+      "tagline": "A beating SVG heart with a BPM slider, scroll steps along the blood path and a live ECG trace.",
+      "category": "explainers-slides",
+      "site_types": [
+        "explainer"
+      ],
+      "styles": [
+        "editorial",
+        "dark"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "coffee-shop-website",
+      "title": "Coffee Shop Website",
+      "tagline": "Warm three-page cafe site with a filterable menu, illustrated map and client-side order-ahead pickup.",
+      "category": "food-travel",
+      "site_types": [
+        "restaurant"
+      ],
+      "styles": [
+        "editorial",
+        "hand-drawn"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "kanban-project-board-app",
+      "title": "Kanban Project Board App",
+      "tagline": "Warm board app with hand-rolled drag-and-drop across four columns, labels, due chips, card detail modal, filters and local persistence.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "dashboard",
+        "app"
+      ],
+      "styles": [
+        "playful",
+        "minimal"
+      ],
+      "effects": [
+        "drag",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "food-delivery-app",
+      "title": "Food Delivery App",
+      "tagline": "Browse local kitchens, build a minimum-order basket, and follow a simulated courier to your door.",
+      "category": "ecommerce",
+      "site_types": [
+        "ecommerce"
+      ],
+      "styles": [
+        "playful",
+        "minimal"
+      ],
+      "effects": [
+        "scroll-animation",
+        "page-transitions",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "furniture-store-catalog",
+      "title": "Furniture Store Catalog",
+      "tagline": "Warm showroom furniture catalogue with room navigation, materials filter, SVG dimension diagrams and a bag drawer.",
+      "category": "ecommerce",
+      "site_types": [
+        "ecommerce"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "first-person-ski-run-game",
+      "title": "First-Person Ski Run Game",
+      "tagline": "Carve down a procedural 3D alpine mountain through slalom gates, moguls, pine trees, and freeride jumps with live snow spray and wind audio.",
+      "category": "games-3d-toys",
+      "site_types": [
+        "3d-experience",
+        "game"
+      ],
+      "styles": [
+        "minimal",
+        "daylight"
+      ],
+      "effects": [
+        "3d",
+        "web-audio"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "ev-charging-network-website",
+      "title": "EV Charging Network Website",
+      "tagline": "A dark technical EV charging site with a filterable station map, pricing and a host form.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "saas",
+        "landing-page"
+      ],
+      "styles": [
+        "minimal",
+        "terminal",
+        "dark"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "ceramics-shop-product-page",
+      "title": "Ceramics Shop Product Page",
+      "tagline": "A calm single-product shop page where a glaze picker recolors a code-drawn ceramic set in real time.",
+      "category": "ecommerce",
+      "site_types": [
+        "landing-page",
+        "ecommerce"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "hand-drawn-scroll-explainer",
+      "title": "Hand-Drawn Scroll Explainer",
+      "tagline": "A six-scene scroll explainer where a hand-drawn stick figure sketches any process while you scroll.",
+      "category": "explainers-slides",
+      "site_types": [
+        "explainer"
+      ],
+      "styles": [
+        "playful",
+        "hand-drawn"
+      ],
+      "effects": [
+        "scroll-animation",
+        "text-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "video-production-company-website",
+      "title": "Video Production Company Website",
+      "tagline": "A cinematic studio site with a still-frame reel, filterable work, and a practical project brief.",
+      "category": "portfolios-blogs",
+      "site_types": [
+        "portfolio",
+        "agency"
+      ],
+      "styles": [
+        "editorial",
+        "dark",
+        "luxury"
+      ],
+      "effects": [
+        "scroll-animation",
+        "page-transitions",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "q-a-community-website",
+      "title": "Q&A Community Website",
+      "tagline": "A readable knowledge community with thoughtful answers, useful voting, topic following, and a working editor.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "blog",
+        "app"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "page-transitions",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "holographic-trading-card-showcase",
+      "title": "Holographic Trading Card Showcase",
+      "tagline": "An interactive 3D holographic foil card showcase with six optical finishes, pack opening, binder, and deck builder.",
+      "category": "ecommerce",
+      "site_types": [
+        "landing-page",
+        "ecommerce"
+      ],
+      "styles": [
+        "playful",
+        "dark",
+        "luxury"
+      ],
+      "effects": [
+        "cursor",
+        "3d",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "fashion-online-store",
+      "title": "Fashion Online Store",
+      "tagline": "Four-page fashion storefront with filterable collections, variant product pages, a cart drawer and a mock checkout.",
+      "category": "ecommerce",
+      "site_types": [
+        "ecommerce"
+      ],
+      "styles": [
+        "minimal",
+        "editorial",
+        "luxury"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "3d-animal-cell-explainer",
+      "title": "3D Animal Cell Explainer",
+      "tagline": "Interactive risograph 3D animal cell cutaway in Three.js with organelle fly-ins, live animations, and protein pathway.",
+      "category": "explainers-slides",
+      "site_types": [
+        "explainer",
+        "interactive-guide"
+      ],
+      "styles": [
+        "editorial",
+        "risograph",
+        "pastel"
+      ],
+      "effects": [
+        "3d-model",
+        "scroll-camera",
+        "interactive-diagram"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "webinar-registration-page",
+      "title": "Webinar Registration Page",
+      "tagline": "Broadcast-navy webinar page with a live countdown, speaker cards, rundown agenda, timezone-aware registration and calendar files.",
+      "category": "launch",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "minimal",
+        "dark"
+      ],
+      "effects": [
+        "countdown",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "social-media-content-calendar",
+      "title": "Social Media Content Calendar",
+      "tagline": "Plan four weeks of posts, try four formats, and move a draft from its first idea to the calendar.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "dashboard",
+        "web-app"
+      ],
+      "styles": [
+        "playful",
+        "editorial"
+      ],
+      "effects": [
+        "drag",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "esports-team-website",
+      "title": "Esports Team Website",
+      "tagline": "A dark esports team site with player stats, match tracking, merch, sponsors, and news.",
+      "category": "ecommerce",
+      "site_types": [
+        "ecommerce",
+        "esports"
+      ],
+      "styles": [
+        "editorial",
+        "dark",
+        "brutalist"
+      ],
+      "effects": [
+        "scroll-animation",
+        "marquee",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "crypto-wallet-landing-page",
+      "title": "Crypto Wallet Landing Page",
+      "tagline": "A precise self-custody wallet page with interactive device mockups and original network icons.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "landing-page",
+        "app-landing"
+      ],
+      "styles": [
+        "minimal",
+        "swiss",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "ai-image-generator-landing-page",
+      "title": "AI Image Generator Landing Page",
+      "tagline": "A dark landing page for an AI image app, with a typing prompt hero that morphs the image beside it.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "saas",
+        "landing-page"
+      ],
+      "styles": [
+        "bento",
+        "glass",
+        "dark"
+      ],
+      "effects": [
+        "text-animation",
+        "drag",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "meditation-app-landing-page",
+      "title": "Meditation App Landing Page",
+      "tagline": "A serene meditation app page with drifting gradient skies and a try-it 4-7-8 breathing circle.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "landing-page",
+        "app-landing"
+      ],
+      "styles": [
+        "aurora",
+        "minimal"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "ink-wash-mountain-adventure",
+      "title": "Ink Wash Mountain Adventure",
+      "tagline": "Run a painted mountain pass, outwit three guardians, and master a precise dodge-and-combo trial.",
+      "category": "games-3d-toys",
+      "site_types": [
+        "game"
+      ],
+      "styles": [
+        "minimal",
+        "dark",
+        "hand-drawn"
+      ],
+      "effects": [
+        "generative",
+        "3d",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "virtual-pet-companion",
+      "title": "Virtual Pet Companion",
+      "tagline": "Care for an original pixel pet, earn coins in mini-games, and unlock outfits saved on this device.",
+      "category": "games-3d-toys",
+      "site_types": [
+        "toy",
+        "game"
+      ],
+      "styles": [
+        "retro",
+        "playful",
+        "pixel"
+      ],
+      "effects": [
+        "generative",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "online-learning-platform",
+      "title": "Online Learning Platform",
+      "tagline": "Course platform opening mid-course on a learner dashboard with animated visual lessons, captions, notes, quizzes, and certificates.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "dashboard",
+        "web-app"
+      ],
+      "styles": [
+        "playful",
+        "editorial",
+        "clean"
+      ],
+      "effects": [
+        "interactive-canvas",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "family-winery-and-vineyard-website",
+      "title": "Family Winery and Vineyard Website",
+      "tagline": "Three-page winery site with vineyard photos, a client-side wine shop, tasting bookings and an SVG estate map.",
+      "category": "ecommerce",
+      "site_types": [
+        "ecommerce"
+      ],
+      "styles": [
+        "editorial",
+        "luxury"
+      ],
+      "effects": [
+        "scroll-animation",
+        "parallax",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "space-tech-startup-website",
+      "title": "Space Tech Startup Website",
+      "tagline": "Deep-space startup site with an animated orbit diagram, ticking telemetry and a launch manifest rail.",
+      "category": "launch",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "minimal",
+        "dark"
+      ],
+      "effects": [
+        "scroll-animation",
+        "parallax",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "wedding-photographer-portfolio",
+      "title": "Wedding Photographer Portfolio",
+      "tagline": "Cinematic four-page photographer portfolio with story galleries, a couple-in-silhouette frame, a lightbox, packages and inquiry.",
+      "category": "portfolios-blogs",
+      "site_types": [
+        "portfolio"
+      ],
+      "styles": [
+        "minimal",
+        "editorial",
+        "dark"
+      ],
+      "effects": [
+        "scroll-animation",
+        "page-transitions",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "minimal-developer-portfolio",
+      "title": "Minimal Developer Portfolio",
+      "tagline": "Minimal one-page developer portfolio with a portrait, a night-desk shot, projects, writing and open source — light and dark.",
+      "category": "portfolios-blogs",
+      "site_types": [
+        "portfolio"
+      ],
+      "styles": [
+        "minimal",
+        "terminal"
+      ],
+      "effects": [
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "product-launch-keynote-slides",
+      "title": "Product Launch Keynote Slides",
+      "tagline": "A 14-slide launch keynote on true black, where the product and key numbers glide from slide to slide.",
+      "category": "explainers-slides",
+      "site_types": [
+        "slides"
+      ],
+      "styles": [
+        "minimal",
+        "dark"
+      ],
+      "effects": [
+        "text-animation",
+        "page-transitions",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "music-lessons-school-website",
+      "title": "Music Lessons School Website",
+      "tagline": "A warm plum-and-brass music school site with a lesson finder that matches teachers, and a practice tracker that sticks.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "movie-promo-website",
+      "title": "Movie Promo Website",
+      "tagline": "Cinematic promo site for a near-future night-train mystery with animated trailer hero, lightbox gallery, Web Audio score, and press kit.",
+      "category": "landing",
+      "site_types": [
+        "landing"
+      ],
+      "styles": [
+        "editorial",
+        "dark",
+        "cinematic"
+      ],
+      "effects": [
+        "parallax",
+        "audio",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "landscaping-and-lawn-care-website",
+      "title": "Landscaping and Lawn Care Website",
+      "tagline": "A lush garden-company site with a lawn plan builder that prices a real year of care.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "earthy"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "personal-blog-website",
+      "title": "Personal Blog Website",
+      "tagline": "A typography-first Markdown personal blog with reading themes, auto TOC, footnotes, pull quotes, and 12 seeded essays.",
+      "category": "portfolios-blogs",
+      "site_types": [
+        "personal",
+        "blog"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "page-transitions",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "voxel-sandbox-building-game",
+      "title": "Voxel Sandbox Building Game",
+      "tagline": "An original pastel-candy Three.js voxel sandbox opening on a sunset lakeside village with 12 materials and region copy-paste.",
+      "category": "games-3d-toys",
+      "site_types": [
+        "toy",
+        "game"
+      ],
+      "styles": [
+        "playful",
+        "minimal"
+      ],
+      "effects": [
+        "generative",
+        "3d",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "personal-resume-website",
+      "title": "Personal Resume Website",
+      "tagline": "One-page resume site with a professional portrait, timeline, leveled skills and a print stylesheet for a designed A4 PDF.",
+      "category": "portfolios-blogs",
+      "site_types": [
+        "personal"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "golf-club-website",
+      "title": "Golf Club Website",
+      "tagline": "An elegant deep-green golf club site with SVG hole cards, a tee-time grid and membership tiers.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "minimal",
+        "editorial",
+        "luxury"
+      ],
+      "effects": [
+        "scroll-animation",
+        "parallax",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "author-website",
+      "title": "Author Website",
+      "tagline": "A warm literary home for novels, excerpts, events and reader letters.",
+      "category": "portfolios-blogs",
+      "site_types": [
+        "personal",
+        "portfolio"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "tea-shop-website",
+      "title": "Tea Shop Website",
+      "tagline": "Calm tea shop with flavor notes, brewing guides, a working steep timer and sampler sets.",
+      "category": "ecommerce",
+      "site_types": [
+        "ecommerce"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "property-management-company-website",
+      "title": "Property Management Company Website",
+      "tagline": "A two-path property management site: owners get a transparent fee table and income estimator, tenants get listings and a maintenance list.",
+      "category": "local-business",
+      "site_types": [
+        "real-estate",
+        "landing-page"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "cybersecurity-saas-landing-page",
+      "title": "Cybersecurity SaaS Landing Page",
+      "tagline": "A dark security landing page with an animated threat map, product tabs, trust controls, and a demo form.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "saas",
+        "landing-page"
+      ],
+      "styles": [
+        "minimal",
+        "terminal",
+        "dark"
+      ],
+      "effects": [
+        "scroll-animation",
+        "generative",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "sales-crm-dashboard",
+      "title": "Sales CRM Dashboard",
+      "tagline": "Working CRM app screens: drag-and-drop pipeline kanban, contacts table, deal drawer and revenue charts — all in localStorage.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "dashboard"
+      ],
+      "styles": [
+        "minimal"
+      ],
+      "effects": [
+        "drag",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "island-postal-route-game",
+      "title": "Island Postal Route Game",
+      "tagline": "Walk a tiny autumn island, earn three elemental stamps, and open the hilltop temple gate.",
+      "category": "games-3d-toys",
+      "site_types": [
+        "game"
+      ],
+      "styles": [
+        "playful",
+        "hand-drawn"
+      ],
+      "effects": [
+        "3d",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "fluid-simulation-agency-website",
+      "title": "Fluid Simulation Agency Website",
+      "tagline": "Interactive creative studio homepage with a live WebGL fluid hero, cutout wordmark mask, and scroll-reactive electric palettes.",
+      "category": "portfolios-blogs",
+      "site_types": [
+        "portfolio",
+        "agency"
+      ],
+      "styles": [
+        "editorial",
+        "dark",
+        "neon"
+      ],
+      "effects": [
+        "webgl-fluid",
+        "scroll-color-shift",
+        "cursor-reactive"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "interior-design-studio-website",
+      "title": "Interior Design Studio Website",
+      "tagline": "Interior studio site with draggable before/after sliders, services, a five-step process, gallery of four rooms and a consultation form.",
+      "category": "portfolios-blogs",
+      "site_types": [
+        "portfolio"
+      ],
+      "styles": [
+        "editorial",
+        "luxury"
+      ],
+      "effects": [
+        "scroll-animation",
+        "drag",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "how-large-language-models-work",
+      "title": "How Large Language Models Work",
+      "tagline": "A scrolling explainer that shows, step by step, how a language model chooses the next word.",
+      "category": "explainers-slides",
+      "site_types": [
+        "explainer"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "habit-tracker-app-landing-page",
+      "title": "Habit Tracker App Landing Page",
+      "tagline": "A pastel app landing page with a CSS phone that changes screens as you scroll and a tappable streak demo.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "landing-page",
+        "app-landing"
+      ],
+      "styles": [
+        "playful",
+        "minimal"
+      ],
+      "effects": [
+        "scroll-animation",
+        "marquee",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "arcade-game-studio-landing-page",
+      "title": "Arcade Game Studio Landing Page",
+      "tagline": "Pixel-art arcade landing page for a game studio, with a playable runner in the hero and a local high-score board.",
+      "category": "games-3d-toys",
+      "site_types": [
+        "landing-page",
+        "game"
+      ],
+      "styles": [
+        "retro",
+        "pixel",
+        "dark"
+      ],
+      "effects": [
+        "text-animation",
+        "marquee",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "ai-agent-startup-landing-page",
+      "title": "AI Agent Startup Landing Page",
+      "tagline": "A dark agent-platform landing page where task cards travel a live node graph and steps pin on scroll.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "saas",
+        "landing-page"
+      ],
+      "styles": [
+        "minimal",
+        "glass",
+        "dark"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "live-shopping-stream-page",
+      "title": "Live Shopping Stream Page",
+      "tagline": "A cinematic live-shopping simulation with timed products, audience chat, coupons and a working cart.",
+      "category": "games-3d-toys",
+      "site_types": [
+        "ecommerce",
+        "toy"
+      ],
+      "styles": [
+        "playful",
+        "editorial",
+        "dark"
+      ],
+      "effects": [
+        "parallax",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "painter-portfolio-and-print-shop",
+      "title": "Painter Portfolio and Print Shop",
+      "tagline": "A tactile artist portfolio with series galleries, artwork pages, and an interactive archival print shop.",
+      "category": "ecommerce",
+      "site_types": [
+        "portfolio",
+        "ecommerce"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "pet-grooming-and-boarding-website",
+      "title": "Pet Grooming and Boarding Website",
+      "tagline": "A cheerful grooming and boarding site with a size-and-coat price picker and a stay calculator that does the math.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "playful"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "sticker-shop-website",
+      "title": "Sticker Shop Website",
+      "tagline": "A cherry-and-lemon sticker shop with original art, product photos, a six-slot pack builder, and local cart.",
+      "category": "ecommerce",
+      "site_types": [
+        "ecommerce"
+      ],
+      "styles": [
+        "playful",
+        "brutalist"
+      ],
+      "effects": [
+        "drag",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "ux-designer-case-study-portfolio",
+      "title": "UX Designer Case Study Portfolio",
+      "tagline": "A process-led UX portfolio with long-form case studies, code-drawn artifacts, and clear project outcomes.",
+      "category": "portfolios-blogs",
+      "site_types": [
+        "personal",
+        "portfolio"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "drag",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "night-market-food-festival",
+      "title": "Night Market Food Festival",
+      "tagline": "Neon night-market page with a filterable vendor map, two-stage schedule, and token ticket tiers.",
+      "category": "events",
+      "site_types": [
+        "event",
+        "landing-page"
+      ],
+      "styles": [
+        "playful",
+        "dark"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "fintech-app-landing-page",
+      "title": "Fintech App Landing Page",
+      "tagline": "Midnight-mint fintech landing page with a CSS phone mockup running an animated screen loop, SVG cards and savings rings.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "landing-page",
+        "app-showcase"
+      ],
+      "styles": [
+        "minimal",
+        "glass",
+        "dark"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "short-video-feed-app",
+      "title": "Short Video Feed App",
+      "tagline": "A cinematic vertical feed with snap navigation, motion stories and tactile social controls.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "web-app"
+      ],
+      "styles": [
+        "editorial",
+        "dark"
+      ],
+      "effects": [
+        "parallax",
+        "page-transitions",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "used-car-dealership-website",
+      "title": "Used Car Dealership Website",
+      "tagline": "A modern graphite-and-yellow dealership site with real inventory filters, a payment calculator and three-car compare.",
+      "category": "ecommerce",
+      "site_types": [
+        "landing-page",
+        "ecommerce"
+      ],
+      "styles": [
+        "minimal",
+        "bold"
+      ],
+      "effects": [
+        "page-transitions",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "music-audio-visualizer",
+      "title": "Music Audio Visualizer",
+      "tagline": "Reactive Three.js 3D audio visualizer with built-in Web Audio synth track, mic input, 5 beat-reactive scenes, band mixer, and PNG capture.",
+      "category": "games-3d-toys",
+      "site_types": [
+        "app-landing",
+        "toy"
+      ],
+      "styles": [
+        "aurora",
+        "minimal",
+        "dark"
+      ],
+      "effects": [
+        "generative",
+        "3d",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "music-streaming-app-with-lyrics",
+      "title": "Music Streaming App with Lyrics",
+      "tagline": "A complete listening room with original previews, synchronized lyrics, charts, comments, and a persistent queue.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "app"
+      ],
+      "styles": [
+        "editorial",
+        "dark"
+      ],
+      "effects": [
+        "text-animation",
+        "page-transitions",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "fireworks-show-maker",
+      "title": "Fireworks Show Maker",
+      "tagline": "Compose, preview, and share a luminous fireworks show above an original city skyline.",
+      "category": "games-3d-toys",
+      "site_types": [
+        "toy"
+      ],
+      "styles": [
+        "playful",
+        "dark"
+      ],
+      "effects": [
+        "generative",
+        "drag",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "online-code-playground",
+      "title": "Online Code Playground",
+      "tagline": "Dark-mode HTML, CSS, and JS sandbox with bundled Three.js, live console, URL sharing, ZIP export, and 12 seeded pens.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "web-app",
+        "tool"
+      ],
+      "styles": [
+        "dark",
+        "technical"
+      ],
+      "effects": [
+        "3d",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "roguelike-deckbuilder-card-game",
+      "title": "Roguelike Deckbuilder Card Game",
+      "tagline": "Nautical roguelike deckbuilder where a lighthouse keeper climbs storm-wrecked floating islands with 60 cards and 20 relics.",
+      "category": "games-3d-toys",
+      "site_types": [
+        "web-app",
+        "game"
+      ],
+      "styles": [
+        "dark",
+        "nautical",
+        "tactical"
+      ],
+      "effects": [
+        "card-animations",
+        "interactive-map",
+        "procedural-svg"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "lo-fi-room-ambience-mixer",
+      "title": "Lo-fi Room Ambience Mixer",
+      "tagline": "Mix rain, fire, café murmur, vinyl, and birds in a cozy room that responds to every slider.",
+      "category": "games-3d-toys",
+      "site_types": [
+        "toy"
+      ],
+      "styles": [
+        "retro",
+        "playful",
+        "hand-drawn"
+      ],
+      "effects": [
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "spa-and-massage-website",
+      "title": "Spa and Massage Website",
+      "tagline": "A serene two-page spa site with treatments, therapist profiles, gift cards and four-step booking.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "minimal",
+        "editorial",
+        "luxury"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "rocket-launch-countdown-page",
+      "title": "Rocket Launch Countdown Page",
+      "tagline": "Night-pad countdown with a drag-to-orbit rocket and a replayable ascent.",
+      "category": "events",
+      "site_types": [
+        "event"
+      ],
+      "styles": [
+        "dark"
+      ],
+      "effects": [
+        "drag",
+        "3d"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "interactive-product-tour-page",
+      "title": "Interactive Product Tour Page",
+      "tagline": "A guided SaaS tour with chapter tabs, interactive hotspots, autoplay, and a polished code-drawn app.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "saas",
+        "landing-page"
+      ],
+      "styles": [
+        "minimal",
+        "editorial",
+        "dark"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "interactive-apartment-floor-plan-tour",
+      "title": "Interactive Apartment Floor Plan Tour",
+      "tagline": "Move from a measured floor plan to a furnished apartment, one room at a time.",
+      "category": "explainers-slides",
+      "site_types": [
+        "explainer",
+        "landing-page"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "drag",
+        "3d",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "help-center-knowledge-base",
+      "title": "Help Center Knowledge Base",
+      "tagline": "Calm help center with instant search, six category cards, article pages with TOC rails, helpfulness voting and a contact form.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "saas",
+        "docs"
+      ],
+      "styles": [
+        "minimal",
+        "swiss"
+      ],
+      "effects": [
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "cleaning-service-booking-page",
+      "title": "Cleaning Service Booking Page",
+      "tagline": "Home cleaning booking page with a live price calculator (rooms, frequency, add-ons), checklist, date picker and client-side booking.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "playful",
+        "minimal"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "editorial-restaurant-website",
+      "title": "Editorial Restaurant Website",
+      "tagline": "Editorial three-page restaurant site with big serif type, parallax strips, a priced menu and a drawn map.",
+      "category": "food-travel",
+      "site_types": [
+        "restaurant"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "text-animation",
+        "parallax"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "product-review-blog",
+      "title": "Product Review Blog",
+      "tagline": "Trusted-review template with a sortable comparison table, score badges, and verdict-driven review pages.",
+      "category": "portfolios-blogs",
+      "site_types": [
+        "blog"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "wedding-invitation-and-rsvp-website",
+      "title": "Wedding Invitation and RSVP Website",
+      "tagline": "Single-page wedding invite with a live countdown, story timeline, day schedule, guest logistics and a client-side RSVP.",
+      "category": "events",
+      "site_types": [
+        "event"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "tattoo-studio-website",
+      "title": "Tattoo Studio Website",
+      "tagline": "A dark editorial studio site with artist portfolios, SVG flash, consultations, and aftercare.",
+      "category": "portfolios-blogs",
+      "site_types": [
+        "portfolio",
+        "agency"
+      ],
+      "styles": [
+        "editorial",
+        "dark",
+        "luxury"
+      ],
+      "effects": [
+        "scroll-animation",
+        "page-transitions",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "architecture-firm-portfolio",
+      "title": "Architecture Firm Portfolio",
+      "tagline": "Architecture practice site with studio photographs, a filterable project index, project pages with drawn SVG plans, awards and contact.",
+      "category": "portfolios-blogs",
+      "site_types": [
+        "portfolio"
+      ],
+      "styles": [
+        "minimal",
+        "swiss",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "eyewear-store-website",
+      "title": "Eyewear Store Website",
+      "tagline": "Clean eyewear shop with live filters, a frame-finder quiz, swatches and local exam booking.",
+      "category": "ecommerce",
+      "site_types": [
+        "ecommerce"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "code-hosting-platform-app",
+      "title": "Code Hosting Platform App",
+      "tagline": "A complete developer code-hosting workspace with file browser, split diffs, issues, releases, and insights.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "dashboard",
+        "saas"
+      ],
+      "styles": [
+        "minimal",
+        "terminal",
+        "dark"
+      ],
+      "effects": [
+        "page-transitions",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "university-admissions-website",
+      "title": "University Admissions Website",
+      "tagline": "A confident admissions site with a program finder, cost estimator, and visit-day sign-up.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "swiss",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "management-consulting-firm-website",
+      "title": "Management Consulting Firm Website",
+      "tagline": "Single-page consulting firm site with practice areas, an insights grid, anonymized sample cases, partner portraits and contact.",
+      "category": "portfolios-blogs",
+      "site_types": [
+        "agency"
+      ],
+      "styles": [
+        "swiss",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "digital-download-shop",
+      "title": "Digital Download Shop",
+      "tagline": "Original digital goods with clear licenses, tactile previews, and an instant-download experience.",
+      "category": "ecommerce",
+      "site_types": [
+        "ecommerce"
+      ],
+      "styles": [
+        "playful",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "page-transitions",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "startup-pitch-deck-website",
+      "title": "Startup Pitch Deck Website",
+      "tagline": "A 12-slide investor deck as a website: keyboard and swipe slides, live charts, presenter notes, PDF print.",
+      "category": "explainers-slides",
+      "site_types": [
+        "slides"
+      ],
+      "styles": [
+        "minimal",
+        "editorial",
+        "dark"
+      ],
+      "effects": [
+        "page-transitions",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "private-k-12-school-website",
+      "title": "Private K-12 School Website",
+      "tagline": "A bright red-and-navy school site with day-in-the-life timelines per division and a tuition-and-aid estimator that shows its math.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "jewelry-online-store",
+      "title": "Jewelry Online Store",
+      "tagline": "An editorial jewelry shop with filters, personalization, gift wrapping and a complete client-side checkout.",
+      "category": "ecommerce",
+      "site_types": [
+        "ecommerce"
+      ],
+      "styles": [
+        "minimal",
+        "editorial",
+        "luxury"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "pizza-ordering-website",
+      "title": "Pizza Ordering Website",
+      "tagline": "A warm pizzeria menu with a live pizza builder, cart, time slots, and a complete demo order flow.",
+      "category": "ecommerce",
+      "site_types": [
+        "restaurant",
+        "ecommerce"
+      ],
+      "styles": [
+        "playful",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "campground-and-rv-park-website",
+      "title": "Campground and RV Park Website",
+      "tagline": "A campground site with an interactive map, date availability, trails, and reservation requests.",
+      "category": "food-travel",
+      "site_types": [
+        "hotel",
+        "landing-page"
+      ],
+      "styles": [
+        "editorial",
+        "warm"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "hackathon-event-page",
+      "title": "Hackathon Event Page",
+      "tagline": "Overnight-energy hackathon page with a live countdown, prize tracks, a 36-hour schedule, judges, sponsor tiles and registration.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "event",
+        "landing-page"
+      ],
+      "styles": [
+        "terminal",
+        "dark"
+      ],
+      "effects": [
+        "countdown",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "light-beam-lens-puzzle-game",
+      "title": "Light Beam Lens Puzzle Game",
+      "tagline": "A calm 3D optics puzzle with twelve handcrafted levels, glowing crystals, and thoughtful controls.",
+      "category": "games-3d-toys",
+      "site_types": [
+        "game"
+      ],
+      "styles": [
+        "aurora",
+        "glass",
+        "dark"
+      ],
+      "effects": [
+        "generative",
+        "3d",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "single-property-listing-page",
+      "title": "Single Property Listing Page",
+      "tagline": "A photo-led listing with room hotspots, a mortgage estimator, and open-house RSVP.",
+      "category": "local-business",
+      "site_types": [
+        "real-estate",
+        "landing-page"
+      ],
+      "styles": [
+        "minimal",
+        "editorial",
+        "luxury"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "telehealth-app-landing-page",
+      "title": "Telehealth App Landing Page",
+      "tagline": "A calm telehealth page with interactive booking, video visits, clear pricing, and privacy-first details.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "landing-page",
+        "app-landing"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "koi-pond-web-toy",
+      "title": "Koi Pond Web Toy",
+      "tagline": "A code-drawn koi pond with four seasons, night mode, touch ripples and a 25-minute focus timer.",
+      "category": "games-3d-toys",
+      "site_types": [
+        "toy"
+      ],
+      "styles": [
+        "minimal",
+        "dark"
+      ],
+      "effects": [
+        "generative",
+        "drag",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "developer-utilities-toolbox",
+      "title": "Developer Utilities Toolbox",
+      "tagline": "15 working browser-local developer utilities with Cmd+K jumper, favorites, history, and dark mode.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "web-app",
+        "tool"
+      ],
+      "styles": [
+        "minimal",
+        "technical"
+      ],
+      "effects": [
+        "dark-mode",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "biotech-startup-website",
+      "title": "Biotech Startup Website",
+      "tagline": "Lab-clean biotech platform site with a rotating code-drawn molecule, pipeline table and calm science motion.",
+      "category": "launch",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "minimal",
+        "swiss"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "weather-forecast-app",
+      "title": "Weather Forecast App",
+      "tagline": "Atmospheric weather app with live animated Canvas sky scenes, 10-day bars, AQI, wind compass, radar timeline, and 6 cities.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "dashboard",
+        "web-app"
+      ],
+      "styles": [
+        "minimal",
+        "glassmorphism"
+      ],
+      "effects": [
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "trending-topics-microblog",
+      "title": "Trending Topics Microblog",
+      "tagline": "A warm, interactive microblog with live trend rankings, rich post cards, and a working local composer.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "blog",
+        "dashboard"
+      ],
+      "styles": [
+        "minimal",
+        "bento",
+        "editorial"
+      ],
+      "effects": [
+        "page-transitions",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "team-chat-app-interface",
+      "title": "Team Chat App Interface",
+      "tagline": "A polished team chat workspace with channels, threads, reactions, mentions, emoji, and dark and light themes.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "saas",
+        "app"
+      ],
+      "styles": [
+        "minimal",
+        "dark"
+      ],
+      "effects": [
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "quirky-gadget-product-launch-page",
+      "title": "Quirky Gadget Product Launch Page",
+      "tagline": "A bold Memphis product launch with a draggable 3D gadget, tactile demos, and a local preorder.",
+      "category": "launch",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "playful",
+        "memphis"
+      ],
+      "effects": [
+        "scroll-animation",
+        "drag",
+        "3d"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "pet-food-subscription-page",
+      "title": "Pet Food Subscription Page",
+      "tagline": "Friendly pet food page with a plan-building quiz, live portions and prices, all client-side.",
+      "category": "landing",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "playful"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "creator-media-kit-page",
+      "title": "Creator Media Kit Page",
+      "tagline": "An editorial media kit with animated audience stats, partnership cases, rates, and a sponsor inquiry flow.",
+      "category": "portfolios-blogs",
+      "site_types": [
+        "personal",
+        "landing-page"
+      ],
+      "styles": [
+        "minimal",
+        "bento",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "browser-extension-landing-page",
+      "title": "Browser Extension Landing Page",
+      "tagline": "Workshop-dark extension page with an animated code-drawn browser mockup, feature trio, privacy manifesto and drawn install buttons.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "minimal",
+        "dark"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "movie-rating-community",
+      "title": "Movie Rating Community",
+      "tagline": "Rate original films, trade thoughtful reviews, and turn your watch history into a taste profile.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "dashboard"
+      ],
+      "styles": [
+        "retro",
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "page-transitions",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "browser-flight-simulator-game",
+      "title": "Browser Flight Simulator Game",
+      "tagline": "An instant-play low-poly Three.js island flight game with ring courses, mail drops, scored landings, and ghost replay.",
+      "category": "games-3d-toys",
+      "site_types": [
+        "toy",
+        "game"
+      ],
+      "styles": [
+        "playful",
+        "minimal"
+      ],
+      "effects": [
+        "generative",
+        "3d",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "annual-report-data-story",
+      "title": "Annual Report Data Story",
+      "tagline": "A scrolling annual report with count-up numbers, charts that draw themselves and a dot-grid office map.",
+      "category": "explainers-slides",
+      "site_types": [
+        "explainer",
+        "annual-report"
+      ],
+      "styles": [
+        "swiss",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "resume-builder-web-app",
+      "title": "Resume Builder Web App",
+      "tagline": "Edit your experience beside the printed page, check its reading order, and save a copy to take with you.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "web-app"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "drag",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "dusk-track-racing-game",
+      "title": "Dusk Track Racing Game",
+      "tagline": "Chase a banked dusk circuit, fill a drift boost, and beat the ghost of your best lap.",
+      "category": "games-3d-toys",
+      "site_types": [
+        "game"
+      ],
+      "styles": [
+        "playful"
+      ],
+      "effects": [
+        "3d",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "nutritionist-website-with-plate-builder",
+      "title": "Nutritionist Website with Plate Builder",
+      "tagline": "Fresh, practical nutrition coaching with a build-a-plate tool that turns good intentions into dinner.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "playful",
+        "minimal"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "open-world-city-driving-game",
+      "title": "Open World City Driving Game",
+      "tagline": "Walk a dusk grid, take a pool car, and finish a porch run or a lap as night falls.",
+      "category": "games-3d-toys",
+      "site_types": [
+        "game"
+      ],
+      "styles": [
+        "playful",
+        "dark"
+      ],
+      "effects": [
+        "3d",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "indie-record-label-website",
+      "title": "Indie Record Label Website",
+      "tagline": "Riso-poster record label site with generative sleeves, a tour feed, and a local vinyl variant shop.",
+      "category": "ecommerce",
+      "site_types": [
+        "landing-page",
+        "ecommerce"
+      ],
+      "styles": [
+        "retro",
+        "brutalist"
+      ],
+      "effects": [
+        "marquee",
+        "generative",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "personal-chef-service-website",
+      "title": "Personal Chef Service Website",
+      "tagline": "Moody personal-chef site with tasting-menu cards and a per-guest pricing calculator built in.",
+      "category": "food-travel",
+      "site_types": [
+        "restaurant",
+        "landing-page"
+      ],
+      "styles": [
+        "editorial",
+        "dark",
+        "luxury"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "sci-fi-arena-wave-survival-game",
+      "title": "Sci-Fi Arena Wave Survival Game",
+      "tagline": "A first-person yard shooter with one carbine, pickup cells, and waves of drones.",
+      "category": "games-3d-toys",
+      "site_types": [
+        "game"
+      ],
+      "styles": [
+        "dark"
+      ],
+      "effects": [
+        "3d",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "insurance-agency-quote-website",
+      "title": "Insurance Agency Quote Website",
+      "tagline": "A warm independent agency site with guided home, auto, and life quote paths and practical claims support.",
+      "category": "portfolios-blogs",
+      "site_types": [
+        "agency"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "jelly-squish-physics-toy",
+      "title": "Jelly Squish Physics Toy",
+      "tagline": "Poke, pull, and drop a glossy jelly with springy physics and a soft little squelch.",
+      "category": "games-3d-toys",
+      "site_types": [
+        "toy"
+      ],
+      "styles": [
+        "playful",
+        "minimal"
+      ],
+      "effects": [
+        "drag",
+        "3d",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "editorial-law-firm-website",
+      "title": "Editorial Law Firm Website",
+      "tagline": "Editorial two-page law firm site: big serif type, case results in figures and a multi-step intake form.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "parallax",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "how-the-internet-works-explainer",
+      "title": "How the Internet Works Explainer",
+      "tagline": "Follow one web request from laptop to server and back in seven scroll scenes, each with a hands-on control.",
+      "category": "explainers-slides",
+      "site_types": [
+        "explainer"
+      ],
+      "styles": [
+        "editorial",
+        "dark"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "sea-salt-brand-website",
+      "title": "Sea Salt Brand Website",
+      "tagline": "A tidal water surface opens a tactile salt shop, harvest story and marsh visit.",
+      "category": "ecommerce",
+      "site_types": [
+        "landing-page",
+        "ecommerce"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "cursor",
+        "3d"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "running-shoe-product-launch-page",
+      "title": "Running Shoe Product Launch Page",
+      "tagline": "An electric blue and volt shoe launch with original 3D rotation, product photography, and honest demo tools.",
+      "category": "ecommerce",
+      "site_types": [
+        "landing-page",
+        "ecommerce"
+      ],
+      "styles": [
+        "playful",
+        "brutalist"
+      ],
+      "effects": [
+        "scroll-animation",
+        "drag",
+        "3d"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "gelato-shop-website",
+      "title": "Gelato Shop Website",
+      "tagline": "A pastel gelato shop site with a flavor wall, dietary filters and a build-a-cup SVG configurator.",
+      "category": "food-travel",
+      "site_types": [
+        "restaurant",
+        "landing-page"
+      ],
+      "styles": [
+        "playful",
+        "hand-drawn"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "theme-park-website",
+      "title": "Theme Park Website",
+      "tagline": "A candy-colored theme park site with a filterable illustrated map and a plan-your-day checklist.",
+      "category": "landing",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "playful",
+        "bento"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "logistics-and-freight-website",
+      "title": "Logistics and Freight Website",
+      "tagline": "Bold navy-and-sand freight site with an animated route map, local tracking widget and instant quote form.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "dark",
+        "brutalist"
+      ],
+      "effects": [
+        "scroll-animation",
+        "marquee",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "interactive-3d-stream-diorama",
+      "title": "Interactive 3D Stream Diorama",
+      "tagline": "Orbit a living stream, shape its ripples, and shift the light from day to night.",
+      "category": "games-3d-toys",
+      "site_types": [
+        "toy"
+      ],
+      "styles": [
+        "minimal",
+        "glass"
+      ],
+      "effects": [
+        "drag",
+        "3d",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "draw-battle-simulator-game",
+      "title": "Draw Battle Simulator Game",
+      "tagline": "Sunny cartoon battle sandbox where you sketch rows of tiny soldiers on a meadow, paint terrain, and watch confetti clashes unfold.",
+      "category": "games-3d-toys",
+      "site_types": [
+        "interactive-toy",
+        "game"
+      ],
+      "styles": [
+        "playful",
+        "cartoon",
+        "colorful"
+      ],
+      "effects": [
+        "canvas-simulation",
+        "flocking",
+        "confetti"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "startup-waitlist-landing-page",
+      "title": "Startup Waitlist Landing Page",
+      "tagline": "Minimal waitlist page with an email capture, a queue-position counter, a referral mock and a short FAQ.",
+      "category": "launch",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "minimal",
+        "dark",
+        "brutalist"
+      ],
+      "effects": [
+        "generative",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "meal-kit-subscription-landing-page",
+      "title": "Meal Kit Subscription Landing Page",
+      "tagline": "Kitchen-fresh meal kit page with a live people × meals plan selector, weekly menu and client-side sign-up.",
+      "category": "launch",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "playful",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "surf-school-website",
+      "title": "Surf School Website",
+      "tagline": "A sun-bleached surf school site with a drawn forecast strip, lesson levels, camps and coaches.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "retro",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "parallax",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "smart-home-product-landing-page",
+      "title": "Smart Home Product Landing Page",
+      "tagline": "A warm, code-drawn smart home landing page with a clickable cutaway house showing devices and automations.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "landing-page",
+        "app-landing"
+      ],
+      "styles": [
+        "playful",
+        "minimal"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "falling-sand-physics-toy",
+      "title": "Falling Sand Physics Toy",
+      "tagline": "Paint with 16 interacting elements at 60fps: lava, water, fire, plants, acid, ice, cloners, thermal heatmap view, and shareable scenes.",
+      "category": "games-3d-toys",
+      "site_types": [
+        "toy",
+        "game"
+      ],
+      "styles": [
+        "playful",
+        "pixel",
+        "minimal"
+      ],
+      "effects": [
+        "generative",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "skincare-brand-shop",
+      "title": "Skincare Brand Shop",
+      "tagline": "Apothecary-clean skincare shop with a routine-builder quiz, ingredient-first product pages, bundles and a cart.",
+      "category": "ecommerce",
+      "site_types": [
+        "ecommerce"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "pathfinding-algorithms-visualizer",
+      "title": "Pathfinding Algorithms Visualizer",
+      "tagline": "Interactive grid, hex, maze, and city-road pathfinding lab comparing BFS, Dijkstra, Greedy Best-First, and A* with live pseudocode.",
+      "category": "explainers-slides",
+      "site_types": [
+        "explainer",
+        "tool"
+      ],
+      "styles": [
+        "minimal",
+        "editorial",
+        "clean"
+      ],
+      "effects": [
+        "interactive-canvas",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "coastal-real-estate-agency-website",
+      "title": "Coastal Real Estate Agency Website",
+      "tagline": "A coastal estate agency site with filterable listings, SVG floor plans and a live mortgage calculator.",
+      "category": "local-business",
+      "site_types": [
+        "real-estate"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "job-board-website",
+      "title": "Job Board Website",
+      "tagline": "Broadsheet job board with live salary and remote filters, job detail pages, company pages, saved jobs and a post-a-job form.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "directory"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "geometric-art-school-website",
+      "title": "Geometric Art School Website",
+      "tagline": "A primary-color art school with original art, course filters, open-day planning, and local applications.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "playful",
+        "swiss"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "podcast-episode-companion-page",
+      "title": "Podcast Episode Companion Page",
+      "tagline": "An illustrated, chapter-by-chapter companion for a long podcast episode, with charts and pulled-out lessons.",
+      "category": "explainers-slides",
+      "site_types": [
+        "blog",
+        "explainer"
+      ],
+      "styles": [
+        "editorial",
+        "hand-drawn"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "coming-soon-page",
+      "title": "Coming Soon Page",
+      "tagline": "Single-screen coming-soon page with a drifting CSS aurora, live countdown, honest email capture and a three-feature teaser.",
+      "category": "launch",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "aurora",
+        "dark"
+      ],
+      "effects": [
+        "countdown",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "particle-morph-3d-landing-page",
+      "title": "Particle Morph 3D Landing Page",
+      "tagline": "Spatial-audio headset product showcase where tens of thousands of GPU particles morph smoothly across five 3D silhouettes on scroll.",
+      "category": "landing",
+      "site_types": [
+        "landing-page",
+        "product"
+      ],
+      "styles": [
+        "dark",
+        "futuristic"
+      ],
+      "effects": [
+        "3d",
+        "particle-morph",
+        "scroll-3d",
+        "webgl-shaders"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "design-conference-website",
+      "title": "Design Conference Website",
+      "tagline": "Poster-type conference site with a cursor-reactive variable headline and a filterable two-day schedule.",
+      "category": "events",
+      "site_types": [
+        "event"
+      ],
+      "styles": [
+        "swiss",
+        "editorial"
+      ],
+      "effects": [
+        "text-animation",
+        "marquee",
+        "cursor"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "farm-shop-and-csa-website",
+      "title": "Farm Shop and CSA Website",
+      "tagline": "A warm farm website with seasonal produce, flexible CSA shares, a local shop, and visitor events.",
+      "category": "ecommerce",
+      "site_types": [
+        "ecommerce"
+      ],
+      "styles": [
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "parallax",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "compound-interest-interactive-explainer",
+      "title": "Compound Interest Interactive Explainer",
+      "tagline": "A calm, scroll-driven explainer where three sliders redraw a live chart of deposits versus compound interest.",
+      "category": "explainers-slides",
+      "site_types": [
+        "explainer"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "text-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "commercial-print-shop-website",
+      "title": "Commercial Print Shop Website",
+      "tagline": "A process-color print shop site with an instant quote calculator that shows its per-unit math on screen.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "retro",
+        "bold"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "new-home-development-website",
+      "title": "New Home Development Website",
+      "tagline": "48-townhome community sales site with interactive lot plan, 2D floor plans, and a walkable Three.js 3D model home with live upgrade pricing.",
+      "category": "ecommerce",
+      "site_types": [
+        "landing-page",
+        "ecommerce"
+      ],
+      "styles": [
+        "minimal",
+        "editorial",
+        "luxury"
+      ],
+      "effects": [
+        "scroll-animation",
+        "3d",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "danmaku-video-platform",
+      "title": "Danmaku Video Platform",
+      "tagline": "A dark, interactive video community with timed comments, a live density map, and a code-drawn player.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "app"
+      ],
+      "styles": [
+        "playful",
+        "dark"
+      ],
+      "effects": [
+        "generative",
+        "page-transitions",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "language-school-website",
+      "title": "Language School Website",
+      "tagline": "A warm school website with course filters, a placement quiz, clear tuition, and easy enrollment.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "playful",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "3d-exploded-view-product-showcase",
+      "title": "3D Exploded View Product Showcase",
+      "tagline": "A scroll-driven mechanical assembly with labeled parts, cutaway controls, and reversible playback.",
+      "category": "explainers-slides",
+      "site_types": [
+        "explainer",
+        "landing-page"
+      ],
+      "styles": [
+        "swiss",
+        "editorial",
+        "dark"
+      ],
+      "effects": [
+        "scroll-animation",
+        "3d",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "hospital-website",
+      "title": "Hospital Website",
+      "tagline": "Calm, high-contrast regional hospital portal with sample ER wait times, doctor directory, appointments, and patient portal preview.",
+      "category": "landing",
+      "site_types": [
+        "corporate",
+        "portal"
+      ],
+      "styles": [
+        "minimal",
+        "clean",
+        "modern"
+      ],
+      "effects": [
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "animated-ui-components-gallery",
+      "title": "Animated UI Components Gallery",
+      "tagline": "30 original animated React & Tailwind UI components with live props sliders, Light/Dark previews, code snippets, Copy as Prompt, and ⌘K.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "portfolio",
+        "docs"
+      ],
+      "styles": [
+        "minimal",
+        "bento",
+        "dark"
+      ],
+      "effects": [
+        "text-animation",
+        "cursor",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "family-medical-clinic-website",
+      "title": "Family Medical Clinic Website",
+      "tagline": "A warm, calm family clinic site with a filterable provider directory and same-day appointment requests.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "playful",
+        "minimal"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "therapist-private-practice-website",
+      "title": "Therapist Private Practice Website",
+      "tagline": "Calm single-page therapist practice site with approach, specialties, fees, what to expect in a first session, and a contact form.",
+      "category": "portfolios-blogs",
+      "site_types": [
+        "personal"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "crowdfunding-campaign-page",
+      "title": "Crowdfunding Campaign Page",
+      "tagline": "A warm board-game crowdfunding page with sample progress, tiers, stretch-goal unlocks and FAQ.",
+      "category": "launch",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "retro",
+        "playful"
+      ],
+      "effects": [
+        "scroll-animation",
+        "text-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "construction-company-website",
+      "title": "Construction Company Website",
+      "tagline": "Single-page construction site with a categorized project gallery, safety credentials, a five-step process and a quote form.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "minimal",
+        "swiss"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "constellation-story-map",
+      "title": "Constellation Story Map",
+      "tagline": "Drag through an illustrated night, trace old myths, and connect a constellation of your own.",
+      "category": "games-3d-toys",
+      "site_types": [
+        "explainer",
+        "toy"
+      ],
+      "styles": [
+        "playful",
+        "editorial",
+        "dark"
+      ],
+      "effects": [
+        "generative",
+        "drag",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "racing-driver-personal-website",
+      "title": "Racing Driver Personal Website",
+      "tagline": "Interactive racing driver site with a draggable 3D helmet morphing across 3 season liveries, globe calendar, and live lap telemetry.",
+      "category": "portfolios-blogs",
+      "site_types": [
+        "portfolio",
+        "3d-experience"
+      ],
+      "styles": [
+        "editorial",
+        "dark"
+      ],
+      "effects": [
+        "3d",
+        "scroll-scrub"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "parametric-lamp-designer",
+      "title": "Parametric Lamp Designer",
+      "tagline": "Shape a glowing lattice lamp with live 3D controls, curated presets, and a downloadable spec sheet.",
+      "category": "games-3d-toys",
+      "site_types": [
+        "dashboard",
+        "toy"
+      ],
+      "styles": [
+        "minimal",
+        "dark"
+      ],
+      "effects": [
+        "generative",
+        "drag",
+        "3d"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "product-documentation-website",
+      "title": "Product Documentation Website",
+      "tagline": "A guides-first three-column SDK documentation site with synced code tabs, version switching, and live try-it requests.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "docs"
+      ],
+      "styles": [
+        "minimal",
+        "editorial",
+        "dark"
+      ],
+      "effects": [
+        "page-transitions",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "neon-snake-3d-game",
+      "title": "Neon Snake 3D Game",
+      "tagline": "Steer a glowing snake on a dark grid, and take beads that pulse with a short beat.",
+      "category": "games-3d-toys",
+      "site_types": [
+        "game"
+      ],
+      "styles": [
+        "glass",
+        "dark"
+      ],
+      "effects": [
+        "3d",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "ski-resort-website",
+      "title": "Ski Resort Website",
+      "tagline": "Ski resort site with sample conditions, an interactive trail map, lift tickets, lessons and lodging.",
+      "category": "food-travel",
+      "site_types": [
+        "hotel"
+      ],
+      "styles": [
+        "editorial",
+        "luxury"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "jet-engine-interactive-explainer",
+      "title": "Jet Engine Interactive Explainer",
+      "tagline": "A scroll-driven 3D turbofan with cutaways, relative rotor speeds, live airflow, and a working throttle.",
+      "category": "explainers-slides",
+      "site_types": [
+        "explainer"
+      ],
+      "styles": [
+        "swiss",
+        "dark"
+      ],
+      "effects": [
+        "scroll-animation",
+        "3d",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "martial-arts-dojo-website",
+      "title": "Martial Arts Dojo Website",
+      "tagline": "A disciplined black-and-crimson dojo site with an animating belt path, day-filterable schedule and family pricing.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "dark",
+        "bold"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "coding-bootcamp-website",
+      "title": "Coding Bootcamp Website",
+      "tagline": "Campus-bright bootcamp site with a curriculum timeline, cohort table, sample outcomes, tuition cards and a validated application form.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "editorial",
+        "warm"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "cozy-isometric-farm-game",
+      "title": "Cozy Isometric Farm Game",
+      "tagline": "Grow a tiny garden through gentle days, with every crop and coin saved in your browser.",
+      "category": "games-3d-toys",
+      "site_types": [
+        "game"
+      ],
+      "styles": [
+        "playful",
+        "hand-drawn"
+      ],
+      "effects": [
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "private-tutor-website",
+      "title": "Private Tutor Website",
+      "tagline": "A personal tutoring site with subject guidance, sample progress, clear packages, and intro-call scheduling.",
+      "category": "portfolios-blogs",
+      "site_types": [
+        "personal",
+        "landing-page"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "dark-developer-tool-launch-page",
+      "title": "Dark Developer Tool Launch Page",
+      "tagline": "Dark CLI launch page with a typing terminal, streaming diff comments, a bar race and a ? shortcut overlay.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "minimal",
+        "terminal",
+        "dark"
+      ],
+      "effects": [
+        "scroll-animation",
+        "text-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "plant-shop-website",
+      "title": "Plant Shop Website",
+      "tagline": "Sunlit plant shop with light and pet-safe filters, care cards, pot pairing and a finder quiz.",
+      "category": "ecommerce",
+      "site_types": [
+        "ecommerce"
+      ],
+      "styles": [
+        "playful",
+        "minimal"
+      ],
+      "effects": [
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "event-venue-website",
+      "title": "Event Venue Website",
+      "tagline": "Single-page venue site with capacity tables, an interactive seating floor plan, gallery, packages and an availability enquiry.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "editorial",
+        "luxury"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "yoga-studio-website",
+      "title": "Yoga Studio Website",
+      "tagline": "Calm two-page yoga site with teacher portraits, a filterable weekly schedule, membership tiers and a booking modal.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "spend-a-billion-dollars-game",
+      "title": "Spend a Billion Dollars Game",
+      "tagline": "Inherit $100B from a fictional eccentric aunt, shop 60 sticker items, print a shareable receipt, and feel the scale of $1M vs $1B vs $1T.",
+      "category": "games-3d-toys",
+      "site_types": [
+        "interactive-toy",
+        "game"
+      ],
+      "styles": [
+        "playful",
+        "editorial",
+        "colorful"
+      ],
+      "effects": [
+        "number-counter",
+        "canvas-export",
+        "interactive-scale"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "3d-neon-breakout-arcade",
+      "title": "3D Neon Breakout Arcade",
+      "tagline": "Five neon rounds on a glass court, with shatter, sparks, and three pickups.",
+      "category": "games-3d-toys",
+      "site_types": [
+        "game"
+      ],
+      "styles": [
+        "playful",
+        "dark"
+      ],
+      "effects": [
+        "3d",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "ocean-depth-scroll-explainer",
+      "title": "Ocean Depth Scroll Explainer",
+      "tagline": "A scroll-driven dive from the sunlit surface to the abyss, with a live depth gauge and glowing creatures.",
+      "category": "explainers-slides",
+      "site_types": [
+        "explainer"
+      ],
+      "styles": [
+        "editorial",
+        "dark"
+      ],
+      "effects": [
+        "scroll-animation",
+        "cursor",
+        "generative"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "community-bank-website",
+      "title": "Community Bank Website",
+      "tagline": "A quiet-authority community bank site with a loan calculator and a CD ladder builder that does the math on screen.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "vacation-rental-booking-page",
+      "title": "Vacation Rental Booking Page",
+      "tagline": "Single-property cabin rental page with a price calendar, live price breakdown, area guide and a booking request form.",
+      "category": "food-travel",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "conference-talk-slide-deck",
+      "title": "Conference Talk Slide Deck",
+      "tagline": "Stage-black slide website with keyboard navigation, code slides with hand-rolled highlighting, an overview grid and a print handout.",
+      "category": "explainers-slides",
+      "site_types": [
+        "slide-deck",
+        "app"
+      ],
+      "styles": [
+        "dark",
+        "typography"
+      ],
+      "effects": [
+        "keyboard",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "neon-hovercar-city-runner",
+      "title": "Neon Hovercar City Runner",
+      "tagline": "Pilot a hovercar up a wet neon canyon, thread surge arches, and reach the berth.",
+      "category": "games-3d-toys",
+      "site_types": [
+        "game"
+      ],
+      "styles": [
+        "dark"
+      ],
+      "effects": [
+        "3d",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "nonprofit-donation-page",
+      "title": "Nonprofit Donation Page",
+      "tagline": "An editorial fundraising page with a live donation meter, an impact slider and a validated volunteer form.",
+      "category": "launch",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "veterinary-clinic-website",
+      "title": "Veterinary Clinic Website",
+      "tagline": "Friendly two-page vet clinic site with the vets' working portraits, services, emergency info, care tips and a client-side new-patient form.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "playful",
+        "minimal"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "daily-word-puzzle-game",
+      "title": "Daily Word Puzzle Game",
+      "tagline": "Warm-arcade five-letter word game with tile flips, a mirroring on-screen keyboard, streak stats and a copyable results row.",
+      "category": "games-3d-toys",
+      "site_types": [
+        "game"
+      ],
+      "styles": [
+        "playful",
+        "minimal"
+      ],
+      "effects": [
+        "keyboard",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "restaurant-qr-menu-page",
+      "title": "Restaurant QR Menu Page",
+      "tagline": "A warm mobile-first QR menu with allergen filters, a server tally and call-waiter.",
+      "category": "food-travel",
+      "site_types": [
+        "restaurant"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "space-dogfight-arcade-game",
+      "title": "Space Dogfight Arcade Game",
+      "tagline": "Steer a low-poly fighter, lock drones, and last as long as the shield holds.",
+      "category": "games-3d-toys",
+      "site_types": [
+        "game"
+      ],
+      "styles": [
+        "minimal",
+        "glass",
+        "dark"
+      ],
+      "effects": [
+        "3d",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "invoice-generator-tool",
+      "title": "Invoice Generator Tool",
+      "tagline": "Build, preview, and print polished invoices with reusable client details saved in your browser.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "app"
+      ],
+      "styles": [
+        "minimal",
+        "swiss",
+        "editorial"
+      ],
+      "effects": [
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "lifestyle-notes-community",
+      "title": "Lifestyle Notes Community",
+      "tagline": "A warm, image-led community with masonry notes, tactile carousels, and local social interactions.",
+      "category": "events",
+      "site_types": [
+        "community"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "drag",
+        "page-transitions",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "ai-music-generator-landing-page",
+      "title": "AI Music Generator Landing Page",
+      "tagline": "Holographic music software with original bundled audio, a real spectrum, and an honest local demo workflow.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "saas",
+        "app-landing"
+      ],
+      "styles": [
+        "aurora",
+        "glass",
+        "dark"
+      ],
+      "effects": [
+        "generative",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "link-in-bio-page",
+      "title": "Link in Bio Page",
+      "tagline": "Mobile-first link-in-bio page with the creator's portrait, big tap targets, a video card, product minis and a local email capture.",
+      "category": "portfolios-blogs",
+      "site_types": [
+        "personal"
+      ],
+      "styles": [
+        "playful",
+        "minimal"
+      ],
+      "effects": [
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "ebook-sales-landing-page",
+      "title": "Ebook Sales Landing Page",
+      "tagline": "Warm paper ebook landing page with a pointer-tilted 3D cover, chapter list, sample-chapter capture, author bio and pricing tiers.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "craft-brewery-taproom-website",
+      "title": "Craft Brewery Taproom Website",
+      "tagline": "A screen-print label-art brewery site with a filterable tap list and a flight builder that pours in code.",
+      "category": "food-travel",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "retro",
+        "hand-drawn"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "newsletter-landing-page",
+      "title": "Newsletter Landing Page",
+      "tagline": "Sign-up page for a writer's newsletter with the author's portrait, issue previews, reader quotes, an archive and a sticky subscribe form.",
+      "category": "portfolios-blogs",
+      "site_types": [
+        "personal"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "terminal-style-docs-site",
+      "title": "Terminal-Style Docs Site",
+      "tagline": "A dark, monospace docs site for a command-line tool, with an amber accent, copyable commands and / search.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "docs"
+      ],
+      "styles": [
+        "minimal",
+        "terminal",
+        "dark"
+      ],
+      "effects": [
+        "text-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "personality-quiz-funnel-page",
+      "title": "Personality Quiz Funnel Page",
+      "tagline": "An editorial eight-question quiz with personal results and an email-gated report finale.",
+      "category": "games-3d-toys",
+      "site_types": [
+        "landing-page",
+        "toy"
+      ],
+      "styles": [
+        "playful",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "page-transitions",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "hair-salon-and-barbershop-website",
+      "title": "Hair Salon and Barbershop Website",
+      "tagline": "Two-page salon site with stylist portraits, services with prices, a four-step booking flow stored in the browser.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "editorial",
+        "luxury"
+      ],
+      "effects": [
+        "scroll-animation",
+        "marquee",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "api-reference-docs-site",
+      "title": "API Reference Docs Site",
+      "tagline": "Three-column API reference with instant search, parameter tables, tabbed code samples with copy buttons and response examples.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "saas",
+        "docs"
+      ],
+      "styles": [
+        "minimal",
+        "swiss"
+      ],
+      "effects": [
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "paper-lantern-festival-page",
+      "title": "Paper Lantern Festival Page",
+      "tagline": "Write a private wish, fold a glowing paper lantern, and release it above an illustrated midnight river.",
+      "category": "games-3d-toys",
+      "site_types": [
+        "toy"
+      ],
+      "styles": [
+        "playful",
+        "editorial",
+        "dark"
+      ],
+      "effects": [
+        "generative",
+        "parallax",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "financial-advisor-website",
+      "title": "Financial Advisor Website",
+      "tagline": "Independent advisor site with a sample retirement calculator, plain-words fee table, credentials and intro-call booking.",
+      "category": "portfolios-blogs",
+      "site_types": [
+        "personal"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "recipe-blog-website",
+      "title": "Recipe Blog Website",
+      "tagline": "Kitchen-editorial recipe blog with course and diet filters, a live servings scaler, ingredient checklist, step timers and a print view.",
+      "category": "portfolios-blogs",
+      "site_types": [
+        "blog"
+      ],
+      "styles": [
+        "editorial",
+        "warm"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "animal-shelter-adoption-website",
+      "title": "Animal Shelter Adoption Website",
+      "tagline": "Two-page shelter site with a filterable adoptable-pets grid, pet stories, an adoption application and donate/volunteer sections.",
+      "category": "launch",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "playful",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "service-status-page",
+      "title": "Service Status Page",
+      "tagline": "A calm service status page with 90-day uptime bars, incident timelines, and local update subscriptions.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "dashboard",
+        "app"
+      ],
+      "styles": [
+        "minimal",
+        "swiss"
+      ],
+      "effects": [
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "hvac-heating-and-cooling-website",
+      "title": "HVAC Heating and Cooling Website",
+      "tagline": "A hot-and-cold duotone HVAC site with a sizing helper that recommends a system in plain language.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "duotone",
+        "bold"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "anime-character-run-cycle-showcase",
+      "title": "Anime Character Run Cycle Showcase",
+      "tagline": "A toon-shaded runner loops one stride on a stage you can pause, scrub and orbit.",
+      "category": "games-3d-toys",
+      "site_types": [
+        "explainer",
+        "toy"
+      ],
+      "styles": [
+        "swiss"
+      ],
+      "effects": [
+        "drag",
+        "3d",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "summer-camp-website",
+      "title": "Summer Camp Website",
+      "tagline": "Paper-cut lake-camp charm: age-group programs, a week-at-camp schedule, and sign-ups saved in the browser.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "playful",
+        "hand-drawn"
+      ],
+      "effects": [
+        "scroll-animation",
+        "parallax",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "physical-therapy-clinic-website",
+      "title": "Physical Therapy Clinic Website",
+      "tagline": "Two-page PT clinic site with conditions, approach, therapist portraits, insurance answers and a new-patient form.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "escape-room-website",
+      "title": "Escape Room Website",
+      "tagline": "Cinematic escape room site with room cards, slot booking and team packages — all client-side.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "dark"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "accounting-firm-website",
+      "title": "Accounting Firm Website",
+      "tagline": "Two-page accounting firm site with team portraits, a tax-deadline ledger, a fee estimator and consultation booking.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "podcast-show-website",
+      "title": "Podcast Show Website",
+      "tagline": "A warm podcast site with custom audio, searchable episodes, chaptered notes, guests, and subscribe tools.",
+      "category": "portfolios-blogs",
+      "site_types": [
+        "blog"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "movie-theater-showtimes-website",
+      "title": "Movie Theater Showtimes Website",
+      "tagline": "A velvet-red cinema site with a bulb-lit marquee, code-drawn posters, showtimes by day and a seat picker.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "retro",
+        "dark"
+      ],
+      "effects": [
+        "marquee",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "auto-repair-shop-website",
+      "title": "Auto Repair Shop Website",
+      "tagline": "Two-page auto repair site with price-ranged services, a booking form that captures the vehicle, warranties and a what's-that-noise FAQ.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "swiss"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "product-changelog-page",
+      "title": "Product Changelog Page",
+      "tagline": "Release-notes page with a version timeline, type filters with live counts, copyable version anchors and a drawn feed chip.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "saas",
+        "docs"
+      ],
+      "styles": [
+        "minimal",
+        "swiss"
+      ],
+      "effects": [
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "city-tourism-guide-website",
+      "title": "City Tourism Guide Website",
+      "tagline": "A sun-bright city guide with color-block categories, day itineraries, and a browser-saved trip shortlist.",
+      "category": "landing",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "playful",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "marquee",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "musician-website",
+      "title": "Musician Website",
+      "tagline": "Musician site with a custom audio player, tour dates, merch, press kit and mailing list — dark, stage-lit, fully client-side.",
+      "category": "portfolios-blogs",
+      "site_types": [
+        "personal"
+      ],
+      "styles": [
+        "editorial",
+        "dark"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "car-rental-booking-website",
+      "title": "Car Rental Booking Website",
+      "tagline": "A polished rental flow with live vehicle filtering, flexible protection options, and transparent pricing.",
+      "category": "ecommerce",
+      "site_types": [
+        "ecommerce"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "page-transitions",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "online-course-sales-page",
+      "title": "Online Course Sales Page",
+      "tagline": "Long-form course sales page with the instructor's portrait, curriculum accordion, sample results, payment plans and a plain guarantee.",
+      "category": "landing",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "playful",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "independent-pharmacy-website",
+      "title": "Independent Pharmacy Website",
+      "tagline": "A fresh green-and-tangerine pharmacy site with a seconds-long refill request, transfer steps and a delivery checker.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "playful",
+        "minimal"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "team-wiki-workspace-app",
+      "title": "Team Wiki Workspace App",
+      "tagline": "A block-based team wiki with slash commands, nested pages, table/board/calendar database views, and Markdown export.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "saas",
+        "docs"
+      ],
+      "styles": [
+        "minimal",
+        "editorial",
+        "dark"
+      ],
+      "effects": [
+        "drag",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "saas-pricing-page",
+      "title": "SaaS Pricing Page",
+      "tagline": "Standalone SaaS pricing page with a monthly/annual toggle, a live seat calculator and a sticky-header comparison table.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "pricing"
+      ],
+      "styles": [
+        "minimal",
+        "swiss"
+      ],
+      "effects": [
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "freelancer-marketplace-homepage",
+      "title": "Freelancer Marketplace Homepage",
+      "tagline": "A warm, people-first marketplace with talent search, category filters, and a guided project brief.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "landing-page",
+        "directory"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "retro-roller-rink-website",
+      "title": "Retro Roller Rink Website",
+      "tagline": "A groovy roller rink with warm photography, session filters, rental sizes, and a working party planner.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "retro",
+        "playful"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "bridal-boutique-website",
+      "title": "Bridal Boutique Website",
+      "tagline": "An editorial blush-and-wine bridal boutique with a style quiz, filterable gown collection and party-size appointments.",
+      "category": "ecommerce",
+      "site_types": [
+        "landing-page",
+        "ecommerce"
+      ],
+      "styles": [
+        "editorial",
+        "luxury"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "yacht-charter-website",
+      "title": "Yacht Charter Website",
+      "tagline": "A crisp navy-and-brass yacht charter site with fleet filters, SVG deck plans and route maps.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "minimal",
+        "swiss",
+        "luxury"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "funeral-home-website",
+      "title": "Funeral Home Website",
+      "tagline": "A gentle, dignified funeral home site with transparent pricing, a pre-planning checklist and a local guestbook.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "open-source-project-homepage",
+      "title": "Open Source Project Homepage",
+      "tagline": "Homepage for an open-source library: copyable install command, tabbed code example, feature grid, contributors and sponsor tiers.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "docs"
+      ],
+      "styles": [
+        "minimal",
+        "terminal"
+      ],
+      "effects": [
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "dental-clinic-website",
+      "title": "Dental Clinic Website",
+      "tagline": "A calm two-page clinic site with up-front price ranges, monogram team cards and a client-side booking form.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "mars-colony-builder-game",
+      "title": "Mars Colony Builder Game",
+      "tagline": "Place four structures, ride the dust storms, and house 50 colonists.",
+      "category": "games-3d-toys",
+      "site_types": [
+        "game"
+      ],
+      "styles": [
+        "glass",
+        "dark"
+      ],
+      "effects": [
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "birthday-party-invitation-page",
+      "title": "Birthday Party Invitation Page",
+      "tagline": "A joyful birthday invitation with confetti, a live countdown, gift ideas, and a browser-only RSVP.",
+      "category": "events",
+      "site_types": [
+        "event"
+      ],
+      "styles": [
+        "playful",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "generative",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "digital-marketing-agency-website",
+      "title": "Digital Marketing Agency Website",
+      "tagline": "Bold single-page marketing agency with studio photography, sample-data case studies, services, process, team and a proposal form.",
+      "category": "portfolios-blogs",
+      "site_types": [
+        "agency"
+      ],
+      "styles": [
+        "dark",
+        "brutalist"
+      ],
+      "effects": [
+        "scroll-animation",
+        "marquee",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "moving-company-quote-page",
+      "title": "Moving Company Quote Page",
+      "tagline": "A warm moving quote page with live inventory, crew estimates, and a booking request.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "florist-shop-website",
+      "title": "Florist Shop Website",
+      "tagline": "Florist shop with a bouquet catalogue, size and vase options, delivery date picker, gift message and a client-side cart.",
+      "category": "ecommerce",
+      "site_types": [
+        "ecommerce"
+      ],
+      "styles": [
+        "playful",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "news-magazine-homepage",
+      "title": "News Magazine Homepage",
+      "tagline": "Broadsheet front page with a serif masthead, dense story grid, section fronts, readable article pages and a newsletter box.",
+      "category": "local-business",
+      "site_types": [],
+      "styles": [
+        "swiss",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "driving-school-website",
+      "title": "Driving School Website",
+      "tagline": "Clear, friendly driving school site with lesson packages, coach profiles, and a practice quiz.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "playful",
+        "minimal"
+      ],
+      "effects": [
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "self-storage-facility-website",
+      "title": "Self Storage Facility Website",
+      "tagline": "A bright, friendly storage site with a drawn-to-scale size guide and a no-payment reservation flow.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "playful",
+        "bold"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "pest-control-service-website",
+      "title": "Pest Control Service Website",
+      "tagline": "A calm, reassuring pest control site with an identifier quiz that tells you what you're dealing with.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "playful",
+        "minimal"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "dance-studio-website",
+      "title": "Dance Studio Website",
+      "tagline": "Dance studio site with class filters, instructor profiles, a recital countdown and free-trial booking.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "playful",
+        "editorial",
+        "dark"
+      ],
+      "effects": [
+        "text-animation",
+        "marquee",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "safari-lodge-website",
+      "title": "Safari Lodge Website",
+      "tagline": "A golden-hour safari lodge site with suites gallery, day timeline and seasonal rates.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "editorial",
+        "dark",
+        "luxury"
+      ],
+      "effects": [
+        "scroll-animation",
+        "parallax",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "cocktail-bar-website",
+      "title": "Cocktail Bar Website",
+      "tagline": "Moody two-page cocktail bar site with a spirit-grouped drinks menu, events, private hire enquiry and table booking.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "editorial",
+        "dark"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "meeting-scheduler-booking-page",
+      "title": "Meeting Scheduler Booking Page",
+      "tagline": "A polished personal booking flow with time zone-aware slots, visitor details, and calendar downloads.",
+      "category": "saas-ai-apps",
+      "site_types": [
+        "app"
+      ],
+      "styles": [
+        "minimal"
+      ],
+      "effects": [
+        "page-transitions",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "coworking-space-website",
+      "title": "Coworking Space Website",
+      "tagline": "Coworking site with membership plans, an interactive floor map of desk and room availability, amenities, events and a tour booking form.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "museum-exhibition-website",
+      "title": "Museum Exhibition Website",
+      "tagline": "A gallery-white exhibition site with an oversized serif, zoomable object photography and timed tickets.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "drag",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "solar-installer-website",
+      "title": "Solar Installer Website",
+      "tagline": "Solar installer site with a live savings calculator, financing options, project gallery and a free assessment form.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "independent-bookstore-website",
+      "title": "Independent Bookstore Website",
+      "tagline": "Bookstore site with staff picks, events, a book club and an order-for-pickup form — warm, papery and local.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "retro",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "church-community-website",
+      "title": "Church Community Website",
+      "tagline": "Single-page church site with service times, events, a filterable sermon archive, groups, giving and plan-your-visit.",
+      "category": "events",
+      "site_types": [
+        "event"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "mortgage-broker-website",
+      "title": "Mortgage Broker Website",
+      "tagline": "A warm broker site with live mortgage math, sample rates and a client-side application starter.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "preschool-website",
+      "title": "Preschool Website",
+      "tagline": "Single-page preschool site with programs by age, a day-in-the-life timeline, teacher portraits, tuition and tour booking.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "playful",
+        "minimal"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "apartment-leasing-website",
+      "title": "Apartment Leasing Website",
+      "tagline": "A warm leasing site with live floor-plan filters, clear availability, and simple tour scheduling.",
+      "category": "local-business",
+      "site_types": [
+        "real-estate",
+        "landing-page"
+      ],
+      "styles": [
+        "editorial",
+        "luxury"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "senior-living-community-website",
+      "title": "Senior Living Community Website",
+      "tagline": "A warm, accessible senior living site with care comparisons, floor plans, dining, and tour booking.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "minimal",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "youth-sports-club-website",
+      "title": "Youth Sports Club Website",
+      "tagline": "Youth soccer site with fixtures, sortable standings, coaches, fees, registration, and parent information.",
+      "category": "events",
+      "site_types": [
+        "sports-club"
+      ],
+      "styles": [
+        "playful",
+        "editorial"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "climbing-gym-website",
+      "title": "Climbing Gym Website",
+      "tagline": "A chalk-white climbing gym site with a grade-filterable wall map and busy-times chart.",
+      "category": "local-business",
+      "site_types": [
+        "landing-page"
+      ],
+      "styles": [
+        "playful",
+        "brutalist"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    },
+    {
+      "slug": "food-truck-website",
+      "title": "Food Truck Website",
+      "tagline": "A sunlit food truck site with a weekly location map, today's menu, and a simple catering request.",
+      "category": "food-travel",
+      "site_types": [
+        "restaurant",
+        "landing-page"
+      ],
+      "styles": [
+        "playful",
+        "editorial",
+        "hand-drawn"
+      ],
+      "effects": [
+        "scroll-animation",
+        "micro-interactions"
+      ],
+      "pages": 1
+    }
+  ]
+}

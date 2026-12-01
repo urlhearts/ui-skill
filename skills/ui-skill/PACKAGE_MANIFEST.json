@@ -1,0 +1,63 @@
+{
+  "name": "ui-skill",
+  "version": "1.0.0",
+  "created": "2026-12-01",
+  "format": "portable Codex skill directory",
+  "entrypoint": "SKILL.md",
+  "archive_root": "ui-skill/",
+  "compatibility": {
+    "codex_skill_roots": ["$HOME/.codex/skills", "$CODEX_HOME/skills"],
+    "python": ">=3.10",
+    "runtime_dependencies": "Python standard library only",
+    "optional_browser_audit": "Python Playwright or Node Playwright with Firefox/WebKit"
+  },
+  "knowledge": {
+    "patterns": 39,
+    "principles": 12,
+    "styles": 14,
+    "negative_patterns": 12,
+    "template_fingerprints": 303,
+    "source_templates_included": 0
+  },
+  "defaults": {
+    "interface_language": "en",
+    "explicit_chinese_required": true,
+    "standard_routes": "6-8",
+    "substantive_sections_per_route": ">=4",
+    "compact_routes": "4-5 with explicit user evidence",
+    "low_confidence_behavior": "candidate directions only, no build artifacts"
+  },
+  "included": [
+    "SKILL.md",
+    "README.md",
+    "VERSION",
+    "CHANGELOG.md",
+    "NOTICE.md",
+    "PACKAGE_MANIFEST.json",
+    "SHA256SUMS",
+    "agents/",
+    "references/",
+    "knowledge/",
+    "provenance/",
+    "scripts/",
+    "tests/"
+  ],
+  "excluded": [
+    "templates/ source corpus",
+    "template DESIGN.md and prompt.md bodies",
+    "brand assets, images, fonts",
+    ".pytest_cache/",
+    "__pycache__/",
+    "*.pyc",
+    ".DS_Store",
+    "node_modules/",
+    "browser caches",
+    "host-specific absolute paths"
+  ],
+  "verification": {
+    "structure": "quick_validate.py reports: Skill is valid!",
+    "self_tests": "python3 -m pytest tests -q",
+    "self_tests_expected": "97 passed",
+    "smoke_test": "python3 scripts/prepare.py --brief .ui-skill/brief.json --out-dir .ui-skill"
+  }
+}

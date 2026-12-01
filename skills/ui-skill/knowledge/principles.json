@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "principles": [
+    {
+      "id": "task-first",
+      "name": "任务先于装饰",
+      "statement": "首屏和主阅读轴必须服务用户最重要的一个任务，而不是先展示品牌装饰。",
+      "use_when": [
+        "all"
+      ],
+      "application": "先写主任务，再决定首屏对象、主行动和后续信息。",
+      "test": "遮住所有装饰后，用户仍能在五秒内说出页面能做什么。",
+      "failure_mode": "通用大标题和装饰图占据首屏，核心对象没有出现。"
+    },
+    {
+      "id": "single-primary-axis",
+      "name": "单一主阅读轴",
+      "statement": "每个视口只允许一个明确的主阅读轴，其余内容围绕它形成支持。",
+      "use_when": [
+        "dashboard",
+        "saas",
+        "event",
+        "editorial",
+        "portfolio"
+      ],
+      "application": "用区域优先级和尺度差建立主轴，避免多个同权面板竞争。",
+      "test": "首屏是否有一个明显的起点和下一步。",
+      "failure_mode": "多个等宽卡片或侧栏同时抢注意力。"
+    },
+    {
+      "id": "progressive-disclosure",
+      "name": "渐进披露",
+      "statement": "先展示完成任务所需的信息，复杂设置和证据在需要时展开。",
+      "use_when": [
+        "dashboard",
+        "docs",
+        "tool",
+        "booking",
+        "ai"
+      ],
+      "application": "把高频动作放表层，把高级参数、历史与说明放入可恢复的次级层。",
+      "test": "首次使用和熟练用户是否都有合理路径。",
+      "failure_mode": "一次显示全部参数，或关键功能藏得过深。"
+    },
+    {
+      "id": "state-visibility",
+      "name": "状态可见",
+      "statement": "选择、加载、成功、空、错误和禁用状态都必须可感知且可恢复。",
+      "use_when": [
+        "booking",
+        "ecommerce",
+        "dashboard",
+        "ai",
+        "form"
+      ],
+      "application": "为每个交互定义状态文案、视觉编码和恢复动作。",
+      "test": "用户是否知道当前发生了什么，以及下一步能做什么。",
+      "failure_mode": "点击后没有反馈，或错误只显示在页面顶部。"
+    },
+    {
+      "id": "status-not-by-color",
+      "name": "状态不只靠颜色",
+      "statement": "严重度、选择和错误必须同时使用文字、形状或位置编码。",
+      "use_when": [
+        "dashboard",
+        "monitor",
+        "form",
+        "accessibility",
+        "data"
+      ],
+      "application": "状态标签包含文本，图表提供摘要，选中态同时改变边界或图标。",
+      "test": "灰度或色觉差异下是否仍能区分状态。",
+      "failure_mode": "只用红绿点区分成功与失败。"
+    },
+    {
+      "id": "content-density-rhythm",
+      "name": "密度有节奏",
+      "statement": "高密信息与留白区域应交替出现，密度由任务而非容器习惯决定。",
+      "use_when": [
+        "dashboard",
+        "editorial",
+        "catalog",
+        "report"
+      ],
+      "application": "在同一页面安排扫描区、阅读区和停顿区，避免所有区块同一密度。",
+      "test": "页面是否有清晰的高潮、缓冲和收束。",
+      "failure_mode": "全页等距卡片，或极简到信息无法比较。"
+    },
+    {
+      "id": "accessible-interaction-parity",
+      "name": "交互能力等价",
+      "statement": "鼠标、键盘、触摸和辅助技术必须能完成同一组主要任务。",
+      "use_when": [
+        "all"
+      ],
+      "application": "使用原生控件；自定义交互补足角色、名称、键盘与焦点管理。",
+      "test": "只用键盘能否完成主任务并始终看见焦点。",
+      "failure_mode": "关键动作只能拖拽、悬停或触摸。"
+    },
+    {
+      "id": "responsive-recomposition",
+      "name": "响应式重编排",
+      "statement": "移动端应重排信息优先级，而不是缩小桌面布局或删掉核心内容。",
+      "use_when": [
+        "all"
+      ],
+      "application": "明确移动端保留的对象、动作和导航替代。",
+      "test": "390px 下主任务是否完整且没有横向溢出。",
+      "failure_mode": "桌面三栏被压成窄三栏，或移动端隐藏关键筛选。"
+    },
+    {
+      "id": "material-metaphor",
+      "name": "材料隐喻统一",
+      "statement": "视觉方向应来自一个与主题相关的材料或空间隐喻，并贯穿字体、形状与动效。",
+      "use_when": [
+        "brand",
+        "portfolio",
+        "restaurant",
+        "toy",
+        "editorial"
+      ],
+      "application": "先写出隐喻，再定义边界、纹理、排版和运动；隐喻不能压过任务。",
+      "test": "移除 logo 后视觉语言是否仍与场景自洽。",
+      "failure_mode": "将流行风格贴到任何内容上而没有主题关系。"
+    },
+    {
+      "id": "readable-type-scale",
+      "name": "可读字号与测度",
+      "statement": "正文测度、行高和字号层级要支持长时间阅读和扫描。",
+      "use_when": [
+        "editorial",
+        "docs",
+        "report",
+        "blog"
+      ],
+      "application": "限制正文行宽，建立清晰标题层级，避免全大写长句。",
+      "test": "390px 与 1440px 下正文是否都易读。",
+      "failure_mode": "为了视觉张力牺牲正文可读性。"
+    },
+    {
+      "id": "honest-demo",
+      "name": "诚实演示",
+      "statement": "没有后端或真实数据时，明确标注演示状态，不伪造提交、支付或实时成功。",
+      "use_when": [
+        "all"
+      ],
+      "application": "使用本地状态并在界面中说明“仅保存在当前浏览器/演示数据”。",
+      "test": "成功反馈是否准确描述实际发生的事。",
+      "failure_mode": "展示虚假支付成功、真实库存或服务器响应。"
+    },
+    {
+      "id": "motion-with-purpose",
+      "name": "有目的的运动",
+      "statement": "动效只用于说明关系、确认操作或引导视线，并且可中断、可减少。",
+      "use_when": [
+        "playful",
+        "immersive",
+        "launch",
+        "3d",
+        "game"
+      ],
+      "application": "定义触发、持续时间、 easing 和 reduced-motion 替代。",
+      "test": "减少动态时内容与交互是否仍完整。",
+      "failure_mode": "持续漂浮、滚动劫持或无意义的粒子背景。"
+    }
+  ]
+}

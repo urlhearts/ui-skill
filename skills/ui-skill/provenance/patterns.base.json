@@ -1,0 +1,2406 @@
+{
+  "schema_version": 1,
+  "patterns": [
+    {
+      "id": "control-desk",
+      "name": "任务控制台",
+      "summary": "把实时状态、异常队列和处理动作压缩成一个可扫描的工作面。",
+      "job_tags": [
+        "monitor",
+        "triage",
+        "operate",
+        "investigate"
+      ],
+      "scenario_tags": [
+        "saas",
+        "operations",
+        "analytics",
+        "incident-response"
+      ],
+      "content_shapes": [
+        "metrics",
+        "incidents",
+        "time-series",
+        "alerts"
+      ],
+      "composition_family": "command-center",
+      "visual_affinities": [
+        "technical",
+        "calm",
+        "dense"
+      ],
+      "structure": [
+        "状态摘要先于页面标题",
+        "异常或待办队列占据主工作区",
+        "检查器只在选中对象后出现"
+      ],
+      "navigation": [
+        "按任务域切换视图",
+        "用时间窗、严重度和所有者缩小范围"
+      ],
+      "interactions": [
+        "筛选与排序",
+        "选中对象查看证据与历史",
+        "确认、分派或关闭状态"
+      ],
+      "responsive": [
+        "移动端先保留状态摘要、单队列和详情抽屉",
+        "并排比较改为可切换的纵向分组"
+      ],
+      "accessibility": [
+        "状态不能只靠颜色编码",
+        "图表和时间序列提供文本或表格摘要"
+      ],
+      "anti_patterns": [
+        "暗色监控壳叠加等权指标卡",
+        "所有数据同时铺满而没有主次"
+      ],
+      "match_tags": [
+        "dashboard",
+        "saas",
+        "operations"
+      ]
+    },
+    {
+      "id": "signal-field",
+      "name": "信号场",
+      "summary": "让连续信号或环境场成为空间本身，读数附着在局部事件上。",
+      "job_tags": [
+        "monitor",
+        "observe",
+        "explore"
+      ],
+      "scenario_tags": [
+        "operations",
+        "analytics",
+        "weather",
+        "science"
+      ],
+      "content_shapes": [
+        "metrics",
+        "time-series",
+        "signals",
+        "sensors"
+      ],
+      "composition_family": "continuous-field",
+      "visual_affinities": [
+        "technical",
+        "atmospheric",
+        "immersive"
+      ],
+      "structure": [
+        "连续场或波形承担首屏背景",
+        "关键读数锚定在峰值、异常或区域",
+        "解释文字沿时间或空间推进"
+      ],
+      "navigation": [
+        "切换时间窗口或信号层",
+        "从异常点跳到对应解释"
+      ],
+      "interactions": [
+        "缩放或刷选时间范围",
+        "悬停与聚焦显示精确读数",
+        "固定或比较异常点"
+      ],
+      "responsive": [
+        "移动端只聚焦一个时间窗和一个关键信号",
+        "多点比较改为逐项切换"
+      ],
+      "accessibility": [
+        "信号变化同时提供数值和文字",
+        "避免高频闪烁与不可暂停的动态"
+      ],
+      "anti_patterns": [
+        "把复杂数据画成不可读的装饰线",
+        "只靠色相区分多个信号"
+      ],
+      "match_tags": [
+        "dashboard",
+        "monitoring",
+        "analytics",
+        "weather"
+      ]
+    },
+    {
+      "id": "triage-queue",
+      "name": "分诊队列",
+      "summary": "以优先级和处置状态组织请求、工单或异常，并支持逐项推进。",
+      "job_tags": [
+        "triage",
+        "prioritize",
+        "assign",
+        "resolve"
+      ],
+      "scenario_tags": [
+        "operations",
+        "support",
+        "healthcare",
+        "moderation"
+      ],
+      "content_shapes": [
+        "tickets",
+        "incidents",
+        "requests",
+        "status"
+      ],
+      "composition_family": "queue-board",
+      "visual_affinities": [
+        "calm",
+        "technical",
+        "utilitarian"
+      ],
+      "structure": [
+        "队列摘要说明积压与风险",
+        "对象行同时暴露优先级、等待时间和下一步",
+        "详情沿行展开或进入侧栏"
+      ],
+      "navigation": [
+        "按队列、严重度和负责人过滤",
+        "保持当前选择在切换后可见"
+      ],
+      "interactions": [
+        "排序与批量选择",
+        "分配、升级或解决",
+        "撤销最近操作"
+      ],
+      "responsive": [
+        "移动端一次处理一个对象",
+        "批量操作降级为显式选择模式"
+      ],
+      "accessibility": [
+        "行级操作有可访问名称和快捷键说明",
+        "队列变化通过状态区播报而非抢占焦点"
+      ],
+      "anti_patterns": [
+        "用无限滚动隐藏积压规模",
+        "把状态藏在只有颜色的小圆点里"
+      ],
+      "match_tags": [
+        "dashboard",
+        "support",
+        "operations",
+        "productivity"
+      ]
+    },
+    {
+      "id": "ai-workspace",
+      "name": "AI 创作工作台",
+      "summary": "把输入、生成结果与精修控制组织成同一张可反复迭代的工作台。",
+      "job_tags": [
+        "generate",
+        "compose",
+        "refine",
+        "compare"
+      ],
+      "scenario_tags": [
+        "ai",
+        "productivity",
+        "creativity",
+        "design"
+      ],
+      "content_shapes": [
+        "prompts",
+        "generations",
+        "documents",
+        "variants"
+      ],
+      "composition_family": "split-workspace",
+      "visual_affinities": [
+        "technical",
+        "focused",
+        "expressive"
+      ],
+      "structure": [
+        "输入区与结果区形成稳定对照",
+        "最近一次结果占据主舞台",
+        "控制项按影响范围分组"
+      ],
+      "navigation": [
+        "在输入、历史和预设之间切换",
+        "当前任务始终可恢复"
+      ],
+      "interactions": [
+        "生成、停止与重试",
+        "比较变体并保留版本",
+        "调整参数后局部重生成"
+      ],
+      "responsive": [
+        "移动端使用输入、结果、设置的顺序流",
+        "比较视图改为逐项查看"
+      ],
+      "accessibility": [
+        "生成状态有文字说明和可停止操作",
+        "键盘可完成全部参数与结果浏览"
+      ],
+      "anti_patterns": [
+        "空白聊天框作为唯一入口",
+        "用持续跳动掩盖无意义的等待"
+      ],
+      "match_tags": [
+        "ai",
+        "web-app",
+        "saas",
+        "productivity"
+      ],
+      "allow_single_match": true
+    },
+    {
+      "id": "chat-copilot",
+      "name": "对话副驾",
+      "summary": "以对话线程承载任务，但把证据、建议动作和上下文放在可追踪的位置。",
+      "job_tags": [
+        "ask",
+        "assist",
+        "converse",
+        "decide"
+      ],
+      "scenario_tags": [
+        "ai",
+        "saas",
+        "support",
+        "productivity"
+      ],
+      "content_shapes": [
+        "conversation",
+        "knowledge",
+        "citations",
+        "actions"
+      ],
+      "composition_family": "conversation-thread",
+      "visual_affinities": [
+        "calm",
+        "technical",
+        "approachable"
+      ],
+      "structure": [
+        "任务上下文固定在对话上方",
+        "回答与可执行动作成对出现",
+        "引用和来源可展开"
+      ],
+      "navigation": [
+        "新建会话、恢复历史、切换上下文",
+        "关键对象可跳回原记录"
+      ],
+      "interactions": [
+        "发送与停止生成",
+        "确认建议动作",
+        "展开引用或查看差异"
+      ],
+      "responsive": [
+        "移动端保持线程和输入可达",
+        "侧栏上下文变为可折叠摘要"
+      ],
+      "accessibility": [
+        "流式输出不独占键盘焦点",
+        "为消息、状态和停止按钮提供语义"
+      ],
+      "anti_patterns": [
+        "把聊天框当作所有功能的入口",
+        "用自信语气替代来源和不确定性"
+      ],
+      "match_tags": [
+        "ai",
+        "web-app",
+        "app",
+        "community"
+      ]
+    },
+    {
+      "id": "prompt-canvas",
+      "name": "提示画布",
+      "summary": "让提示、参数、生成结果和变体比较在一个空间内并置。",
+      "job_tags": [
+        "create",
+        "iterate",
+        "compare",
+        "curate"
+      ],
+      "scenario_tags": [
+        "ai",
+        "creative",
+        "design",
+        "art"
+      ],
+      "content_shapes": [
+        "prompt",
+        "variants",
+        "outputs",
+        "parameters"
+      ],
+      "composition_family": "canvas-lab",
+      "visual_affinities": [
+        "playful",
+        "focused",
+        "experimental"
+      ],
+      "structure": [
+        "画布中心放当前产物",
+        "提示与参数作为边缘工具",
+        "历史版本形成可回看的轨迹"
+      ],
+      "navigation": [
+        "在画布、历史和收藏之间切换",
+        "选择对象时只显示相关控制"
+      ],
+      "interactions": [
+        "拖拽排序或定位",
+        "运行与比较变体",
+        "保存、分叉或回滚"
+      ],
+      "responsive": [
+        "移动端采用结果优先、工具分步展开",
+        "画布平移不能阻断主操作"
+      ],
+      "accessibility": [
+        "所有画布操作有键盘替代",
+        "选中与锁定状态有非颜色提示"
+      ],
+      "anti_patterns": [
+        "无限画布没有起点和收束",
+        "把每个工具都做成浮动玻璃面板"
+      ],
+      "match_tags": [
+        "ai",
+        "tool",
+        "art",
+        "creative"
+      ]
+    },
+    {
+      "id": "agent-flow",
+      "name": "代理流程",
+      "summary": "用节点、连线与运行记录表达自动化流程，并让人能检查每一步。",
+      "job_tags": [
+        "build",
+        "orchestrate",
+        "automate",
+        "debug"
+      ],
+      "scenario_tags": [
+        "ai",
+        "developer",
+        "workflow",
+        "automation"
+      ],
+      "content_shapes": [
+        "nodes",
+        "runs",
+        "logs",
+        "inputs"
+      ],
+      "composition_family": "flow-graph",
+      "visual_affinities": [
+        "technical",
+        "precise",
+        "calm"
+      ],
+      "structure": [
+        "流程总览先说明输入与输出",
+        "节点图承担空间关系",
+        "运行日志和当前步骤同步高亮"
+      ],
+      "navigation": [
+        "在图、运行记录和设置之间切换",
+        "从失败节点跳到日志"
+      ],
+      "interactions": [
+        "添加、连接和配置节点",
+        "运行、暂停与重放",
+        "查看输入输出差异"
+      ],
+      "responsive": [
+        "移动端以步骤列表替代大画布",
+        "关键路径保持可追踪"
+      ],
+      "accessibility": [
+        "连线与节点状态有文字标签",
+        "提供键盘增删和重排节点的路径"
+      ],
+      "anti_patterns": [
+        "把演示动画当成真实执行",
+        "节点图离开视口后失去上下文"
+      ],
+      "match_tags": [
+        "ai",
+        "tool",
+        "developer",
+        "automation"
+      ]
+    },
+    {
+      "id": "menu-ledger",
+      "name": "菜单账本",
+      "summary": "把菜品、价格、餐段与故事组织成可直接浏览和预约的编辑式账本。",
+      "job_tags": [
+        "browse",
+        "order",
+        "book",
+        "choose"
+      ],
+      "scenario_tags": [
+        "restaurant",
+        "cafe",
+        "food",
+        "hospitality",
+        "local"
+      ],
+      "content_shapes": [
+        "menu",
+        "booking",
+        "story",
+        "ingredients"
+      ],
+      "composition_family": "annotated-ledger",
+      "visual_affinities": [
+        "warm",
+        "editorial",
+        "tactile"
+      ],
+      "structure": [
+        "今日餐段或招牌菜先出现",
+        "菜单行承载名称、价格、关键说明与动作",
+        "厨房故事穿插在菜单之后而非抢占主路径"
+      ],
+      "navigation": [
+        "按餐段、饮食限制或招牌分类",
+        "菜单与预约共享一个可见入口"
+      ],
+      "interactions": [
+        "筛选菜单",
+        "展开食材与过敏信息",
+        "选择时段并确认预约"
+      ],
+      "responsive": [
+        "移动端先显示今日菜单和预约入口",
+        "双栏菜单转为单列账本，价格与动作保持对齐"
+      ],
+      "accessibility": [
+        "菜单行可用键盘展开",
+        "过敏原与预约结果不只靠颜色提示"
+      ],
+      "anti_patterns": [
+        "通用大图首屏遮住菜单",
+        "把所有菜做成同尺寸营销卡"
+      ],
+      "match_tags": [
+        "restaurant",
+        "editorial",
+        "menu"
+      ]
+    },
+    {
+      "id": "booking-calendar",
+      "name": "预约日历",
+      "summary": "把可用时段、对象信息和确认结果串成一条低摩擦预约路径。",
+      "job_tags": [
+        "book",
+        "schedule",
+        "reserve",
+        "confirm"
+      ],
+      "scenario_tags": [
+        "hospitality",
+        "healthcare",
+        "service",
+        "travel",
+        "local"
+      ],
+      "content_shapes": [
+        "slots",
+        "availability",
+        "appointment",
+        "confirmation"
+      ],
+      "composition_family": "calendar-scheduler",
+      "visual_affinities": [
+        "calm",
+        "clear",
+        "friendly"
+      ],
+      "structure": [
+        "先确定日期或服务，再显示可用时段",
+        "选择与联系信息在同一路径内",
+        "确认摘要明确时间、地点与变更方式"
+      ],
+      "navigation": [
+        "按日期、人员或服务切换",
+        "保持已选时段可见"
+      ],
+      "interactions": [
+        "浏览与筛选时段",
+        "填写最少必要信息",
+        "确认、修改或取消本地预约"
+      ],
+      "responsive": [
+        "移动端使用日期横条和单列时段",
+        "确认信息以摘要卡收束"
+      ],
+      "accessibility": [
+        "时段状态同时提供文字",
+        "表单错误与焦点移动到首个问题"
+      ],
+      "anti_patterns": [
+        "灰色禁用格没有原因说明",
+        "把真实可用性伪装成静态演示"
+      ],
+      "match_tags": [
+        "app",
+        "booking",
+        "scheduler",
+        "restaurant"
+      ]
+    },
+    {
+      "id": "indexed-catalog",
+      "name": "索引目录",
+      "summary": "用分类、属性和内容预览构建可筛选、可比较的目录浏览。",
+      "job_tags": [
+        "browse",
+        "filter",
+        "compare",
+        "discover"
+      ],
+      "scenario_tags": [
+        "ecommerce",
+        "directory",
+        "library",
+        "furniture",
+        "fashion"
+      ],
+      "content_shapes": [
+        "products",
+        "categories",
+        "specs",
+        "collections"
+      ],
+      "composition_family": "indexed-grid",
+      "visual_affinities": [
+        "minimal",
+        "editorial",
+        "precise"
+      ],
+      "structure": [
+        "分类和筛选先解释可选空间",
+        "对象以可扫描的索引项呈现",
+        "详情或比较从当前项延展"
+      ],
+      "navigation": [
+        "按分类、属性和排序切换",
+        "筛选状态持续可见且可清除"
+      ],
+      "interactions": [
+        "组合筛选",
+        "打开快速预览",
+        "加入比较或收藏"
+      ],
+      "responsive": [
+        "移动端先显示结果摘要和筛选入口",
+        "桌面多列转为单列或双列索引"
+      ],
+      "accessibility": [
+        "筛选控件有分组标签",
+        "结果变化以文本摘要播报"
+      ],
+      "anti_patterns": [
+        "无结果的空网格",
+        "多个筛选器散落且无法回退"
+      ],
+      "match_tags": [
+        "ecommerce",
+        "catalog",
+        "directory",
+        "furniture"
+      ]
+    },
+    {
+      "id": "editorial-reader",
+      "name": "编辑阅读",
+      "summary": "以阅读节奏、内容层级和可持续导航承载长文或内容集合。",
+      "job_tags": [
+        "read",
+        "discover",
+        "learn",
+        "browse"
+      ],
+      "scenario_tags": [
+        "blog",
+        "magazine",
+        "publishing",
+        "newsroom",
+        "personal"
+      ],
+      "content_shapes": [
+        "articles",
+        "chapters",
+        "media",
+        "authors"
+      ],
+      "composition_family": "reading-column",
+      "visual_affinities": [
+        "editorial",
+        "warm",
+        "literary"
+      ],
+      "structure": [
+        "标题与导语建立阅读承诺",
+        "正文保持窄测度",
+        "辅助内容在段落之间形成呼吸点"
+      ],
+      "navigation": [
+        "目录、专题和上一篇下一篇",
+        "阅读进度与当前位置可见"
+      ],
+      "interactions": [
+        "展开目录",
+        "筛选专题",
+        "保存阅读位置"
+      ],
+      "responsive": [
+        "移动端保留单栏阅读和轻量目录",
+        "宽图与引文不造成横向滚动"
+      ],
+      "accessibility": [
+        "标题层级与地标完整",
+        "装饰性动画不干扰阅读"
+      ],
+      "anti_patterns": [
+        "把所有文章压成同质卡片网格",
+        "长文使用过宽行距和低对比正文"
+      ],
+      "match_tags": [
+        "blog",
+        "editorial",
+        "article",
+        "magazine"
+      ]
+    },
+    {
+      "id": "chapter-path",
+      "name": "章节路径",
+      "summary": "把学习或解释内容拆成有序章节，让理解进度和可回看路径清晰。",
+      "job_tags": [
+        "learn",
+        "explore",
+        "understand",
+        "practice"
+      ],
+      "scenario_tags": [
+        "education",
+        "explainer",
+        "museum",
+        "science"
+      ],
+      "content_shapes": [
+        "chapters",
+        "diagrams",
+        "progress",
+        "quizzes"
+      ],
+      "composition_family": "sequence-scroll",
+      "visual_affinities": [
+        "editorial",
+        "playful",
+        "clear"
+      ],
+      "structure": [
+        "章节地图先说明学习范围",
+        "当前章节占据主阅读区",
+        "图示和解释交替推进"
+      ],
+      "navigation": [
+        "章节导航与进度",
+        "跳转到概念、示例或练习"
+      ],
+      "interactions": [
+        "展开解释层",
+        "切换示例",
+        "记录完成或返回复习"
+      ],
+      "responsive": [
+        "移动端以单章节和折叠目录为主",
+        "复杂图示支持缩放或纵向拆分"
+      ],
+      "accessibility": [
+        "进度信息可读且不催促",
+        "图示有等价文字说明"
+      ],
+      "anti_patterns": [
+        "强制线性滚动才能理解全貌",
+        "动画先于概念出现"
+      ],
+      "match_tags": [
+        "explainer",
+        "education",
+        "interactive",
+        "lesson"
+      ]
+    },
+    {
+      "id": "open-index",
+      "name": "开放索引",
+      "summary": "以搜索、分类和条目预览组织知识库或大型信息空间。",
+      "job_tags": [
+        "search",
+        "navigate",
+        "reference",
+        "find"
+      ],
+      "scenario_tags": [
+        "docs",
+        "knowledge",
+        "directory",
+        "library",
+        "support"
+      ],
+      "content_shapes": [
+        "topics",
+        "entries",
+        "search",
+        "categories"
+      ],
+      "composition_family": "directory-index",
+      "visual_affinities": [
+        "minimal",
+        "precise",
+        "calm"
+      ],
+      "structure": [
+        "搜索框与热门入口承担首屏任务",
+        "分类索引帮助形成全局地图",
+        "条目摘要指向下一步"
+      ],
+      "navigation": [
+        "按主题、类型和版本过滤",
+        "面包屑与返回路径保持可见"
+      ],
+      "interactions": [
+        "即时搜索",
+        "筛选分类",
+        "打开条目或复制链接"
+      ],
+      "responsive": [
+        "移动端搜索优先，分类折叠为抽屉",
+        "表格型索引可转为分组列表"
+      ],
+      "accessibility": [
+        "搜索有标签和建议",
+        "键盘可完成查询、选择与返回"
+      ],
+      "anti_patterns": [
+        "无结果的空白页",
+        "层级过深且没有当前位置"
+      ],
+      "match_tags": [
+        "docs",
+        "directory",
+        "search",
+        "knowledge"
+      ]
+    },
+    {
+      "id": "archive-grid",
+      "name": "档案网格",
+      "summary": "以作品、时间和元数据构成可浏览的档案，而不是单一作品秀。",
+      "job_tags": [
+        "browse",
+        "collect",
+        "curate",
+        "research"
+      ],
+      "scenario_tags": [
+        "portfolio",
+        "art",
+        "archive",
+        "photography",
+        "design",
+        "architecture"
+      ],
+      "content_shapes": [
+        "works",
+        "collections",
+        "metadata",
+        "media"
+      ],
+      "composition_family": "masonry-archive",
+      "visual_affinities": [
+        "editorial",
+        "minimal",
+        "curatorial"
+      ],
+      "structure": [
+        "档案说明和筛选先出现",
+        "作品以不规则但可预测的节奏排列",
+        "元数据与图像共同构成条目"
+      ],
+      "navigation": [
+        "按年份、类型、媒介或主题筛选",
+        "单项详情可从网格进入"
+      ],
+      "interactions": [
+        "切换筛选",
+        "打开作品详情",
+        "保存或比较条目"
+      ],
+      "responsive": [
+        "移动端变为单列档案并保留元数据",
+        "筛选以底部抽屉或折叠区呈现"
+      ],
+      "accessibility": [
+        "缩略图有替代文本",
+        "网格顺序在 DOM 和视觉上一致"
+      ],
+      "anti_patterns": [
+        "瀑布流中隐藏全部元数据",
+        "只靠悬停才能看到标题"
+      ],
+      "match_tags": [
+        "portfolio",
+        "gallery",
+        "archive",
+        "photography"
+      ]
+    },
+    {
+      "id": "product-detail",
+      "name": "产品舞台",
+      "summary": "把产品对象、变体、证据和购买/咨询动作放在同一决策场。",
+      "job_tags": [
+        "evaluate",
+        "buy",
+        "customize",
+        "learn"
+      ],
+      "scenario_tags": [
+        "ecommerce",
+        "product",
+        "retail",
+        "hardware"
+      ],
+      "content_shapes": [
+        "variants",
+        "gallery",
+        "specs",
+        "reviews",
+        "price"
+      ],
+      "composition_family": "product-stage",
+      "visual_affinities": [
+        "premium",
+        "precise",
+        "editorial"
+      ],
+      "structure": [
+        "产品本体或核心视觉先出现",
+        "变体与价格靠近主行动",
+        "证据和细节按决策顺序延展"
+      ],
+      "navigation": [
+        "在概览、细节、评价之间切换",
+        "保持当前变体与价格上下文"
+      ],
+      "interactions": [
+        "切换图片或配置",
+        "查看规格与比较",
+        "加入购物车或发起咨询"
+      ],
+      "responsive": [
+        "移动端先保留主视觉、价格和主行动",
+        "缩略图改为可滑动或分页区域"
+      ],
+      "accessibility": [
+        "配置变化有文字摘要",
+        "价格与库存错误状态清晰"
+      ],
+      "anti_patterns": [
+        "用多张无关大图拖延决策",
+        "配置变更后价格没有同步"
+      ],
+      "match_tags": [
+        "ecommerce",
+        "product",
+        "landing-page",
+        "shop"
+      ]
+    },
+    {
+      "id": "comparison-ledger",
+      "name": "比较台账",
+      "summary": "用共享属性、差异高亮和决策说明帮助用户在多个选项间做选择。",
+      "job_tags": [
+        "compare",
+        "choose",
+        "evaluate",
+        "shortlist"
+      ],
+      "scenario_tags": [
+        "ecommerce",
+        "insurance",
+        "finance",
+        "b2b",
+        "education"
+      ],
+      "content_shapes": [
+        "options",
+        "attributes",
+        "pricing",
+        "tradeoffs"
+      ],
+      "composition_family": "comparison-table",
+      "visual_affinities": [
+        "precise",
+        "calm",
+        "editorial"
+      ],
+      "structure": [
+        "先定义比较维度",
+        "选项列与属性行形成稳定矩阵",
+        "差异和推荐理由附在矩阵边缘"
+      ],
+      "navigation": [
+        "选择或移除比较项",
+        "在概览与单项详情之间切换"
+      ],
+      "interactions": [
+        "勾选比较对象",
+        "高亮差异",
+        "保存或请求下一步"
+      ],
+      "responsive": [
+        "移动端一次比较两个选项或转为分组列表",
+        "关键差异保持固定摘要"
+      ],
+      "accessibility": [
+        "表头与行标题语义正确",
+        "差异不仅通过底色表达"
+      ],
+      "anti_patterns": [
+        "无限列横向滚动作为唯一方式",
+        "推荐结论没有依据"
+      ],
+      "match_tags": [
+        "pricing",
+        "compare",
+        "ecommerce",
+        "quote"
+      ]
+    },
+    {
+      "id": "shop-shelf",
+      "name": "商店货架",
+      "summary": "通过集合、商品卡和轻量筛选营造可探索的商店前台。",
+      "job_tags": [
+        "shop",
+        "discover",
+        "add",
+        "browse"
+      ],
+      "scenario_tags": [
+        "ecommerce",
+        "retail",
+        "market",
+        "shop"
+      ],
+      "content_shapes": [
+        "products",
+        "collections",
+        "promotions",
+        "inventory"
+      ],
+      "composition_family": "shelf-grid",
+      "visual_affinities": [
+        "playful",
+        "minimal",
+        "editorial"
+      ],
+      "structure": [
+        "品牌语汇与首组商品共同开场",
+        "商品卡提供图像、名称、价格和快速动作",
+        "集合和编辑内容穿插形成节奏"
+      ],
+      "navigation": [
+        "按系列、用途、价格或新品浏览",
+        "购物袋始终可达"
+      ],
+      "interactions": [
+        "快速查看商品",
+        "加入购物袋",
+        "切换集合或排序"
+      ],
+      "responsive": [
+        "移动端按商品优先级排列，购物袋入口固定但不遮挡",
+        "筛选改为抽屉"
+      ],
+      "accessibility": [
+        "商品卡动作有名称和状态反馈",
+        "图片不承担唯一信息"
+      ],
+      "anti_patterns": [
+        "首页只展示促销横幅",
+        "商品卡信息层级完全相同"
+      ],
+      "match_tags": [
+        "ecommerce",
+        "shop",
+        "product",
+        "retail"
+      ]
+    },
+    {
+      "id": "checkout-flow",
+      "name": "结算流程",
+      "summary": "以步骤、持久摘要和清晰错误恢复完成购买或预约确认。",
+      "job_tags": [
+        "buy",
+        "pay",
+        "complete",
+        "reserve"
+      ],
+      "scenario_tags": [
+        "ecommerce",
+        "booking",
+        "subscription",
+        "service"
+      ],
+      "content_shapes": [
+        "cart",
+        "shipping",
+        "payment",
+        "confirmation"
+      ],
+      "composition_family": "guided-flow",
+      "visual_affinities": [
+        "clear",
+        "calm",
+        "trustworthy"
+      ],
+      "structure": [
+        "订单摘要贯穿各步骤",
+        "当前步骤只有一个主要任务",
+        "确认页明确已发生与未发生的事项"
+      ],
+      "navigation": [
+        "有限步骤导航与可返回路径",
+        "不在未知状态下清空选择"
+      ],
+      "interactions": [
+        "修改数量或选项",
+        "填写并校验地址/支付演示",
+        "提交本地确认"
+      ],
+      "responsive": [
+        "移动端采用单列步骤和可折叠摘要",
+        "主行动保持可见但不遮挡表单"
+      ],
+      "accessibility": [
+        "错误摘要与字段关联",
+        "提交状态与结果可被屏幕阅读器感知"
+      ],
+      "anti_patterns": [
+        "多步骤却无进度说明",
+        "用虚假支付成功结束演示"
+      ],
+      "match_tags": [
+        "ecommerce",
+        "checkout",
+        "booking",
+        "cart"
+      ]
+    },
+    {
+      "id": "service-intake",
+      "name": "服务接待",
+      "summary": "把服务说明、适配判断、报价/预约输入和下一步收束为一条可信路径。",
+      "job_tags": [
+        "request",
+        "inquire",
+        "apply",
+        "book"
+      ],
+      "scenario_tags": [
+        "services",
+        "local",
+        "agency",
+        "healthcare",
+        "professional"
+      ],
+      "content_shapes": [
+        "services",
+        "quote",
+        "form",
+        "availability"
+      ],
+      "composition_family": "intake-path",
+      "visual_affinities": [
+        "warm",
+        "professional",
+        "clear"
+      ],
+      "structure": [
+        "服务范围先说明适合谁",
+        "选择或问答帮助缩小需求",
+        "表单只询问完成下一步所需信息"
+      ],
+      "navigation": [
+        "按服务类型、地点或时间进入",
+        "隐私与响应说明靠近提交"
+      ],
+      "interactions": [
+        "选择服务",
+        "分步填写需求",
+        "提交并显示本地确认"
+      ],
+      "responsive": [
+        "移动端先显示服务摘要和联系入口",
+        "长表单拆为可恢复步骤"
+      ],
+      "accessibility": [
+        "每个字段有标签、说明和错误",
+        "提交结果与后续动作明确"
+      ],
+      "anti_patterns": [
+        "把报价伪装成确定价格",
+        "用无限表单收集无关信息"
+      ],
+      "match_tags": [
+        "service",
+        "local-business",
+        "landing-page",
+        "quote"
+      ]
+    },
+    {
+      "id": "event-program",
+      "name": "活动节目表",
+      "summary": "以日期、场次、参与者和票务信息构成可规划的活动前台。",
+      "job_tags": [
+        "attend",
+        "register",
+        "explore",
+        "plan"
+      ],
+      "scenario_tags": [
+        "events",
+        "conference",
+        "festival",
+        "community"
+      ],
+      "content_shapes": [
+        "schedule",
+        "speakers",
+        "tickets",
+        "venues"
+      ],
+      "composition_family": "program-board",
+      "visual_affinities": [
+        "energetic",
+        "editorial",
+        "clear"
+      ],
+      "structure": [
+        "活动承诺与日期先出现",
+        "节目表成为核心信息结构",
+        "注册或票务入口与议程关联"
+      ],
+      "navigation": [
+        "按日期、舞台、主题或形式筛选",
+        "收藏个人日程"
+      ],
+      "interactions": [
+        "筛选节目",
+        "查看嘉宾与地点",
+        "选择票种或登记"
+      ],
+      "responsive": [
+        "移动端按时间流排列节目",
+        "多日选择使用横向日期条"
+      ],
+      "accessibility": [
+        "日程状态有文字与时间语义",
+        "筛选与收藏可用键盘"
+      ],
+      "anti_patterns": [
+        "只放倒计时而没有节目信息",
+        "海报风格压过可读日程"
+      ],
+      "match_tags": [
+        "event",
+        "schedule",
+        "conference",
+        "festival"
+      ]
+    },
+    {
+      "id": "venue-map",
+      "name": "场地地图",
+      "summary": "把空间位置、类别和现场信息映射成可探索的场地导航。",
+      "job_tags": [
+        "locate",
+        "navigate",
+        "explore",
+        "plan"
+      ],
+      "scenario_tags": [
+        "events",
+        "festival",
+        "travel",
+        "venue",
+        "real-estate"
+      ],
+      "content_shapes": [
+        "map",
+        "vendors",
+        "stages",
+        "rooms",
+        "amenities"
+      ],
+      "composition_family": "spatial-map",
+      "visual_affinities": [
+        "playful",
+        "immersive",
+        "clear"
+      ],
+      "structure": [
+        "地图先建立空间全貌",
+        "类别图例和当前位置可见",
+        "选中地点后出现详情与路径"
+      ],
+      "navigation": [
+        "按类别筛选地点",
+        "在列表和地图之间同步选择"
+      ],
+      "interactions": [
+        "缩放/平移地图",
+        "选择地点或房间",
+        "查看路线或开放时间"
+      ],
+      "responsive": [
+        "移动端地图与列表可切换，关键地点保持可达",
+        "复杂手势提供按钮替代"
+      ],
+      "accessibility": [
+        "地点有文本名称和列表等价路径",
+        "颜色图例同时标文字"
+      ],
+      "anti_patterns": [
+        "只有鼠标悬停才能识别地点",
+        "地图作为装饰但没有导航价值"
+      ],
+      "match_tags": [
+        "event",
+        "map",
+        "festival",
+        "venue"
+      ]
+    },
+    {
+      "id": "portfolio-case",
+      "name": "案例叙事",
+      "summary": "以问题、过程、判断和结果组织可评估的专业案例。",
+      "job_tags": [
+        "present",
+        "hire",
+        "evaluate",
+        "showcase"
+      ],
+      "scenario_tags": [
+        "portfolio",
+        "freelance",
+        "agency",
+        "professional"
+      ],
+      "content_shapes": [
+        "cases",
+        "process",
+        "outcomes",
+        "services"
+      ],
+      "composition_family": "case-study",
+      "visual_affinities": [
+        "editorial",
+        "premium",
+        "confident"
+      ],
+      "structure": [
+        "一句定位和代表案例先出现",
+        "每个案例以问题—行动—结果推进",
+        "服务与联系入口来自案例证据"
+      ],
+      "navigation": [
+        "按领域或角色浏览案例",
+        "在案例内部提供章节导航"
+      ],
+      "interactions": [
+        "打开案例",
+        "切换证据或过程图",
+        "发起联系"
+      ],
+      "responsive": [
+        "移动端保留案例主线并压缩长过程",
+        "图像与结果表可纵向滚动"
+      ],
+      "accessibility": [
+        "章节和图像有语义",
+        "动效不替代内容证据"
+      ],
+      "anti_patterns": [
+        "只展示无上下文的效果图",
+        "自称专家但没有可验证产出"
+      ],
+      "match_tags": [
+        "portfolio",
+        "agency",
+        "case-study"
+      ]
+    },
+    {
+      "id": "project-blueprint",
+      "name": "项目蓝图",
+      "summary": "用图纸、阶段、规格和状态表达复杂项目的结构与进展。",
+      "job_tags": [
+        "understand",
+        "inspect",
+        "document",
+        "plan"
+      ],
+      "scenario_tags": [
+        "engineering",
+        "architecture",
+        "construction",
+        "product"
+      ],
+      "content_shapes": [
+        "drawings",
+        "specs",
+        "phases",
+        "locations"
+      ],
+      "composition_family": "blueprint-board",
+      "visual_affinities": [
+        "precise",
+        "technical",
+        "editorial"
+      ],
+      "structure": [
+        "项目范围与总览先出现",
+        "图纸或结构图承担空间理解",
+        "规格和阶段与图纸区域对应"
+      ],
+      "navigation": [
+        "按阶段、区域或专业切换",
+        "图例和标注始终可查"
+      ],
+      "interactions": [
+        "缩放/定位图纸",
+        "查看热点规格",
+        "切换阶段或版本"
+      ],
+      "responsive": [
+        "移动端把图纸拆为可缩放视图和标注列表",
+        "关键尺寸使用文本列表"
+      ],
+      "accessibility": [
+        "图纸有文字替代和清晰标注",
+        "缩放控件可用键盘"
+      ],
+      "anti_patterns": [
+        "低对比蓝图滤镜损害可读性",
+        "热点没有说明或键盘入口"
+      ],
+      "match_tags": [
+        "portfolio",
+        "architecture",
+        "explainer",
+        "blueprint"
+      ]
+    },
+    {
+      "id": "gallery-wall",
+      "name": "展陈墙",
+      "summary": "以作品、尺度和观看顺序建立接近展览的视觉体验。",
+      "job_tags": [
+        "view",
+        "curate",
+        "experience",
+        "discover"
+      ],
+      "scenario_tags": [
+        "art",
+        "gallery",
+        "photography",
+        "portfolio",
+        "museum"
+      ],
+      "content_shapes": [
+        "images",
+        "captions",
+        "collection",
+        "rooms"
+      ],
+      "composition_family": "exhibition-wall",
+      "visual_affinities": [
+        "minimal",
+        "curatorial",
+        "immersive"
+      ],
+      "structure": [
+        "首件作品或展览主题建立空间",
+        "作品之间保留可呼吸的尺度变化",
+        "说明文字与观看路径同步"
+      ],
+      "navigation": [
+        "按展厅、艺术家或年代浏览",
+        "作品详情不丢失当前展览上下文"
+      ],
+      "interactions": [
+        "切换作品",
+        "打开说明或放大",
+        "收藏或进入下一展厅"
+      ],
+      "responsive": [
+        "移动端保证单件作品完整可见",
+        "放大与切换提供触摸外替代"
+      ],
+      "accessibility": [
+        "图像说明和替代文本",
+        "键盘可浏览与打开作品"
+      ],
+      "anti_patterns": [
+        "自动轮播不可暂停",
+        "追求沉浸而让标题不可见"
+      ],
+      "match_tags": [
+        "portfolio",
+        "gallery",
+        "art",
+        "photography"
+      ]
+    },
+    {
+      "id": "playable-stage",
+      "name": "可玩舞台",
+      "summary": "把主要交互对象放在舞台中心，以最少控制形成可探索或可创作体验。",
+      "job_tags": [
+        "play",
+        "experiment",
+        "create",
+        "explore"
+      ],
+      "scenario_tags": [
+        "game",
+        "toy",
+        "music",
+        "art",
+        "play"
+      ],
+      "content_shapes": [
+        "canvas",
+        "controls",
+        "score",
+        "objects"
+      ],
+      "composition_family": "playfield",
+      "visual_affinities": [
+        "playful",
+        "immersive",
+        "tactile"
+      ],
+      "structure": [
+        "核心可玩对象占据主要视野",
+        "必要控制沿边缘组织",
+        "状态、目标和反馈与对象同一空间"
+      ],
+      "navigation": [
+        "开始、暂停与重置始终可达",
+        "帮助与设置不打断游戏状态"
+      ],
+      "interactions": [
+        "拖拽、点击或键盘操作对象",
+        "切换模式或参数",
+        "保存、分享或重开"
+      ],
+      "responsive": [
+        "移动端保证单指可完成主操作",
+        "复杂面板折叠为底部工具区"
+      ],
+      "accessibility": [
+        "每个游戏动作有键盘替代",
+        "不依赖快速闪烁传递关键信息"
+      ],
+      "anti_patterns": [
+        "首屏被玩法说明遮住",
+        "粒子效果压过可操作对象"
+      ],
+      "match_tags": [
+        "game",
+        "toy",
+        "interactive",
+        "playful"
+      ]
+    },
+    {
+      "id": "generative-canvas",
+      "name": "生成画布",
+      "summary": "通过参数、随机性、生成和收藏建立可重复的实验循环。",
+      "job_tags": [
+        "generate",
+        "tweak",
+        "save",
+        "remix"
+      ],
+      "scenario_tags": [
+        "ai",
+        "art",
+        "music",
+        "toy",
+        "creative"
+      ],
+      "content_shapes": [
+        "parameters",
+        "output",
+        "history",
+        "seeds"
+      ],
+      "composition_family": "generator-lab",
+      "visual_affinities": [
+        "experimental",
+        "playful",
+        "technical"
+      ],
+      "structure": [
+        "生成结果先于说明出现",
+        "少量关键参数靠近结果",
+        "种子、历史和收藏形成可回看路径"
+      ],
+      "navigation": [
+        "在随机、手动、历史和收藏模式间切换",
+        "当前参数可恢复"
+      ],
+      "interactions": [
+        "生成或重掷",
+        "调整参数并局部更新",
+        "保存种子或导出结果"
+      ],
+      "responsive": [
+        "移动端优先保留生成按钮和关键参数",
+        "高级参数折叠"
+      ],
+      "accessibility": [
+        "生成状态可停止且不只靠动画",
+        "结果变化提供文本反馈"
+      ],
+      "anti_patterns": [
+        "用全屏噪声掩盖生成失败",
+        "参数变化没有可理解的结果差异"
+      ],
+      "match_tags": [
+        "ai",
+        "generative",
+        "toy",
+        "art"
+      ]
+    },
+    {
+      "id": "game-hud",
+      "name": "游戏 HUD",
+      "summary": "以角色/关卡为中心，将进度、资源、目标和上下文控制叠加在游戏视图中。",
+      "job_tags": [
+        "play",
+        "progress",
+        "compete",
+        "manage"
+      ],
+      "scenario_tags": [
+        "game",
+        "esports",
+        "learning",
+        "simulation"
+      ],
+      "content_shapes": [
+        "level",
+        "score",
+        "inventory",
+        "objectives"
+      ],
+      "composition_family": "hud-frame",
+      "visual_affinities": [
+        "playful",
+        "energetic",
+        "technical"
+      ],
+      "structure": [
+        "游戏视图占据最大面积",
+        "关键资源与目标固定在边缘",
+        "临时消息短暂出现且可回看"
+      ],
+      "navigation": [
+        "关卡或模式选择位于外层框架",
+        "暂停菜单集中复杂设置"
+      ],
+      "interactions": [
+        "操控角色或对象",
+        "查看目标与背包",
+        "暂停、重试或调整设置"
+      ],
+      "responsive": [
+        "移动端控制区避让内容并支持横竖屏",
+        "次要 HUD 可折叠"
+      ],
+      "accessibility": [
+        "关键数值有可读文本和对比",
+        "可重映射控件或提供键盘方案"
+      ],
+      "anti_patterns": [
+        "HUD 遮挡核心玩法",
+        "所有系统同时弹出信息"
+      ],
+      "match_tags": [
+        "game",
+        "esports",
+        "playful",
+        "retro"
+      ]
+    },
+    {
+      "id": "interactive-toy",
+      "name": "互动玩偶",
+      "summary": "围绕一个可照料、装扮或陪伴的角色，用有限动作形成情绪反馈循环。",
+      "job_tags": [
+        "care",
+        "customize",
+        "collect",
+        "play"
+      ],
+      "scenario_tags": [
+        "toy",
+        "pet",
+        "children",
+        "wellness",
+        "play"
+      ],
+      "content_shapes": [
+        "character",
+        "items",
+        "actions",
+        "mood"
+      ],
+      "composition_family": "toy-diorama",
+      "visual_affinities": [
+        "playful",
+        "soft",
+        "tactile"
+      ],
+      "structure": [
+        "角色或宠物成为视觉中心",
+        "状态和需求用清晰小面板呈现",
+        "动作按钮围绕照料循环"
+      ],
+      "navigation": [
+        "在照料、装扮和收藏之间切换",
+        "不隐藏当前角色状态"
+      ],
+      "interactions": [
+        "喂食、清洁、玩耍等动作",
+        "更换装扮或物品",
+        "查看成长与提示"
+      ],
+      "responsive": [
+        "移动端把角色和主操作固定在同一屏",
+        "次要收藏进入可滑动面板"
+      ],
+      "accessibility": [
+        "状态同时用图形和文字",
+        "动效可暂停且不影响操作"
+      ],
+      "anti_patterns": [
+        "用惩罚性衰减制造焦虑",
+        "角色动画阻塞按钮响应"
+      ],
+      "match_tags": [
+        "toy",
+        "pet",
+        "game",
+        "playful"
+      ]
+    },
+    {
+      "id": "3d-explorer",
+      "name": "三维探索",
+      "summary": "让模型或空间成为主角，用热点、层级说明和视角控制支持理解。",
+      "job_tags": [
+        "explore",
+        "inspect",
+        "orbit",
+        "understand"
+      ],
+      "scenario_tags": [
+        "3d",
+        "education",
+        "product",
+        "real-estate",
+        "museum"
+      ],
+      "content_shapes": [
+        "model",
+        "hotspots",
+        "annotations",
+        "layers"
+      ],
+      "composition_family": "orbit-stage",
+      "visual_affinities": [
+        "immersive",
+        "precise",
+        "scientific"
+      ],
+      "structure": [
+        "模型或空间先建立整体轮廓",
+        "热点只在需要解释处出现",
+        "说明面板与当前视角同步"
+      ],
+      "navigation": [
+        "按图层、部件或区域切换",
+        "返回总览始终可见"
+      ],
+      "interactions": [
+        "旋转/缩放/平移",
+        "选择热点",
+        "切换图层或剖切"
+      ],
+      "responsive": [
+        "移动端使用简化轨道和热点列表",
+        "手势均有按钮替代"
+      ],
+      "accessibility": [
+        "3D 内容提供文字摘要",
+        "热点可键盘遍历"
+      ],
+      "anti_patterns": [
+        "自动旋转不可停止",
+        "无 WebGL 时没有内容降级"
+      ],
+      "match_tags": [
+        "3d",
+        "explainer",
+        "3d-experience",
+        "interactive"
+      ]
+    },
+    {
+      "id": "product-story",
+      "name": "产品故事",
+      "summary": "用章节化叙事把产品时刻、功能证据和行动自然地连接起来。",
+      "job_tags": [
+        "explain",
+        "launch",
+        "discover",
+        "evaluate"
+      ],
+      "scenario_tags": [
+        "product",
+        "launch",
+        "hardware",
+        "saas"
+      ],
+      "content_shapes": [
+        "chapters",
+        "features",
+        "proof",
+        "cta"
+      ],
+      "composition_family": "scroll-story",
+      "visual_affinities": [
+        "cinematic",
+        "editorial",
+        "premium"
+      ],
+      "structure": [
+        "一个具体产品时刻开场",
+        "每个章节只解释一个价值转折",
+        "功能证据和主行动在叙事后收束"
+      ],
+      "navigation": [
+        "章节进度与跳转",
+        "从功能证据回到产品行动"
+      ],
+      "interactions": [
+        "章节滚动或切换",
+        "展开功能细节",
+        "进入试用或购买"
+      ],
+      "responsive": [
+        "移动端重排为单章节连续阅读",
+        "固定媒体退出以释放空间"
+      ],
+      "accessibility": [
+        "滚动动画不劫持页面",
+        "所有章节内容在无动画时仍可读"
+      ],
+      "anti_patterns": [
+        "把产品藏在长动画之后",
+        "每屏都用同一套大标题模板"
+      ],
+      "match_tags": [
+        "product",
+        "landing-page",
+        "launch",
+        "ecommerce"
+      ]
+    },
+    {
+      "id": "launch-sequence",
+      "name": "发布倒计时",
+      "summary": "用时间、承诺、证据和登记动作制造发布前的高能入口。",
+      "job_tags": [
+        "launch",
+        "announce",
+        "join",
+        "share"
+      ],
+      "scenario_tags": [
+        "launch",
+        "event",
+        "app",
+        "crypto",
+        "product"
+      ],
+      "content_shapes": [
+        "countdown",
+        "proof",
+        "signup",
+        "updates"
+      ],
+      "composition_family": "launch-poster",
+      "visual_affinities": [
+        "bold",
+        "energetic",
+        "futuristic"
+      ],
+      "structure": [
+        "发布对象与时间成为首屏信息",
+        "倒计时服从日期而非替代信息",
+        "证据与登记动作紧随承诺"
+      ],
+      "navigation": [
+        "了解产品、查看更新、登记提醒",
+        "保持隐私与联系说明可见"
+      ],
+      "interactions": [
+        "查看倒计时",
+        "提交提醒或候补登记",
+        "分享发布页"
+      ],
+      "responsive": [
+        "移动端缩短装饰并保留时间与登记",
+        "倒计时字号随宽度缩放"
+      ],
+      "accessibility": [
+        "倒计时可读且不会每秒播报",
+        "动效尊重减少动态设置"
+      ],
+      "anti_patterns": [
+        "只制造紧迫感而不说明发布什么",
+        "虚构名额或倒计时"
+      ],
+      "match_tags": [
+        "countdown",
+        "rocket",
+        "launch"
+      ]
+    },
+    {
+      "id": "metrics-report",
+      "name": "指标报告",
+      "summary": "以关键结论、指标证据和解释层级构成可快速理解的数据报告。",
+      "job_tags": [
+        "understand",
+        "analyze",
+        "present",
+        "compare"
+      ],
+      "scenario_tags": [
+        "analytics",
+        "finance",
+        "annual-report",
+        "research",
+        "business"
+      ],
+      "content_shapes": [
+        "kpis",
+        "charts",
+        "findings",
+        "periods"
+      ],
+      "composition_family": "narrative-report",
+      "visual_affinities": [
+        "precise",
+        "editorial",
+        "calm"
+      ],
+      "structure": [
+        "结论摘要先于图表墙",
+        "每个指标说明时间范围与口径",
+        "图表与解释成对出现"
+      ],
+      "navigation": [
+        "按章节、周期或维度浏览",
+        "从摘要跳到支撑数据"
+      ],
+      "interactions": [
+        "切换周期或维度",
+        "查看图表数据",
+        "导出或分享报告"
+      ],
+      "responsive": [
+        "移动端优先保留结论和单图",
+        "宽表转为分组指标列表"
+      ],
+      "accessibility": [
+        "图表有标题、摘要和数据替代",
+        "数字单位与变化方向清晰"
+      ],
+      "anti_patterns": [
+        "只堆 KPI 卡没有结论",
+        "截断坐标轴夸大变化"
+      ],
+      "match_tags": [
+        "dashboard",
+        "annual-report",
+        "analytics",
+        "report"
+      ]
+    },
+    {
+      "id": "data-story",
+      "name": "数据叙事",
+      "summary": "用滚动或分步结构把数据、注释和结论组织成可验证的叙事。",
+      "job_tags": [
+        "explain",
+        "explore",
+        "compare",
+        "persuade"
+      ],
+      "scenario_tags": [
+        "data",
+        "research",
+        "journalism",
+        "education",
+        "report"
+      ],
+      "content_shapes": [
+        "datasets",
+        "charts",
+        "annotations",
+        "sources"
+      ],
+      "composition_family": "scrollytelling",
+      "visual_affinities": [
+        "editorial",
+        "scientific",
+        "atmospheric"
+      ],
+      "structure": [
+        "核心问题先出现",
+        "图表随叙事步骤聚焦不同证据",
+        "来源和方法在结论附近可查"
+      ],
+      "navigation": [
+        "章节导航与图表明细",
+        "允许跳读和回看"
+      ],
+      "interactions": [
+        "推进叙事步骤",
+        "高亮数据子集",
+        "查看来源或切换视图"
+      ],
+      "responsive": [
+        "移动端图表按步骤重排，不强制横向滚动",
+        "文本始终排在图表之前或之后而非被遮住"
+      ],
+      "accessibility": [
+        "图表焦点变化有文字同步",
+        "提供静态完整视图"
+      ],
+      "anti_patterns": [
+        "滚动劫持和不可逆动画",
+        "数据来源隐藏在页尾且不可达"
+      ],
+      "match_tags": [
+        "explainer",
+        "annual-report",
+        "data",
+        "interactive"
+      ]
+    },
+    {
+      "id": "docs-reference",
+      "name": "文档参考",
+      "summary": "用全局导航、正文和页内目录支持查找、阅读与复制代码。",
+      "job_tags": [
+        "learn",
+        "integrate",
+        "debug",
+        "reference"
+      ],
+      "scenario_tags": [
+        "docs",
+        "developer",
+        "api",
+        "product"
+      ],
+      "content_shapes": [
+        "api",
+        "parameters",
+        "examples",
+        "guides"
+      ],
+      "composition_family": "three-pane-docs",
+      "visual_affinities": [
+        "minimal",
+        "technical",
+        "precise"
+      ],
+      "structure": [
+        "全局导航解释文档空间",
+        "正文保持单一阅读轴",
+        "页内目录与代码示例就近辅助"
+      ],
+      "navigation": [
+        "按产品、版本、指南或 API 切换",
+        "面包屑与上一页下一页"
+      ],
+      "interactions": [
+        "搜索文档",
+        "切换代码示例语言",
+        "复制代码或链接"
+      ],
+      "responsive": [
+        "移动端折叠全局导航和页内目录",
+        "宽代码块内部滚动而不撑破页面"
+      ],
+      "accessibility": [
+        "标题层级、链接和代码语义正确",
+        "复制按钮有明确状态"
+      ],
+      "anti_patterns": [
+        "把文档做成营销落地页",
+        "代码块不可键盘滚动或复制"
+      ],
+      "match_tags": [
+        "docs",
+        "api",
+        "developer",
+        "reference"
+      ]
+    },
+    {
+      "id": "api-explorer",
+      "name": "API 工作台",
+      "summary": "把端点、请求参数、发送动作和响应证据放在同一个调试空间。",
+      "job_tags": [
+        "test",
+        "inspect",
+        "debug",
+        "integrate"
+      ],
+      "scenario_tags": [
+        "api",
+        "developer",
+        "docs",
+        "technical"
+      ],
+      "content_shapes": [
+        "endpoints",
+        "requests",
+        "responses",
+        "schemas"
+      ],
+      "composition_family": "request-workbench",
+      "visual_affinities": [
+        "technical",
+        "precise",
+        "dense"
+      ],
+      "structure": [
+        "端点导航说明 API 范围",
+        "请求构造与分析结果并置",
+        "响应状态和错误证据清晰"
+      ],
+      "navigation": [
+        "按资源、版本或方法选择端点",
+        "保留最近请求"
+      ],
+      "interactions": [
+        "填写参数",
+        "发送演示请求",
+        "查看响应与复制示例"
+      ],
+      "responsive": [
+        "移动端按端点、请求、响应分步切换",
+        "代码区可横向滚动但页面不溢出"
+      ],
+      "accessibility": [
+        "表单与响应有标签和状态",
+        "方法、状态码不能只靠颜色"
+      ],
+      "anti_patterns": [
+        "伪造真实 API 成功",
+        "把响应藏在不可关闭的弹窗"
+      ],
+      "match_tags": [
+        "docs",
+        "api",
+        "tool",
+        "developer"
+      ]
+    },
+    {
+      "id": "community-feed",
+      "name": "社区流",
+      "summary": "以发布、讨论、关系和发现构成持续更新的社区空间。",
+      "job_tags": [
+        "share",
+        "discuss",
+        "follow",
+        "discover"
+      ],
+      "scenario_tags": [
+        "community",
+        "social",
+        "forum",
+        "creator"
+      ],
+      "content_shapes": [
+        "posts",
+        "comments",
+        "profiles",
+        "topics"
+      ],
+      "composition_family": "activity-feed",
+      "visual_affinities": [
+        "friendly",
+        "editorial",
+        "lively"
+      ],
+      "structure": [
+        "社区主题与发布入口先出现",
+        "信息流承载主要内容",
+        "关系与话题从帖子自然延展"
+      ],
+      "navigation": [
+        "按最新、热门或关注筛选",
+        "话题与个人页保持返回路径"
+      ],
+      "interactions": [
+        "发布或回复",
+        "点赞/收藏",
+        "过滤或关注话题"
+      ],
+      "responsive": [
+        "移动端保持单列信息流和固定发布入口",
+        "侧栏内容移入抽屉"
+      ],
+      "accessibility": [
+        "帖子结构、时间与作者可读",
+        "实时更新不打断当前输入"
+      ],
+      "anti_patterns": [
+        "无限流没有空状态和加载说明",
+        "互动只靠图标没有名称"
+      ],
+      "match_tags": [
+        "community",
+        "blog",
+        "app",
+        "social"
+      ]
+    },
+    {
+      "id": "travel-itinerary",
+      "name": "旅行行程",
+      "summary": "以日期、地点、交通和预订信息组织可执行的旅行计划。",
+      "job_tags": [
+        "plan",
+        "book",
+        "explore",
+        "organize"
+      ],
+      "scenario_tags": [
+        "travel",
+        "hotel",
+        "tour",
+        "tourism"
+      ],
+      "content_shapes": [
+        "days",
+        "places",
+        "bookings",
+        "notes"
+      ],
+      "composition_family": "itinerary-timeline",
+      "visual_affinities": [
+        "warm",
+        "editorial",
+        "adventurous"
+      ],
+      "structure": [
+        "目的地与日期建立计划范围",
+        "按天或地点组织行程主轴",
+        "预订摘要和注意事项就近出现"
+      ],
+      "navigation": [
+        "按天、地图或预订状态切换",
+        "当前日期与地点始终可见"
+      ],
+      "interactions": [
+        "增删或调整行程项",
+        "查看地点详情",
+        "确认本地预订"
+      ],
+      "responsive": [
+        "移动端以单日时间流为主",
+        "地图与列表可切换"
+      ],
+      "accessibility": [
+        "时间顺序与地点标签有语义",
+        "拖拽调整有键盘替代"
+      ],
+      "anti_patterns": [
+        "把行程做成无法操作的长文章",
+        "地点信息没有开放时间或交通提示"
+      ],
+      "match_tags": [
+        "travel",
+        "hotel",
+        "itinerary",
+        "booking"
+      ]
+    },
+    {
+      "id": "real-estate-listing",
+      "name": "房源索引",
+      "summary": "用地点、价格、空间、设施和联系动作构成可比较的房源浏览。",
+      "job_tags": [
+        "search",
+        "compare",
+        "inquire",
+        "tour"
+      ],
+      "scenario_tags": [
+        "real-estate",
+        "property",
+        "rental",
+        "hotel"
+      ],
+      "content_shapes": [
+        "listings",
+        "rooms",
+        "amenities",
+        "pricing"
+      ],
+      "composition_family": "listing-ledger",
+      "visual_affinities": [
+        "editorial",
+        "trustworthy",
+        "premium"
+      ],
+      "structure": [
+        "房源搜索条件与结果数量先出现",
+        "房源卡突出地点、价格和关键空间",
+        "详情页把图片、设施与联系动作串起"
+      ],
+      "navigation": [
+        "按地点、价格、房型或设施筛选",
+        "地图与列表选择同步"
+      ],
+      "interactions": [
+        "保存房源",
+        "比较或查看详情",
+        "发起看房/咨询"
+      ],
+      "responsive": [
+        "移动端先显示筛选摘要和单列房源",
+        "地图作为可切换视图"
+      ],
+      "accessibility": [
+        "价格、面积和单位完整可读",
+        "表单和筛选有明确标签"
+      ],
+      "anti_patterns": [
+        "滤镜图片掩盖真实空间",
+        "价格缺少周期或费用说明"
+      ],
+      "match_tags": [
+        "real-estate",
+        "listing",
+        "property",
+        "hotel"
+      ]
+    },
+    {
+      "id": "impact-ledger",
+      "name": "影响账本",
+      "summary": "用真实需求、捐赠选择与资金去向组织可信的公益行动路径。",
+      "job_tags": [
+        "donate",
+        "support",
+        "discover",
+        "understand",
+        "contribute"
+      ],
+      "scenario_tags": [
+        "nonprofit",
+        "charity",
+        "community",
+        "food",
+        "social-impact"
+      ],
+      "content_shapes": [
+        "campaigns",
+        "impact",
+        "donation",
+        "story",
+        "amounts"
+      ],
+      "composition_family": "impact-ledger",
+      "visual_affinities": [
+        "warm",
+        "trustworthy",
+        "editorial",
+        "calm"
+      ],
+      "structure": [
+        "当前需求与受益人证据先于劝捐动作",
+        "捐赠金额、频率和用途在同一决策带中说明",
+        "资金去向与影响结果沿同一条账本路径继续展开"
+      ],
+      "navigation": [
+        "按议题、地区或紧迫度筛选",
+        "在需求、捐赠与去向之间保留当前位置"
+      ],
+      "interactions": [
+        "选择金额或自定义金额",
+        "查看资金用途与影响明细",
+        "提交本地演示捐赠并看到明确结果"
+      ],
+      "responsive": [
+        "移动端先显示需求证据和金额选择",
+        "去向明细转为可展开的纵向账本"
+      ],
+      "accessibility": [
+        "金额、频率和货币单位完整可读",
+        "捐赠结果与错误同时使用文字和状态区域"
+      ],
+      "anti_patterns": [
+        "用情绪操控替代真实需求证据",
+        "金额没有用途或影响说明",
+        "把公益页面做成通用营销落地页"
+      ],
+      "match_tags": [
+        "nonprofit",
+        "charity",
+        "donation",
+        "impact",
+        "community"
+      ]
+    }
+  ]
+}

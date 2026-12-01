@@ -1,0 +1,168 @@
+# UI Skill
+
+**Turn one sentence into a designed, buildable, browser-tested interface.**
+
+UI Skill is a portable Agent Skill for Codex, Claude Code, Cursor, Gemini CLI, Cline, Zed, Warp, OpenCode, and other runtimes that support the open `SKILL.md` convention.
+
+Instead of stuffing 300+ templates into the model context, it retrieves from a distilled design system:
+
+- **39 structural pattern cards** for information architecture and page roles
+- **12 design principle cards** for composition and decision-making
+- **14 style capsules** for deliberate visual variety
+- **12 negative patterns** to prevent generic, repetitive output
+- **303 template fingerprints** that preserve the visual diversity of the original corpus without copying template bodies, brands, code, or assets
+
+The result is a structured design contract, a reusable build prompt, a multi-page runnable website, and evidence from automated browser checks.
+
+
+## Preview
+
+Examples generated from different scenarios. Each uses a different composition family rather than a recolored version of the same page.
+
+| Healthcare | Cultural exhibition | Specialty coffee |
+| --- | --- | --- |
+| ![Aster Lane clinic website](docs/previews/healthcare.jpg) | ![The River Remembers exhibition website](docs/previews/museum.jpg) | ![Half Light coffee website](docs/previews/coffee.jpg) |
+
+## Install
+
+Install globally for Codex:
+
+```bash
+npx skills add urlhearts/ui-skill --skill ui-skill -g -y
+```
+
+Install for several agents at once:
+
+```bash
+npx skills add urlhearts/ui-skill \
+  --skill ui-skill \
+  --agent codex claude-code cursor gemini-cli opencode \
+  -g -y
+```
+
+Install for every supported agent:
+
+```bash
+npx skills add urlhearts/ui-skill --skill ui-skill --agent '*' -g -y
+```
+
+Then start a new agent task and invoke `$ui-skill` with a product idea.
+
+### Codex's native GitHub installer
+
+```bash
+python3 ~/.codex/skills/.system/skill-installer/scripts/install-skill-from-github.py \
+  --repo urlhearts/ui-skill \
+  --path skills/ui-skill
+```
+
+### Manual installation
+
+Copy only the skill directory, not the repository root:
+
+```bash
+git clone https://github.com/urlhearts/ui-skill.git /tmp/ui-skill-repo
+cp -R /tmp/ui-skill-repo/skills/ui-skill ~/.codex/skills/ui-skill
+```
+
+Use `~/.claude/skills/ui-skill` for Claude Code or `~/.agents/skills/ui-skill` for agents that share the standard global skill directory. See [docs/installation.md](docs/installation.md) for the full matrix.
+
+## What it does
+
+```text
+one-sentence request
+  -> structured brief + evidence
+  -> confidence gate
+  -> pattern / principle / style / fingerprint retrieval
+  -> DesignSpec
+  -> DESIGN.md + prompt.md
+  -> 6-8 connected routes with substantive content
+  -> browser audit + interaction test + screenshot review
+```
+
+When the request is ambiguous, the skill stops at **2-3 candidate directions** instead of forcing an unrelated template onto the problem.
+
+## Design defaults
+
+| Area | Default |
+| --- | --- |
+| Interface language | **English**; Chinese requires an explicit request |
+| Site scope | **6-8 real routes** for a standard website |
+| Page depth | At least **4 substantive sections** per route |
+| Compact mode | 4-5 routes only with explicit user evidence |
+| Low confidence | Candidate directions only; no site build |
+| Context budget | 3-5 patterns, 2-3 principles, 1 style, 1 negative pattern, max 3 fingerprints per direction |
+
+## Why fingerprints instead of template dumps?
+
+The original 303-template corpus is valuable because it captures many distinct spatial and visual ideas. Copying all 303 documents into the context would be expensive, inconsistent, and likely to collapse into superficial imitation.
+
+A fingerprint keeps only design-bearing signals: silhouette, anchor object, composition family, depth behavior, shape grammar, material treatment, typography behavior, visual motif, and anti-patterns. Pattern cards decide **what the page must communicate**; fingerprints decide **how the composition can feel different**. The skill combines the two rather than reproducing a source template.
+
+Template source documents, extracted prompts, source copy, brands, images, fonts, icons, and code are not included in the runtime package.
+
+## Requirements
+
+- Python 3.10+
+- `pytest` for the test suite
+- Playwright with Firefox or WebKit for browser audit; optional only if you do not need browser verification
+
+The core brief, retrieval, design contract, and prompt generation use the Python standard library only.
+
+## Verify locally
+
+```bash
+npx skills add urlhearts/ui-skill --skill ui-skill -g -y
+export SKILL_DIR="$HOME/.codex/skills/ui-skill"
+python3 -m pytest "$SKILL_DIR/tests" -q
+```
+
+Expected result:
+
+```text
+97 passed
+```
+
+Validate the portable skill structure with Codex's bundled validator:
+
+```bash
+python3 "$HOME/.codex/skills/.system/skill-creator/scripts/quick_validate.py" \
+  "$SKILL_DIR"
+```
+
+Expected result:
+
+```text
+Skill is valid!
+```
+
+## Repository layout
+
+```text
+.
+├── skills/
+│   └── ui-skill/          # installable skill
+│       ├── SKILL.md
+│       ├── agents/
+│       ├── knowledge/
+│       ├── references/
+│       ├── scripts/
+│       ├── tests/
+│       └── provenance/
+├── docs/
+└── .github/workflows/
+```
+
+`provenance/` is for development-time attribution and coverage auditing; it is not loaded during normal generation.
+
+## Documentation
+
+- [Skill usage and internals](skills/ui-skill/README.md)
+- [Installation matrix](docs/installation.md)
+- [Changelog](skills/ui-skill/CHANGELOG.md)
+
+## License and attribution
+
+This project is distributed under **CC BY-NC 4.0**. The design-space research refers to [liyupi/awesome-vibe-coding-websites](https://github.com/liyupi/awesome-vibe-coding-websites), which is also licensed under CC BY-NC 4.0. The source corpus is not included. See [NOTICE.md](skills/ui-skill/NOTICE.md) and [LICENSE](LICENSE) for attribution and scope.
+
+Commercial licensing requires separate permission from the relevant rights holders.

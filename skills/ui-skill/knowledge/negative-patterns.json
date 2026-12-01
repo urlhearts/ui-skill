@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "patterns": [
+    {
+      "id": "generic-saas-hero",
+      "name": "通用 SaaS 首屏",
+      "tags": [
+        "landing",
+        "saas",
+        "product",
+        "launch"
+      ],
+      "pattern": "小号 eyebrow + 巨大居中标题 + 渐变光斑 + 三张等宽功能卡。",
+      "why_bad": "首屏没有产品自己的对象、内容或可操作路径。",
+      "replace_with": "从一个真实内容对象、工作台状态或任务入口开始。",
+      "check": "遮住导航和按钮后，首屏是否仍能说明产品如何工作。"
+    },
+    {
+      "id": "bento-everything",
+      "name": "万物 Bento",
+      "tags": [
+        "dashboard",
+        "saas",
+        "portfolio",
+        "landing"
+      ],
+      "pattern": "把标题、功能、数据、引语和 CTA 全部放进同尺寸圆角格子。",
+      "why_bad": "抹平信息优先级，让用户无法判断从哪里开始。",
+      "replace_with": "只在内容天然模块化时使用网格，并建立跨格主轴。",
+      "check": "每个格子是否有不同任务和明确主次。"
+    },
+    {
+      "id": "glass-overload",
+      "name": "玻璃卡片过载",
+      "tags": [
+        "ai",
+        "saas",
+        "glass",
+        "landing"
+      ],
+      "pattern": "半透明模糊背景上叠加多层玻璃卡片和亮边。",
+      "why_bad": "降低可读性，并把不同层级伪装成同一种表面。",
+      "replace_with": "把透明度限制在辅助层，正文使用稳定实体表面。",
+      "check": "正文对比和焦点是否在复杂背景下仍清晰。"
+    },
+    {
+      "id": "template-clone",
+      "name": "模板复刻",
+      "tags": [
+        "portfolio",
+        "restaurant",
+        "ecommerce",
+        "event",
+        "clone"
+      ],
+      "pattern": "复制某个源模板的文案节奏、独特构图、品牌色和资产。",
+      "why_bad": "既违反原创边界，也无法回应用户的真实内容。",
+      "replace_with": "只继承抽象任务结构，重新推导内容、视觉和组件。",
+      "check": "是否能指出本页独有的内容关系，而不是源模板的视觉指纹。"
+    },
+    {
+      "id": "fake-dashboard",
+      "name": "假仪表盘",
+      "tags": [
+        "dashboard",
+        "monitor",
+        "analytics",
+        "saas"
+      ],
+      "pattern": "随机的 KPI 卡、无意义折线和装饰性侧栏。",
+      "why_bad": "展示数字但不支持任何判断或行动。",
+      "replace_with": "从事件、指标口径和下一步行动构建真实任务场。",
+      "check": "每个指标是否解释时间范围、变化和应采取的下一步。"
+    },
+    {
+      "id": "color-only-status",
+      "name": "颜色唯一状态",
+      "tags": [
+        "dashboard",
+        "form",
+        "booking",
+        "ecommerce",
+        "accessibility"
+      ],
+      "pattern": "仅用红绿黄点表示错误、成功和严重度。",
+      "why_bad": "色觉差异、灰度显示和屏幕阅读器都无法区分。",
+      "replace_with": "同时使用文字、图标、形状和状态区播报。",
+      "check": "转为灰度后状态是否仍可辨认。"
+    },
+    {
+      "id": "motion-theater",
+      "name": "动效剧场",
+      "tags": [
+        "launch",
+        "portfolio",
+        "3d",
+        "game",
+        "immersive"
+      ],
+      "pattern": "滚动劫持、不可暂停轮播、持续漂浮和装饰粒子。",
+      "why_bad": "拖延任务、引发不适，并可能让内容不可访问。",
+      "replace_with": "把动效绑定到状态变化和空间关系，并提供 reduced-motion。",
+      "check": "关闭动画后内容和交互是否仍完整。"
+    },
+    {
+      "id": "hidden-interaction",
+      "name": "隐藏交互",
+      "tags": [
+        "gallery",
+        "portfolio",
+        "catalog",
+        "dashboard"
+      ],
+      "pattern": "只有鼠标悬停才出现标题、动作或关键信息。",
+      "why_bad": "键盘、触摸和辅助技术用户无法发现核心功能。",
+      "replace_with": "让信息默认可见，悬停只作为增强。",
+      "check": "不用鼠标能否发现并完成同一动作。"
+    },
+    {
+      "id": "carousel-hides-content",
+      "name": "轮播藏内容",
+      "tags": [
+        "landing",
+        "portfolio",
+        "event",
+        "ecommerce"
+      ],
+      "pattern": "把日程、房源、菜品或功能放进自动切换轮播。",
+      "why_bad": "用户无法比较、回看或搜索被隐藏的内容。",
+      "replace_with": "使用可扫描列表、筛选或明确分页。",
+      "check": "所有重要内容是否无需等待就能被检索。"
+    },
+    {
+      "id": "mobile-afterthought",
+      "name": "移动端补丁",
+      "tags": [
+        "responsive",
+        "mobile",
+        "landing",
+        "dashboard"
+      ],
+      "pattern": "桌面布局缩放后强行并排，或移动端直接删掉筛选和确认。",
+      "why_bad": "造成横向溢出、触控困难和任务链路断裂。",
+      "replace_with": "按内容优先级重新编排，并保持主任务完整。",
+      "check": "390px 下能否完成桌面端的核心任务。"
+    },
+    {
+      "id": "decorative-data",
+      "name": "装饰性数据",
+      "tags": [
+        "report",
+        "analytics",
+        "data",
+        "explainer"
+      ],
+      "pattern": "图表没有标题、单位、时间范围、来源或文本摘要。",
+      "why_bad": "数据看起来专业但无法被验证或理解。",
+      "replace_with": "让每个图表服务于一个结论，并提供来源和数据替代。",
+      "check": "图表能否用一句话说明发现了什么。"
+    },
+    {
+      "id": "fake-success",
+      "name": "伪造成功",
+      "tags": [
+        "booking",
+        "ecommerce",
+        "form",
+        "ai",
+        "demo"
+      ],
+      "pattern": "没有后端却显示真实支付、预约或发送成功。",
+      "why_bad": "误导用户并隐藏演示系统边界。",
+      "replace_with": "明确本地演示状态，并写清真实接入所需的下一步。",
+      "check": "成功文案是否准确描述实际存储或提交位置。"
+    }
+  ]
+}

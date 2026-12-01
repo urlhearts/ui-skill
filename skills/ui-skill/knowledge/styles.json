@@ -1,0 +1,478 @@
+{
+  "schema_version": 1,
+  "styles": [
+    {
+      "id": "warm-editorial",
+      "name": "暖调编辑",
+      "summary": "纸张感底色、衬线展示字和餐单式细线，适合有故事的本地服务。",
+      "use_when": [
+        "restaurant",
+        "cafe",
+        "food",
+        "local",
+        "editorial",
+        "hospitality",
+        "healthcare",
+        "clinic"
+      ],
+      "tone_tags": [
+        "warm",
+        "editorial",
+        "tactile"
+      ],
+      "typography": "高对比衬线展示标题配中性无衬线正文；数字使用等宽或表格数字。",
+      "palette_strategy": "纸白、墨黑、陶土或酒红作单一强调，避免多色渐变。",
+      "surface": "细线、纸张纹理、墨色边框和克制阴影。",
+      "shape": "矩形、标签、横线和手写式小注记。",
+      "imagery": "原创食材插画、局部摄影或代码绘制的纸标签。",
+      "motion": "短促淡入和翻页感，不使用持续漂浮。",
+      "avoid": [
+        "把暖色等同于米色卡片堆叠",
+        "所有标题同一字号"
+      ],
+      "avoid_when": [
+        "finance",
+        "incident-response",
+        "api",
+        "dense",
+        "industrial"
+      ]
+    },
+    {
+      "id": "neo-swiss",
+      "name": "新瑞士",
+      "summary": "强网格、明确编号和高对比排版，适合信息型品牌与目录。",
+      "use_when": [
+        "directory",
+        "architecture",
+        "conference",
+        "catalog",
+        "editorial"
+      ],
+      "tone_tags": [
+        "precise",
+        "editorial",
+        "minimal"
+      ],
+      "typography": "紧凑无衬线展示字、清晰字号阶梯、数字与标签使用网格对齐。",
+      "palette_strategy": "纸白或冷白底、近黑文字、一个高饱和功能色。",
+      "surface": "无阴影、细线分区、大面积留白。",
+      "shape": "严格矩形、粗细分明的规则线和编号。",
+      "imagery": "高对比摄影、结构图和排版化图形。",
+      "motion": "近乎即时的状态切换与轻微位置反馈。",
+      "avoid": [
+        "把极简做成空",
+        "所有区块使用相同栏宽"
+      ],
+      "avoid_when": [
+        "kids",
+        "toy",
+        "wedding"
+      ]
+    },
+    {
+      "id": "control-room",
+      "name": "控制室",
+      "summary": "低亮背景、清晰信号色和高信息密度，适合监控与操作界面。",
+      "use_when": [
+        "operations",
+        "dashboard",
+        "monitor",
+        "analytics",
+        "incident-response"
+      ],
+      "tone_tags": [
+        "technical",
+        "calm",
+        "dense"
+      ],
+      "typography": "可读的无衬线正文配等宽数字；状态标签使用小号大写。",
+      "palette_strategy": "深墨底、分层中性色、一个信号色和克制的风险色。",
+      "surface": "细边界、局部发光和清晰层级，避免玻璃卡片叠加。",
+      "shape": "紧凑行、状态带和明确的选中边界。",
+      "imagery": "代码绘制的波形、时间轴、热区和地图。",
+      "motion": "数据变化使用短过渡；高频更新支持暂停。",
+      "avoid": [
+        "荧光色过多",
+        "暗色等于无层级"
+      ],
+      "avoid_when": [
+        "wellness",
+        "kids",
+        "toy",
+        "restaurant",
+        "wedding",
+        "luxury",
+        "healthcare",
+        "clinic"
+      ]
+    },
+    {
+      "id": "quiet-luxury",
+      "name": "静奢",
+      "summary": "深场色、精致对比和少量金属或材质高光，适合高端服务与产品。",
+      "use_when": [
+        "luxury",
+        "restaurant",
+        "hotel",
+        "real-estate",
+        "portfolio"
+      ],
+      "tone_tags": [
+        "premium",
+        "calm",
+        "editorial"
+      ],
+      "typography": "高对比展示衬线或克制无衬线，小字号标签增加精致度。",
+      "palette_strategy": "炭黑、烟灰、象牙白和一处低饱和金或铜色。",
+      "surface": "深色场、细线、局部材质和充足留白。",
+      "shape": "细长大标题、宽画幅、克制圆角。",
+      "imagery": "低照度原创摄影、材质特写或精细线稿。",
+      "motion": "慢速裁切与淡入，不超过一次视线引导。",
+      "avoid": [
+        "金色渐变滥用",
+        "低对比导致不可读"
+      ],
+      "avoid_when": [
+        "kids",
+        "toy",
+        "budget",
+        "incident-response",
+        "healthcare",
+        "clinic"
+      ]
+    },
+    {
+      "id": "playful-pop",
+      "name": "趣味波普",
+      "summary": "明亮色块、夸张比例和可操作对象，适合玩具、游戏与轻量工具。",
+      "use_when": [
+        "toy",
+        "game",
+        "music",
+        "kids",
+        "play"
+      ],
+      "tone_tags": [
+        "playful",
+        "energetic",
+        "friendly"
+      ],
+      "typography": "有性格的圆润展示字配高可读正文，避免全页手写体。",
+      "palette_strategy": "两到三个高辨识色块加一个稳定中性底。",
+      "surface": "实色块、粗边界和可点击对象的物理感。",
+      "shape": "软体圆角、贴纸、按钮和局部不规则。",
+      "imagery": "原创角色、像素、粒子或代码绘制的玩具。",
+      "motion": "弹性反馈用于确认操作，可关闭快速闪动。",
+      "avoid": [
+        "满屏彩纸遮住玩法",
+        "每个元素都在跳"
+      ],
+      "avoid_when": [
+        "finance",
+        "incident-response",
+        "enterprise",
+        "medical"
+      ]
+    },
+    {
+      "id": "handmade-print",
+      "name": "手作印刷",
+      "summary": "纸张、错位套色和手工线条，适合社区、食品与个人品牌。",
+      "use_when": [
+        "food",
+        "community",
+        "personal",
+        "craft",
+        "local"
+      ],
+      "tone_tags": [
+        "warm",
+        "tactile",
+        "playful"
+      ],
+      "typography": "手写式标题点缀配清晰正文，标签像印章或票据。",
+      "palette_strategy": "纸色底配两枚油墨色，控制套色和纹理用量。",
+      "surface": "粗糙纸纹、套色偏移和可见边界。",
+      "shape": "不规则标签、票根、贴纸和手绘分隔线。",
+      "imagery": "原创手绘插画、印章和小型纹理。",
+      "motion": "像盖章或翻页的短反馈。",
+      "avoid": [
+        "全部文字手写不可读",
+        "纹理降低对比"
+      ],
+      "avoid_when": [
+        "finance",
+        "incident-response",
+        "api",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "retro-terminal",
+      "name": "复古终端",
+      "summary": "等宽字体、命令式层级和有限色板，适合开发工具与技术叙事。",
+      "use_when": [
+        "developer",
+        "docs",
+        "api",
+        "hackathon",
+        "technical"
+      ],
+      "tone_tags": [
+        "technical",
+        "retro",
+        "precise"
+      ],
+      "typography": "等宽标题或标签配可读正文；避免长段全大写。",
+      "palette_strategy": "深底或纸白底，配一个磷光绿、琥珀或青色强调。",
+      "surface": "细网格、字符边框、状态行和伪终端窗口。",
+      "shape": "直角、字符分隔和短横线。",
+      "imagery": "ASCII、代码绘制的流程图和命令行片段。",
+      "motion": "打字或光标闪烁必须可暂停，不阻塞内容。",
+      "avoid": [
+        "荧光字全屏阅读",
+        "伪终端掩盖真实按钮"
+      ],
+      "avoid_when": [
+        "wellness",
+        "children",
+        "luxury",
+        "restaurant"
+      ]
+    },
+    {
+      "id": "soft-aurora",
+      "name": "柔和极光",
+      "summary": "低饱和光场、柔和渐变和安静层次，适合效率与健康科技。",
+      "use_when": [
+        "ai",
+        "saas",
+        "wellness",
+        "productivity",
+        "landing"
+      ],
+      "tone_tags": [
+        "calm",
+        "futuristic",
+        "soft"
+      ],
+      "typography": "现代无衬线、宽松字距和轻量展示字。",
+      "palette_strategy": "深或浅中性底配两束低饱和光色，避免彩虹渐变。",
+      "surface": "局部模糊、半透明层和细边界；保持正文对比。",
+      "shape": "柔和圆角、宽间距和流线型分隔。",
+      "imagery": "原创渐变场、流体形状或抽象产品界面。",
+      "motion": "缓慢呼吸和视差，支持减少动态。",
+      "avoid": [
+        "玻璃卡片泛滥",
+        "背景渐变影响阅读"
+      ],
+      "avoid_when": [
+        "finance",
+        "incident-response",
+        "operations",
+        "dense",
+        "industrial"
+      ]
+    },
+    {
+      "id": "industrial-utility",
+      "name": "工业实用",
+      "summary": "暴露结构、粗线框和功能优先，适合工程、B2B 与工具类产品。",
+      "use_when": [
+        "engineering",
+        "b2b",
+        "tool",
+        "operations",
+        "architecture"
+      ],
+      "tone_tags": [
+        "technical",
+        "utilitarian",
+        "bold"
+      ],
+      "typography": "窄体或中性无衬线配等宽数据，标签像设备铭牌。",
+      "palette_strategy": "冷灰、黑、安全橙或工程黄作功能强调。",
+      "surface": "可见边框、网格、螺接感和模块化分区。",
+      "shape": "直角、粗线、编号和紧凑模块。",
+      "imagery": "技术图解、剖面、参数表和代码绘制零件。",
+      "motion": "机械式短位移和状态切换，不做无目的循环。",
+      "avoid": [
+        "重工业风压过可用性",
+        "低对比灰上灰"
+      ],
+      "avoid_when": [
+        "kids",
+        "wellness",
+        "luxury",
+        "playful"
+      ]
+    },
+    {
+      "id": "gallery-minimal",
+      "name": "展陈极简",
+      "summary": "作品主导、留白充足和博物馆式标注，适合艺术与高端作品集。",
+      "use_when": [
+        "art",
+        "gallery",
+        "portfolio",
+        "photography",
+        "museum"
+      ],
+      "tone_tags": [
+        "minimal",
+        "curatorial",
+        "premium"
+      ],
+      "typography": "克制的无衬线或现代衬线，说明文字短且精确。",
+      "palette_strategy": "白、近黑和作品自身的色彩；界面色不抢作品。",
+      "surface": "无边界的图像、细线说明和大量空白。",
+      "shape": "宽画幅、矩形和精确对齐。",
+      "imagery": "原创或明确授权的图像，本身就是内容。",
+      "motion": "作品切换使用短暂淡入或裁切。",
+      "avoid": [
+        "装饰性画廊框架",
+        "没有叙事的全屏轮播"
+      ],
+      "avoid_when": [
+        "dense",
+        "incident-response",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "risograph-print",
+      "name": "孔版套色",
+      "summary": "有限套色、颗粒纹理和拼贴式排版，适合青年文化与独立出版。",
+      "use_when": [
+        "culture",
+        "music",
+        "community",
+        "education",
+        "creative"
+      ],
+      "tone_tags": [
+        "playful",
+        "editorial",
+        "experimental"
+      ],
+      "typography": "粗衬线或怪诞展示字配清晰正文，允许局部错位。",
+      "palette_strategy": "两到三枚油墨色叠印，使用纸色留白。",
+      "surface": "可见颗粒、错位、剪贴和套印。",
+      "shape": "不规则拼贴、粗标签和手绘箭头。",
+      "imagery": "双色插画、扫描纹理和几何拼贴。",
+      "motion": "像翻页或抽印的短切换。",
+      "avoid": [
+        "套色纹理降低文字对比",
+        "全部元素错位"
+      ],
+      "avoid_when": [
+        "finance",
+        "incident-response",
+        "healthcare"
+      ]
+    },
+    {
+      "id": "cinematic-noir",
+      "name": "电影黑场",
+      "summary": "深场、宽画幅和局部光，适合发布、旅行和沉浸叙事。",
+      "use_when": [
+        "launch",
+        "travel",
+        "story",
+        "music",
+        "luxury"
+      ],
+      "tone_tags": [
+        "atmospheric",
+        "dramatic",
+        "premium"
+      ],
+      "typography": "大尺度展示字配克制辅助文字，字幕式信息精确。",
+      "palette_strategy": "深墨或黑场、自然材质色和一束高光。",
+      "surface": "连续图像场、宽画幅裁切和少量叠影。",
+      "shape": "宽银幕比例、开放边界和结构性遮挡。",
+      "imagery": "原创影像、光影场景或代码生成的环境。",
+      "motion": "慢速推近、视差和淡出，不劫持滚动。",
+      "avoid": [
+        "自动播放视频压住内容",
+        "低对比掩盖可读性"
+      ],
+      "avoid_when": [
+        "finance",
+        "healthcare",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "pastel-soft-tech",
+      "name": "柔彩科技",
+      "summary": "浅色粉彩、圆润几何和友好排版，适合教育、健康与消费应用。",
+      "use_when": [
+        "education",
+        "kids",
+        "wellness",
+        "app",
+        "toy",
+        "healthcare",
+        "clinic"
+      ],
+      "tone_tags": [
+        "friendly",
+        "soft",
+        "playful"
+      ],
+      "typography": "圆润无衬线展示字配高可读正文，数字保持清晰。",
+      "palette_strategy": "浅中性底配两到三个粉彩色，深色文字保证对比。",
+      "surface": "柔和阴影、浅色块和轻边界，避免过度透明。",
+      "shape": "大圆角、胶囊和友好图标。",
+      "imagery": "原创几何角色、柔和插画和简洁 3D 物体。",
+      "motion": "轻弹反馈和渐进揭示，保证可关闭。",
+      "avoid": [
+        "粉彩对比不足",
+        "每块都是圆角卡"
+      ],
+      "avoid_when": [
+        "finance",
+        "incident-response",
+        "enterprise",
+        "museum",
+        "gallery",
+        "curatorial",
+        "art"
+      ]
+    },
+    {
+      "id": "editorial-maximal",
+      "name": "编辑最大化",
+      "summary": "多栏排版、强标题和密集信息编排，适合文化、新闻和专题。",
+      "use_when": [
+        "editorial",
+        "magazine",
+        "news",
+        "conference",
+        "culture"
+      ],
+      "tone_tags": [
+        "bold",
+        "editorial",
+        "expressive"
+      ],
+      "typography": "大字号展示标题、多级标签与可读正文形成强对比。",
+      "palette_strategy": "纸色底配黑和高饱和强调，限制第三色数量。",
+      "surface": "栏线、编号、引言块和边缘注释。",
+      "shape": "叠压标题、非对称栏和粗分隔。",
+      "imagery": "裁切摄影、图表和编辑插画混排。",
+      "motion": "标题进入和栏目切换有明确节奏。",
+      "avoid": [
+        "密集到没有阅读顺序",
+        "装饰压过正文"
+      ],
+      "avoid_when": [
+        "incident-response",
+        "dense",
+        "enterprise"
+      ]
+    }
+  ]
+}
