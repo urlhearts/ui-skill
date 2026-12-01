@@ -1,0 +1,201 @@
+<!doctype html>
+<html data-demo-root="./" lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The River Remembers: a demonstration museum guide through three rooms of river objects, with a salon hanging, object labels, a simulated audio guide, and a local visit route.">
+  <meta name="theme-color" content="#f1ecdf">
+  <title>The River Remembers · City museum guide</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23f1ecdf'/%3E%3Cpath d='M12 39c8-9 15 7 23-2s12 5 17-3' fill='none' stroke='%232f6373' stroke-width='3'/%3E%3Ccircle cx='23' cy='22' r='5' fill='%23a94f33'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23171713'/%3E%3Cpath d='M13 18h16v28H13zm22 0h16v11H35zm0 17h16v11H35z' fill='%23c8f13c'/%3E%3C/svg%3E">
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#exhibition-title">Skip to the exhibition</a>
+
+  <header class="museum-head">
+    <a class="museum-brand" href="" aria-label="The River Remembers, home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 44 44"><path d="M6 27c6-8 12 6 18-2s9 4 14-2" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="14" cy="14" r="3.4"/></svg>
+      </span>
+      <span><strong>The River Remembers</strong><small>CITY MUSEUM · PERMANENT COLLECTION</small></span>
+    </a>
+
+    <nav class="museum-nav" aria-label="Primary">
+      <a href="" aria-current="page">Exhibition</a>
+      <a href="collection/">Collection</a>
+      <a href="object/stone-listener/?object=stone">One object</a>
+      <a href="route/">Visit route</a>
+    </nav>
+
+    <div class="head-meta">
+      <span class="open-state"><i aria-hidden="true">◌</i> Rooms 01–03 open · 10:00–18:00</span>
+      <span class="demo-line">DEMO GUIDE · AUDIO SIMULATED</span>
+      <span class="route-chip">Route <strong data-route-count>02</strong> / 05 · Saved <strong data-saved-count>00</strong></span>
+    </div>
+  </header>
+
+  <main>
+    <div class="shell">
+      <section class="page-hero" aria-labelledby="exhibition-title">
+        <div class="hero-rail">
+          <p class="eyebrow"><span aria-hidden="true"></span>NO. 04</p>
+          <p class="vertical">RIVER COLLECTION · THREE ROOMS</p>
+        </div>
+        <div class="hero-title">
+          <h1 id="exhibition-title">The river<br><em>remembers.</em></h1>
+          <p class="hero-deck">Six objects arrived by water, by hand, and by accident. Follow a thread through clay, water, and light — then make a short route of your own. This is a complete demonstration guide, not a single-room teaser.</p>
+          <div class="hero-actions">
+            <a class="btn" href="collection/">Enter the collection <span aria-hidden="true">→</span></a>
+            <a class="btn btn--ghost" href="route/">Plan a visit</a>
+          </div>
+        </div>
+        <aside class="hero-aside">
+          <span class="caption-rule" aria-hidden="true"></span>
+          <p>A guide that keeps its own quiet. Look closely; the wall is hung by scale, not by category.</p>
+        </aside>
+        <div class="fact-strip" style="grid-column:1/-1" aria-label="Exhibition facts">
+          <div><strong>3 rooms</strong><span>Clay · Water · Light</span></div>
+          <div><strong>41 min</strong><span>Full collection walk</span></div>
+          <div><strong>Free</strong><span>Drop in · no booking</span></div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="rooms-title">
+        <div class="section-head">
+          <p class="section-no">01 / SEQUENCE<span>THE VISIT BEGINS LOW</span></p>
+          <h2 id="rooms-title">Three rooms,<br><em>one waterline.</em></h2>
+          <p class="section-note">The exhibition is arranged as a descent and return. Start at table height in <strong>Clay</strong>, pass through the cooler <strong>Water</strong> room, and end under the long skylight in <strong>Light</strong>. Each room changes how the same material reads.</p>
+        </div>
+        <div class="room-ledger">
+          <a class="room-row" href="collection/">
+            <span class="room-no">01</span>
+            <span class="room-name">Clay<small>Objects that hold and carry</small></span>
+            <span class="room-copy">Vessels, pigment, and the colour of the bank. Hung close to table height so the first movement of the visit is downward.</span>
+            <span class="room-meta"><strong>2 objects</strong>12 min · warm</span>
+            <span class="room-go" aria-hidden="true">→</span>
+          </a>
+          <a class="room-row" href="collection/">
+            <span class="room-no">02</span>
+            <span class="room-name">Water<small>Objects that count and cross</small></span>
+            <span class="room-copy">Cloth, bell, and a household account of floods. The river is heard through a floor grille; the wall turns indigo.</span>
+            <span class="room-meta"><strong>2 objects</strong>15 min · cool</span>
+            <span class="room-go" aria-hidden="true">→</span>
+          </a>
+          <a class="room-row" href="collection/">
+            <span class="room-no">03</span>
+            <span class="room-name">Light<small>Objects that measure and wait</small></span>
+            <span class="room-copy">Stone, glass, and a rain measure that never trusted one number. The skylight changes the objects through the day.</span>
+            <span class="room-meta"><strong>2 objects</strong>14 min · bright</span>
+            <span class="room-go" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="hang-title">
+        <div class="section-head">
+          <p class="section-no">02 / THE HANG<span>SCALE IS PART OF THE STORY</span></p>
+          <h2 id="hang-title">A wall with<br><em>radical jumps.</em></h2>
+          <p class="section-note">A large object is not more important than a small one. It simply takes up more room in the memory. This preview keeps the jumps visible: clay beside linen, stone beside air.</p>
+        </div>
+        <div class="featured-stage" aria-label="Preview of four plates from the salon hang">
+          <svg class="feature-route" viewBox="0 0 1200 360" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M40 250 C220 150 330 330 520 235 S820 130 1010 250 S1120 300 1170 230"></path>
+            <circle cx="180" cy="220" r="4"></circle><circle cx="520" cy="235" r="4"></circle><circle cx="1010" cy="250" r="4"></circle>
+          </svg>
+
+          <a class="feature-plate fp-vessel" href="object/stone-listener/?object=vessel">
+            <span class="plate-art" aria-hidden="true">
+              <svg viewBox="0 0 300 350"><rect width="300" height="350" fill="#e7dccb"/><ellipse cx="152" cy="300" rx="96" ry="17" fill="#b9a78d" opacity=".55"/><path d="M89 145c-12 35-21 85-7 121 11 28 34 41 69 41s60-14 70-42c12-36 0-84-15-120-12-28-31-39-58-39s-47 12-59 39Z" fill="#b85b3d"/><path d="M111 141c10 25 11 84 2 119-7 27-17 40-31 45 14 9 33 13 53 13 22 0 38-4 52-12-14-8-23-22-29-49-7-37-5-92 5-116" fill="#c97650" opacity=".72"/><ellipse cx="150" cy="137" rx="60" ry="20" fill="#5c3129"/><ellipse cx="150" cy="133" rx="48" ry="13" fill="#d8c1a8"/><path d="M103 190c19 15 34 6 47 17s27 7 42-3M111 242c14-8 28-2 38 5s23 5 36-5" fill="none" stroke="#7b3829" stroke-width="2" opacity=".55"/><path d="M57 95h32M215 84h29M62 272h37" stroke="#8c7b66" stroke-width="1" opacity=".55"/></svg>
+            </span>
+            <span class="cap"><i>RM.014 · ROOM 01</i><b>Vessel for a Low Tide</b><span>c. 1840 · Earthenware and ash glaze</span></span>
+          </a>
+
+          <a class="feature-plate fp-stone" href="object/stone-listener/?object=stone">
+            <span class="plate-art" aria-hidden="true">
+              <svg viewBox="0 0 470 590"><rect width="470" height="590" fill="#3b302b"/><path d="M84 520c8-92 20-164 53-231 17-34 28-72 31-114 2-31 22-57 55-62 36-6 65 14 71 48 5 28 1 55 13 79 28 54 47 155 55 273 3 42-17 62-61 62H129c-31 0-48-18-45-55Z" fill="#7b6a5d"/><path d="M179 268c-2-54 15-98 54-126 30-22 61-17 78 9 14 22 12 52 1 74-15 31-45 45-79 45-24 0-42 12-54 37-8-12-8-26 0-39Z" fill="#9d8c7c" opacity=".78"/><path d="M149 389c25-17 51-16 75-2 33 19 66 18 96 1" fill="none" stroke="#4b3e36" stroke-width="6" opacity=".65"/><path d="M136 458c42-12 77-10 111 2 35 13 70 11 103-4" fill="none" stroke="#4b3e36" stroke-width="4" opacity=".5"/><path d="M101 530h282M128 504h226" stroke="#211c19" stroke-width="7" opacity=".72"/><path d="M120 530l-9 34M382 530l9 34" stroke="#211c19" stroke-width="3" opacity=".55"/></svg>
+            </span>
+            <span class="cap"><i>RM.041 · ROOM 03</i><b>Stone Listener</b><span>c. 1911 · River stone and iron</span></span>
+          </a>
+
+          <a class="feature-plate fp-textile" href="object/stone-listener/?object=textile">
+            <span class="plate-art" aria-hidden="true">
+              <svg viewBox="0 0 210 255"><rect width="210" height="255" fill="#2f6373"/><path d="M0 34h210M0 70h210M0 107h210M0 145h210M0 182h210M0 220h210" stroke="#7fa4aa" stroke-width="1" opacity=".3"/><path d="M0 48h210M0 84h210M0 122h210M0 160h210M0 198h210" stroke="#1c4651" stroke-width="1" opacity=".4"/><path d="M11 214c25-29 38 8 59-11s35 9 58-10 43 10 67-8" fill="none" stroke="#e7dccb" stroke-width="2" opacity=".75"/><path d="M21 47c18 24 34-5 52 12s31 5 46 18 34-6 53 9" fill="none" stroke="#b85b3d" stroke-width="1.8" opacity=".8"/></svg>
+            </span>
+            <span class="cap"><i>RM.027 · ROOM 02</i><b>River Ledger Cloth</b><span>c. 1912 · Indigo-dyed linen</span></span>
+          </a>
+
+          <a class="feature-plate fp-bell" href="object/stone-listener/?object=bell">
+            <span class="plate-art" aria-hidden="true">
+              <svg viewBox="0 0 250 300"><rect width="250" height="300" fill="#dfe3dc"/><path d="M76 236c12-24 17-64 17-100 0-46 27-72 62-72s62 26 62 72c0 36 5 76 17 100Z" fill="#9a7e52"/><path d="M93 225c10-28 13-63 13-91 0-44 21-66 49-66 12 0 22 4 30 12-24 2-38 24-38 58 0 36-3 76-12 104Z" fill="#c0a36b" opacity=".75"/><path d="M91 236c32 15 70 15 101 0" fill="none" stroke="#5f4d31" stroke-width="5"/><path d="M155 62c0-20 23-20 23 0" fill="none" stroke="#5f4d31" stroke-width="6"/><circle cx="166" cy="254" r="10" fill="#5f4d31"/></svg>
+            </span>
+            <span class="cap"><i>RM.033 · ROOM 02</i><b>Tide Bell</b><span>1896 · Cast bronze</span></span>
+          </a>
+
+          <aside class="curator-slip">
+            <p class="eyebrow">CURATOR'S SLIP</p>
+            <h3>The object sets the height of the visit.</h3>
+            <p>Begin with the low vessel. The stone comes later, when the room has already taught you to look up. Six objects in total, each with a full label, provenance note, and listening prompt.</p>
+            <a class="link-arrow" href="collection/">Open the full wall <span aria-hidden="true">↗</span></a>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="route-preview-title">
+        <div class="section-head">
+          <p class="section-no">03 / YOUR ROUTE<span>SAVED IN THIS BROWSER</span></p>
+          <h2 id="route-preview-title">A short walk,<br><em>already begun.</em></h2>
+          <p class="section-note">The default route starts with the vessel and the ledger cloth. Change it on any object page, or build the whole sequence in the route planner.</p>
+        </div>
+        <div class="route-preview">
+          <div>
+            <div class="route-preview-list" id="home-route-list"></div>
+            <p class="route-summary-line"><span id="home-route-meta">2 stops</span> · <strong id="home-route-total">5 min</strong></p>
+          </div>
+          <aside class="route-preview-side">
+            <p class="eyebrow">VISIT NOTES</p>
+            <p class="big">41 min</p>
+            <p>The full collection takes about 41 minutes of looking, plus eight minutes for room changes. A short route can be two objects and twenty minutes.</p>
+            <a class="btn btn--small" href="route/">Edit the route</a>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="reading-title">
+        <div class="section-head">
+          <p class="section-no">04 / BEFORE YOU COME<span>PRACTICAL NOTES</span></p>
+          <h2 id="reading-title">The reading<br><em>room.</em></h2>
+          <p class="section-note">A quiet room beside Room 03 holds the field notebooks, sediment samples, and the original tide table. No ticket is needed; the room is open whenever the galleries are.</p>
+        </div>
+        <div class="reading-room">
+          <div class="reading-room-copy">
+            <p class="lede">The exhibition is free, but it is not weightless. Allow time to stand still.</p>
+            <p>Room 01 is kept warm and low. Room 02 is cooler and darker, with the river audible through a floor grille. Room 03 is under a long skylight and changes most between 14:00 and 16:00.</p>
+            <p>All objects, rooms, audio, and route plans in this guide are fictional demonstration data. The audio is simulated and the route never leaves this browser.</p>
+          </div>
+          <blockquote>“What looks like a stain is a small record of where the water had been.”<cite>Ochre Weather · studio note, 1998</cite></blockquote>
+        </div>
+      </section>
+
+      <section class="closing-band" aria-labelledby="closing-title">
+        <div>
+          <p class="eyebrow">SIX OBJECTS · THREE ROOMS</p>
+          <h2 id="closing-title">Make the visit yours.</h2>
+          <p>Choose objects, reorder the walk, and keep a local ticket. Nothing is booked or sent.</p>
+        </div>
+        <a class="btn btn--clay" href="route/">Plan a route <span aria-hidden="true">→</span></a>
+      </section>
+    </div>
+  </main>
+
+  <footer class="museum-foot">
+    <p class="foot-brand">The River Remembers</p>
+    <nav aria-label="Footer">
+      <a href="">Exhibition</a><a href="collection/">Collection</a><a href="object/stone-listener/?object=stone">One object</a><a href="route/">Visit route</a>
+    </nav>
+    <p class="foot-note">Fictional collection · local session only<br>Demo guide · no museum booking</p>
+  </footer>
+<a class="ui-skill-back" href="../../" style="position:fixed;left:18px;bottom:18px;z-index:9999;font:600 11px/1 -apple-system,BlinkMacSystemFont,'Helvetica Neue',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:#171713;border:1px solid rgba(255,255,255,.35);padding:10px 13px;text-decoration:none;box-shadow:0 8px 28px rgba(0,0,0,.22)">← ui-skill showcase</a>
+</body>
+</html>

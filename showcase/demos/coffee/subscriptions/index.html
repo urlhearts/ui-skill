@@ -1,0 +1,217 @@
+<!doctype html>
+<html data-demo-root="../" lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plans — A rhythm, not a contract | Half Light</title>
+  <meta name="description" content="Compare three fictional coffee rhythms, save a cadence in this browser, and read the demo limits. No payment, delivery, email, or account is created.">
+  <link rel="stylesheet" href="../styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23171713'/%3E%3Cpath d='M13 18h16v28H13zm22 0h16v11H35zm0 17h16v11H35z' fill='%23c8f13c'/%3E%3C/svg%3E">
+</head>
+<body class="page-subscriptions">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="brand" href="../" aria-label="Half Light Coffee home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M20 4 A16 16 0 0 1 20 36 A9 16 0 0 0 20 4 Z" fill="currentColor"/></svg></span>
+        <span class="brand-name">Half Light</span>
+        <span class="brand-sub">Coffee / roasted small</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary"><a href="../">Home</a>
+<a href="../coffee/">Coffee</a>
+<a href="../coffee/kinglet/">Kinglet</a>
+<a href="../brew/">Brew</a>
+<a href="../roastery/">Roastery</a>
+<a href="../journal/">Journal</a>
+<a href="../subscriptions/" aria-current="page">Plans</a></nav>
+      <div class="masthead-tools">
+        <span class="demo-badge"><span class="dot" aria-hidden="true"></span>Local demo · no checkout</span>
+        <a class="bag-chip" href="../coffee/#bag" aria-label="Open the bag">Bag <span class="bag-num" data-bag-count>0</span></a>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="plans-hero">
+      <div class="wrap plans-hero-grid">
+        <div class="plans-open">
+          <p class="eyebrow">Plans / local worksheet / no card</p>
+          <h1 class="display">Keep the<br>shelf full,<br><em>not the calendar.</em></h1>
+          <p class="lede">A coffee rhythm should answer one practical question: how fast does this household drink a 250 g bag? Choose a cadence, read the roast rule, and pause without turning a preference into a contract.</p>
+          <div class="plans-actions">
+            <a class="button button--verm" href="#plans">Compare the rhythms</a>
+            <a class="text-link" href="#boundary">Read the demo boundary <span aria-hidden="true">→</span></a>
+          </div>
+          <dl class="plans-meta-strip">
+            <div><dt>Bag size</dt><dd>250 g</dd></div>
+            <div><dt>Roast days</dt><dd>Tue + Fri</dd></div>
+            <div><dt>Change window</dt><dd>Before roast</dd></div>
+            <div><dt>Payment</dt><dd>None here</dd></div>
+          </dl>
+        </div>
+        <aside class="plan-docket" aria-label="Plan worksheet summary">
+          <div class="docket-head"><span class="mono">Half Light / plan worksheet</span><span class="mono">Rev. 04</span></div>
+          <div class="docket-body">
+            <span class="stamp stamp--round stamp--tilt">NO CARD<br>NO ORDER</span>
+            <strong>3 rhythms.<br>1 shelf.</strong>
+            <p>Weekly, fortnightly, or monthly. The coffee changes with the season; the rule stays legible.</p>
+            <ul class="docket-lines">
+              <li><span class="mono">01 / Weekly</span><span>For a daily pot</span></li>
+              <li><span class="mono">02 / Fortnightly</span><span>For two cups a day</span></li>
+              <li><span class="mono">03 / Monthly</span><span>For a slower shelf</span></li>
+            </ul>
+            <p class="docket-note">This worksheet stays in one browser. It does not create an account, charge a card, send email, or reserve coffee.</p>
+          </div>
+          <div class="docket-foot"><span>State / local only</span><span>Price / display only</span></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section plans-comparison-section" id="plans">
+      <div class="wrap">
+        <header class="section-head compact">
+          <div><p class="eyebrow">The comparison / three cadences</p><h2>Same coffee.<br>Different<br>rhythm.</h2></div>
+          <p>Prices and roast windows are fictional display values for this prototype. Compare the practical differences first; the “choose” action only writes a local preference.</p>
+        </header>
+        <div class="plan-ledger" role="list" aria-label="Plan comparison ledger">
+          <div class="plan-row plan-row--head" aria-hidden="true"><span>Rhythm</span><span>Bag</span><span>Choice</span><span>Roast timing</span><span>Pause rule</span><span>Price</span><span>Local action</span></div>
+          <article class="plan-row" role="listitem">
+            <span class="plan-name"><span class="mono">01 / Weekly</span><strong>Daily pot</strong></span>
+            <span data-label="Bag">1 × 250 g</span>
+            <span data-label="Choice">Roaster's choice</span>
+            <span data-label="Roast">Tuesday</span>
+            <span data-label="Pause">By Monday 18:00</span>
+            <strong class="plan-price" data-label="Price">£15.50</strong>
+            <button class="plan-choose" type="button" data-add-sub="weekly" data-price="15.50" data-sub-label="Weekly"><span class="mono">Save weekly</span><span aria-hidden="true">→</span></button>
+          </article>
+          <article class="plan-row plan-row--feature" role="listitem">
+            <span class="plan-name"><span class="mono">02 / Fortnightly</span><strong>The middle shelf</strong></span>
+            <span data-label="Bag">1 × 250 g</span>
+            <span data-label="Choice">Roaster's choice</span>
+            <span data-label="Roast">Every second Tuesday</span>
+            <span data-label="Pause">By Sunday 18:00</span>
+            <strong class="plan-price" data-label="Price">£15.50</strong>
+            <button class="plan-choose" type="button" data-add-sub="fortnightly" data-price="15.50" data-sub-label="Every two weeks"><span class="mono">Save fortnightly</span><span aria-hidden="true">→</span></button>
+          </article>
+          <article class="plan-row" role="listitem">
+            <span class="plan-name"><span class="mono">03 / Monthly</span><strong>Pick a lot</strong></span>
+            <span data-label="Bag">1 × 250 g</span>
+            <span data-label="Choice">Choose any lot</span>
+            <span data-label="Roast">First Friday</span>
+            <span data-label="Pause">By Wednesday 18:00</span>
+            <strong class="plan-price" data-label="Price">£16.50</strong>
+            <button class="plan-choose" type="button" data-add-sub="monthly" data-price="16.50" data-sub-label="Monthly"><span class="mono">Save monthly</span><span aria-hidden="true">→</span></button>
+          </article>
+        </div>
+        <p class="plan-footnote"><span class="mono">Reading the ledger</span> The price describes a fictional 250 g bag. Nothing is charged, and no coffee is reserved by saving a row.</p>
+      </div>
+    </section>
+
+    <section class="section cadence-section" id="choose">
+      <div class="wrap cadence-layout">
+        <div class="cadence-copy">
+          <p class="eyebrow">Choose a cadence / local state</p>
+          <h2>Make the choice.<br>Keep the exit.</h2>
+          <p class="lede">A cadence is a preference, not a commitment. Saving one changes the label in this browser and nothing else. Pause is a selectable state, not a discount trick.</p>
+          <ul class="cadence-points">
+            <li><span class="mono">01</span><p><strong>No account.</strong> The browser remembers the choice; no profile is created.</p></li>
+            <li><span class="mono">02</span><p><strong>No payment.</strong> The price is a label, not a transaction.</p></li>
+            <li><span class="mono">03</span><p><strong>No delivery.</strong> A saved rhythm does not reserve a roast or book a courier.</p></li>
+          </ul>
+        </div>
+        <div class="cadence-panel">
+          <div class="cadence-grid" role="radiogroup" aria-label="Subscription cadence">
+            <button class="cadence" type="button" data-add-sub="weekly" data-price="15.50"><span class="mono">Weekly</span><strong>£15.50</strong><small>Every Tuesday</small></button>
+            <button class="cadence" type="button" data-add-sub="fortnightly" data-price="15.50"><span class="mono">Every two weeks</span><strong>£15.50</strong><small>Roaster's choice</small></button>
+            <button class="cadence" type="button" data-add-sub="monthly" data-price="16.50"><span class="mono">Monthly</span><strong>£16.50</strong><small>Pick any lot</small></button>
+            <button class="cadence" type="button" data-add-sub="pause" data-price="0"><span class="mono">Pause</span><strong>£0</strong><small>Skip the next roast</small></button>
+          </div>
+          <div class="sub-status" id="sub-status" role="status" aria-live="polite">No subscription chosen yet. This is a demonstration; nothing is charged.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section pause-section">
+      <div class="wrap">
+        <header class="section-head compact">
+          <div><p class="eyebrow">Skip, pause, change / the rule before the roast</p><h2>A plan should<br>know how<br>to wait.</h2></div>
+          <p>The demo cannot change a real order because there is no order. It still shows the decision window a genuine subscription would need to make visible before a roast day.</p>
+        </header>
+        <div class="pause-grid">
+          <article class="pause-rule"><span class="pause-no">01</span><div><span class="mono">Skip one roast</span><h3>Keep the rhythm, lose one bag.</h3><p>Before the cut-off, a skip would remove the next roast from the schedule without changing the cadence.</p><span class="mono">Window / 48 hours before</span></div></article>
+          <article class="pause-rule"><span class="pause-no">02</span><div><span class="mono">Pause indefinitely</span><h3>Stop the clock, keep the shelf.</h3><p>A pause would hold the cadence until the drinker chooses a restart date. In this demo it only changes the local label.</p><span class="mono">Window / any time</span></div></article>
+          <article class="pause-rule"><span class="pause-no">03</span><div><span class="mono">Change the lot</span><h3>Same rhythm, different cup.</h3><p>Monthly plans would allow a lot change before the green is weighed. Weekly plans would follow the roaster's current shelf.</p><span class="mono">Window / before weighing</span></div></article>
+        </div>
+        <div class="pause-calendar" aria-label="Illustrative roast calendar">
+          <div class="pause-cal-head"><span class="mono">Illustrative week</span><span class="mono">Roast / Tue 08 Dec</span></div>
+          <div class="pause-cal-row"><span class="mono">Mon 07 Dec · 18:00</span><strong>Last local change</strong><span>Skip, pause, or change the lot</span></div>
+          <div class="pause-cal-row"><span class="mono">Tue 08 Dec · 06:40</span><strong>Drum charges</strong><span>The green weight is fixed for the batch</span></div>
+          <div class="pause-cal-row"><span class="mono">Fri 11 Dec · 09:00</span><strong>Rest check</strong><span>Cupping decides whether the lot is bagged</span></div>
+          <div class="pause-cal-row pause-cal-row--off"><span class="mono">No action taken</span><strong>Nothing ships</strong><span>This is a prototype calendar, not a delivery schedule</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section plan-state-section" id="state">
+      <div class="wrap plan-state-grid">
+        <div class="state-copy">
+          <p class="eyebrow">What the browser remembers / one key</p>
+          <h2>One local line.<br>Nothing behind it.</h2>
+          <p class="lede">The only stored value is a cadence label and its display price under <code>halflight.sub.v1</code>. Clearing it returns the page to an honest empty state.</p>
+          <p>There is no account, order number, payment token, delivery address, or email consent. A reset removes the local line rather than pretending to cancel a purchase.</p>
+          <button class="button button--ghost" type="button" data-reset-sub>Clear the local choice</button>
+        </div>
+        <div class="state-ledger">
+          <div class="state-ledger-head"><span class="mono">Local receipt / not an order</span><span class="mono">Browser only</span></div>
+          <div class="state-line"><span class="mono">Stored key</span><code>halflight.sub.v1</code></div>
+          <div class="state-line"><span class="mono">Selected cadence</span><strong id="state-cadence">None yet</strong></div>
+          <div class="state-line"><span class="mono">Display price</span><strong id="state-price">—</strong></div>
+          <div class="state-line"><span class="mono">Payment status</span><strong>Not collected</strong></div>
+          <div class="state-line"><span class="mono">Delivery status</span><strong>Not scheduled</strong></div>
+          <div class="state-line"><span class="mono">Account status</span><strong>No account</strong></div>
+          <p class="state-note">A saved cadence is a preference stored on this device. It is not proof of purchase, allocation, or consent to contact.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section plan-questions-section" id="questions">
+      <div class="wrap">
+        <header class="section-head compact">
+          <div><p class="eyebrow">Questions before choosing / six answers</p><h2>The practical<br>questions,<br>answered plainly.</h2></div>
+          <p>These answers describe the hypothetical service this interface models. They are not terms of sale, and the prototype does not execute any of the fulfilment steps.</p>
+        </header>
+        <div class="plan-questions">
+          <article><span class="mono">01 / Grind</span><h3>Whole bean or ground?</h3><p>A real plan would ask for whole bean, filter, espresso, or press. Ground coffee would be packed against the brew method, not a generic setting.</p><a class="text-link" href="../brew/">Compare brew methods <span aria-hidden="true">→</span></a></article>
+          <article><span class="mono">02 / Decaf</span><h3>Is decaf available?</h3><p>The model assumes one seasonal decaf lot when the shelf has it. This demo does not reserve it or promise stock.</p><a class="text-link" href="../coffee/">Open the shelf <span aria-hidden="true">→</span></a></article>
+          <article><span class="mono">03 / Freshness</span><h3>How fresh is the bag?</h3><p>Roast dates would be printed, and the rest window would follow the lot. A subscription should never hide the roast date behind a vague “fresh” claim.</p><a class="text-link" href="../roastery/#roast-day">Read the roast day <span aria-hidden="true">→</span></a></article>
+          <article><span class="mono">04 / Skip</span><h3>Can I skip a delivery?</h3><p>Yes in the modelled service, before the published cut-off. In this prototype the pause button only changes local state.</p><a class="text-link" href="#choose">Choose a cadence <span aria-hidden="true">→</span></a></article>
+          <article><span class="mono">05 / Payment</span><h3>When would a card be charged?</h3><p>Never on this page. The prototype collects no card, creates no payment intent, and has no checkout step.</p><a class="text-link" href="#boundary">Read the boundary <span aria-hidden="true">→</span></a></article>
+          <article><span class="mono">06 / Contact</span><h3>Will you email me?</h3><p>No. There is no email field, no newsletter signup, and no consent flow in this demonstration.</p><a class="text-link" href="#state">Inspect local state <span aria-hidden="true">→</span></a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section plan-boundary-section" id="boundary">
+      <div class="wrap plan-boundary">
+        <div><p class="eyebrow">Demo boundary / read before trusting the label</p><h2>This is a subscription model, not a subscription.</h2></div>
+        <div><p>Half Light is a fictional roastery. Prices, roast dates, cut-off times, and lot availability are invented. Saving a cadence does not create an order, charge a card, schedule delivery, reserve coffee, send email, or open an account.</p><p>What is real: the comparison structure, the local-state behaviour, the keyboard paths, and the explicit no-card boundary. Use the pattern; do not treat the numbers as a live offer.</p><a class="button button--ghost" href="../coffee/">Return to the coffee shelf</a></div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand"><strong>Half Light Coffee</strong><p>A fictional roastery for this demonstration. Coffees, farms, prices, and roast dates are invented; no payment or delivery is created.</p></div>
+      <nav class="footer-nav" aria-label="Footer"><a href="../">Home</a>
+<a href="../coffee/">Coffee</a>
+<a href="../coffee/kinglet/">Kinglet</a>
+<a href="../brew/">Brew</a>
+<a href="../roastery/">Roastery</a>
+<a href="../journal/">Journal</a>
+<a href="../subscriptions/" aria-current="page">Plans</a></nav>
+      <div class="footer-legal"><span>Roast days Tue &amp; Fri</span><span>250 g bags</span><span>State stays in this browser</span></div>
+    </div>
+  </footer>
+  <div class="toast" id="site-status" role="status" aria-live="polite"></div>
+  <script src="../app.js"></script>
+<a class="ui-skill-back" href="../../../" style="position:fixed;left:18px;bottom:18px;z-index:9999;font:600 11px/1 -apple-system,BlinkMacSystemFont,'Helvetica Neue',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:#171713;border:1px solid rgba(255,255,255,.35);padding:10px 13px;text-decoration:none;box-shadow:0 8px 28px rgba(0,0,0,.22)">← ui-skill showcase</a>
+</body>
+</html>

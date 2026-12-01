@@ -1,6 +1,10 @@
 # UI Skill
 
-**Turn one sentence into a designed, buildable, browser-tested interface.**
+**One sentence in. A designed, multi-route, browser-tested website out.**
+
+[**Live showcase**](https://urlhearts.github.io/ui-skill/) · [303 fingerprints](docs/template-catalog.md) · [Install](#install) · [Six demos](#six-industries-six-spatial-systems) · [License](#license-and-attribution)
+
+[![UI Skill demo: one sentence to a complete website](docs/launch/demo.gif)](https://urlhearts.github.io/ui-skill/)
 
 UI Skill is a portable Agent Skill for Codex, Claude Code, Cursor, Gemini CLI, Cline, Zed, Warp, OpenCode, and other runtimes that support the open `SKILL.md` convention.
 
@@ -14,14 +18,19 @@ Instead of stuffing 300+ templates into the model context, it retrieves from a d
 
 The result is a structured design contract, a reusable build prompt, a multi-page runnable website, and evidence from automated browser checks.
 
+## Six industries, six spatial systems
 
-## Preview
+Each case was generated from a different information architecture, composition family, and visual direction. These are not one template with new colors. The six demos contain **27 real routes**.
 
-Examples generated from different scenarios. Each uses a different composition family rather than a recolored version of the same page.
-
-| Healthcare | Cultural exhibition | Specialty coffee |
+| Healthcare | Cold-chain logistics | Museum |
 | --- | --- | --- |
-| ![Aster Lane clinic website](docs/previews/healthcare.jpg) | ![The River Remembers exhibition website](docs/previews/museum.jpg) | ![Half Light coffee website](docs/previews/coffee.jpg) |
+| [![Aster Lane Clinic](docs/previews/healthcare.jpg)](https://urlhearts.github.io/ui-skill/demos/healthcare/) | [![Northline Cold Chain Desk](docs/previews/logistics.jpg)](https://urlhearts.github.io/ui-skill/demos/logistics/) | [![The River Remembers](docs/previews/museum.jpg)](https://urlhearts.github.io/ui-skill/demos/museum/) |
+| **Poster Stack × Pastel Soft Tech** | **Product Pedestal × Control Room** | **Salon Hanging × Museum Editorial** |
+
+| Architecture | Personal finance | Specialty coffee |
+| --- | --- | --- |
+| [![Harrow Field](docs/previews/architecture.jpg)](https://urlhearts.github.io/ui-skill/demos/architecture/) | [![Tandem](docs/previews/finance.jpg)](https://urlhearts.github.io/ui-skill/demos/finance/) | [![Half Light Coffee](docs/previews/coffee.jpg)](https://urlhearts.github.io/ui-skill/demos/coffee/) |
+| **Archive Grid × Quiet Luxury** | **Chapter Route × Neo Swiss** | **Product Pedestal × Warm Editorial** |
 
 ## Install
 

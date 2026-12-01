@@ -1,0 +1,72 @@
+<!doctype html>
+<html data-demo-root="../" lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Activity — Every line, accounted for · Tandem</title>
+  <meta name="description" content="Tandem is a fictional, browser-only personal finance workspace. No bank connection, no payments.">
+  <link rel="stylesheet" href="../styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23171713'/%3E%3Cpath d='M13 18h16v28H13zm22 0h16v11H35zm0 17h16v11H35z' fill='%23c8f13c'/%3E%3C/svg%3E">
+</head>
+<body class="activity-page">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="brand" href="../" aria-label="Tandem home">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span></span>
+        <span class="brand-name">Tandem</span>
+        <span class="brand-sub">Personal ledger / local demo</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary"><a href="../">Month</a>
+<a href="../activity/" aria-current="page">Activity</a>
+<a href="../plan/">Plan</a>
+<a href="../method/">Method</a></nav>
+      <div class="demo-badge"><span class="dot" aria-hidden="true"></span>Browser only · no bank linked</div>
+    </div>
+  </header>
+  <main id="main">
+<section class="page-hero activity-hero">
+  <div class="wrap activity-grid">
+    <div><p class="eyebrow">Full ledger / 01–42</p><h1>Every line,<br>accounted for.</h1><p>Search the month, filter by category, expand the detail, and mark what you have actually looked at. Review state is saved in this browser.</p></div>
+    <dl class="activity-facts"><div><dt>Lines shown</dt><dd id="ledger-showing">42</dd></div><div><dt>Outflow</dt><dd id="ledger-total">£3,690.00</dd></div><div><dt>Still to review</dt><dd><span data-review-count>3</span> / <span data-review-total>42</span></dd></div></dl>
+  </div>
+</section>
+
+<section class="section ledger-tools-section" id="review-queue">
+  <div class="wrap">
+    <div class="ledger-toolbar">
+      <label class="search-field">Search merchant or note<input id="ledger-search" type="search" placeholder="e.g. bakery, rail, energy" autocomplete="off"></label>
+      <div class="category-filter" role="group" aria-label="Filter by category"><button type="button" class="filter is-active" data-category="all" aria-pressed="true">All</button><button type="button" class="filter" data-category="groceries" aria-pressed="false">Groceries</button><button type="button" class="filter" data-category="eating" aria-pressed="false">Eating out</button><button type="button" class="filter" data-category="transport" aria-pressed="false">Transport</button><button type="button" class="filter" data-category="home" aria-pressed="false">Home</button><button type="button" class="filter" data-category="personal" aria-pressed="false">Personal</button><button type="button" class="filter" data-category="income" aria-pressed="false">Income</button></div>
+      <div class="review-actions"><button class="toggle-review" id="review-filter" type="button" aria-pressed="false">Only unreviewed</button><button class="button" id="review-visible" type="button">Mark visible reviewed</button></div>
+    </div>
+    <div class="filter-summary"><p id="filter-summary">Showing all 42 lines · November 2026</p><button type="button" id="clear-filters">Clear filters</button></div>
+    <div id="ledger-root" class="ledger-root" aria-live="polite"></div>
+    <p class="empty-state" id="ledger-empty" hidden>No lines match that search. Try a merchant, a note, or All categories.</p>
+  </div>
+</section>
+
+<section class="section merchant-notes">
+  <div class="wrap"><header class="section-head compact"><div><p class="eyebrow">Merchant notes / 03</p><h2>Three charges<br>worth a second look.</h2></div><p>Notes explain context the bank feed cannot know. They never change the amount.</p></header>
+  <div class="note-ribbons"><article><span class="mono">28 NOV / EATING OUT</span><h3>Loom & Larder</h3><p>Dinner for two. The £68 will be split; the expected reimbursement is £34 and is not counted until it arrives.</p><a href="#tx-1040">Open the line →</a></article><article><span class="mono">24 NOV / HOME</span><h3>Gable & Co.</h3><p>Boiler service. This is the annual charge the winter buffer exists for, so it does not change flexible spending.</p><a href="#tx-1033">Open the line →</a></article><article><span class="mono">18 NOV / PERSONAL</span><h3>Ridge Books</h3><p>A £42 annual magazine renewal. It was expected but not in the monthly plan; the line is categorised as Personal.</p><a href="#tx-1027">Open the line →</a></article></div>
+  </div>
+</section>
+
+<section class="section reading-ledger">
+  <div class="wrap ledger-reading-grid"><div><p class="eyebrow">How to read a line</p><h2>Amount, account,<br>note, then judgement.</h2></div><ol class="reading-list"><li><span>01</span><p><strong>The amount is the fact.</strong> It stays fixed even when a note says “split later” or “reimbursable”.</p></li><li><span>02</span><p><strong>The account is the boundary.</strong> This demo has one fictional current account and one fictional card.</p></li><li><span>03</span><p><strong>Review is a human act.</strong> A tick means you looked at the line and agree with its category and note.</p></li></ol></div>
+</section>
+</main>
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand"><strong>Tandem</strong><p>A fictional household ledger for this demonstration. Every number is invented.</p></div>
+      <nav class="footer-nav" aria-label="Footer"><a href="../">Month</a>
+<a href="../activity/" aria-current="page">Activity</a>
+<a href="../plan/">Plan</a>
+<a href="../method/">Method</a></nav>
+      <div class="footer-legal"><span>No bank connection</span><span>No payments</span><span>No email</span><span>State stays in this browser</span></div>
+    </div>
+  </footer>
+  <div class="toast" id="site-status" role="status" aria-live="polite"></div>
+  <script src="../app.js"></script>
+<a class="ui-skill-back" href="../../../" style="position:fixed;left:18px;bottom:18px;z-index:9999;font:600 11px/1 -apple-system,BlinkMacSystemFont,'Helvetica Neue',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:#171713;border:1px solid rgba(255,255,255,.35);padding:10px 13px;text-decoration:none;box-shadow:0 8px 28px rgba(0,0,0,.22)">← ui-skill showcase</a>
+</body>
+</html>

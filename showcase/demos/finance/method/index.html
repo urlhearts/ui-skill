@@ -1,0 +1,66 @@
+<!doctype html>
+<html data-demo-root="../" lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Method — How safe-to-spend is calculated · Tandem</title>
+  <meta name="description" content="Tandem is a fictional, browser-only personal finance workspace. No bank connection, no payments.">
+  <link rel="stylesheet" href="../styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23171713'/%3E%3Cpath d='M13 18h16v28H13zm22 0h16v11H35zm0 17h16v11H35z' fill='%23c8f13c'/%3E%3C/svg%3E">
+</head>
+<body class="method-page">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="brand" href="../" aria-label="Tandem home">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span></span>
+        <span class="brand-name">Tandem</span>
+        <span class="brand-sub">Personal ledger / local demo</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary"><a href="../">Month</a>
+<a href="../activity/">Activity</a>
+<a href="../plan/">Plan</a>
+<a href="../method/" aria-current="page">Method</a></nav>
+      <div class="demo-badge"><span class="dot" aria-hidden="true"></span>Browser only · no bank linked</div>
+    </div>
+  </header>
+  <main id="main">
+<section class="page-hero method-hero">
+  <div class="wrap"><p class="eyebrow">Method / version 2.3</p><h1>One equation.<br>Four terms.<br>No magic.</h1><p class="method-lede">Safe to spend is not a prediction. It is a subtraction you can inspect, using the money you have already planned to keep.</p></div>
+</section>
+
+<section class="section formula-section">
+  <div class="wrap formula-grid"><div class="formula-copy"><p class="eyebrow">The whole formula</p><div class="big-formula" aria-label="safe to spend equals income minus fixed costs minus flexible spending minus buffer"><span>income</span><i>−</i><span>fixed</span><i>−</i><span>flexible</span><i>−</i><span>buffer</span><i>=</i><strong>safe to spend</strong></div></div><div class="worked-example"><span class="mono">Worked example / November</span><dl><div><dt>Income</dt><dd>£4,950</dd></div><div><dt>Fixed costs</dt><dd>−£2,060</dd></div><div><dt>Flexible budgets</dt><dd>−£1,130</dd></div><div><dt>Buffer</dt><dd>−£500</dd></div><div class="worked-total"><dt>Safe to spend</dt><dd>£1,260</dd></div></dl><p>The result is £1,260, or about £42 a day for the remaining 30 days. The daily figure is a reading aid, not a spending target.</p></div></div>
+</section>
+
+<section class="section terms-section">
+  <div class="wrap"><header class="section-head compact"><div><p class="eyebrow">Terms / five definitions</p><h2>Words that<br>do work.</h2></div><p>Each term has a narrow meaning so the number cannot quietly change.</p></header><dl class="term-list"><div><dt>Income</dt><dd>Money that has arrived or is contractually expected this month. A reimbursement is not income until it lands.</dd><span>01</span></div><div><dt>Fixed costs</dt><dd>Rent, energy, insurance, phone, and subscriptions that are known before the month starts.</dd><span>02</span></div><div><dt>Flexible spending</dt><dd>The sum of the six budget lines on the plan page. These are intentions, not historical averages.</dd><span>03</span></div><div><dt>Buffer</dt><dd>Money deliberately kept out of the spendable number. It is still in the account; it is simply promised to a known risk.</dd><span>04</span></div><div><dt>Reviewed transaction</dt><dd>A line a person has opened, checked, and marked as understood. Review does not move money or change the balance.</dd><span>05</span></div></dl></div>
+</section>
+
+<section class="section boundary-section">
+  <div class="wrap boundary-grid"><div><p class="eyebrow">Where the numbers live</p><h2>No bank.<br>No payment.<br>No audience.</h2></div><div class="boundary-copy"><p>Tandem is a fictional demonstration. It is not connected to a bank, card network, accounting service, or payment processor. There is no login and no server-side account.</p><p>Plan changes and review ticks are stored in this browser’s local storage. Clearing site data removes them. The site cannot move money, send a message, or file a tax return.</p><div class="boundary-stamp"><strong>LOCAL ONLY</strong><span>Data never leaves this browser</span></div></div></div>
+</section>
+
+<section class="section faq-section">
+  <div class="wrap faq-grid"><div><p class="eyebrow">Questions worth asking / 05</p><h2>Before you<br>trust a number.</h2></div><div class="faq"><details><summary>Why does safe to spend move when I only ticked a line?</summary><p>It should not. Review state is separate from the calculation. If the number moves after a review, either the plan changed or a bug is present.</p></details><details><summary>What happens to unused flexible money?</summary><p>In this demo it stays in safe to spend. It does not roll over automatically into next month’s budget, and it does not silently become buffer.</p></details><details><summary>Can I use this with irregular income?</summary><p>Not honestly with one fixed monthly figure. A real version would need a conservative income floor and a separate late-payment reserve.</p></details><details><summary>Why is the daily figure not a target?</summary><p>Because obligations are not evenly distributed. Rent arrives once; groceries arrive weekly. Dividing by 30 hides that rhythm.</p></details><details><summary>Does this replace advice?</summary><p>No. It is a transparent arithmetic tool and a design demonstration, not financial, tax, or legal advice.</p></details></div></div>
+</section>
+
+<section class="section changelog-section">
+  <div class="wrap changelog-grid"><div><p class="eyebrow">Method change log / 03</p><h2>Accountable,<br>not magical.</h2></div><ol class="changelog"><li><span class="mono">12 NOV 2026 / v2.3</span><h3>Review state separated from money.</h3><p>Marking a line reviewed no longer recalculates any budget. The tick is an audit trail only.</p></li><li><span class="mono">03 OCT 2026 / v2.2</span><h3>Annual charges moved to fixed costs.</h3><p>Insurance and subscriptions are now deducted before flexible spending, so the buffer is not asked to absorb known bills.</p></li><li><span class="mono">18 SEP 2026 / v2.1</span><h3>Buffer made explicit.</h3><p>The buffer became a visible fourth term instead of an unexplained reserve inside “other”.</p></li></ol></div>
+</section>
+</main>
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand"><strong>Tandem</strong><p>A fictional household ledger for this demonstration. Every number is invented.</p></div>
+      <nav class="footer-nav" aria-label="Footer"><a href="../">Month</a>
+<a href="../activity/">Activity</a>
+<a href="../plan/">Plan</a>
+<a href="../method/" aria-current="page">Method</a></nav>
+      <div class="footer-legal"><span>No bank connection</span><span>No payments</span><span>No email</span><span>State stays in this browser</span></div>
+    </div>
+  </footer>
+  <div class="toast" id="site-status" role="status" aria-live="polite"></div>
+  <script src="../app.js"></script>
+<a class="ui-skill-back" href="../../../" style="position:fixed;left:18px;bottom:18px;z-index:9999;font:600 11px/1 -apple-system,BlinkMacSystemFont,'Helvetica Neue',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:#171713;border:1px solid rgba(255,255,255,.35);padding:10px 13px;text-decoration:none;box-shadow:0 8px 28px rgba(0,0,0,.22)">← ui-skill showcase</a>
+</body>
+</html>

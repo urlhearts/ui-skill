@@ -1,0 +1,186 @@
+<!doctype html>
+<html data-demo-root="./" lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Northline Cold Chain Desk: a demonstration investigation workspace for reefer loads, temperature excursions, route evidence, and local checks.">
+  <meta name="theme-color" content="#0c1316">
+  <title>Northline Cold Chain Desk · Cold corridor overview</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230c1316'/%3E%3Cpath d='M12 46h40M18 38h28M24 30h16' stroke='%23ff6a2b' stroke-width='4'/%3E%3Ccircle cx='32' cy='19' r='6' fill='%2379c4c3'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23171713'/%3E%3Cpath d='M13 18h16v28H13zm22 0h16v11H35zm0 17h16v11H35z' fill='%23c8f13c'/%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to the cold corridor</a>
+
+  <header class="desk-head">
+    <a class="brand" href="" aria-label="Northline Cold Chain Desk home">
+      <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="brand-copy"><strong>NORTHLINE</strong><small>COLD CHAIN DESK</small></span>
+    </a>
+    <nav class="desk-nav" aria-label="Primary navigation">
+      <a href="" aria-current="page">Overview</a>
+      <a href="loads/">Loads</a>
+      <a href="loads/nl-2841/">Dossier</a>
+      <a href="method/">Method</a>
+    </nav>
+    <div class="head-status">
+      <span class="demo-flag"><span class="demo-square" aria-hidden="true"></span>DEMO DATA · SESSION ONLY</span>
+      <span class="head-note">Shift B · 06:00–14:00 UTC · no dispatch</span>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="home-hero shell" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow">One load. Every degree accounted for.</p>
+        <h1 id="page-title">Find the <em>break</em><br>in the cold.</h1>
+        <p class="deck">A working desk for fresh-produce teams: scan the corridor, open one reefer, and read the route, temperature trail, and evidence on the same stage. Measured readings stay separate from inferred causes.</p>
+        <div class="actions">
+          <a class="button" href="loads/nl-2841/">Open NL-2841 dossier <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="loads/">Survey all six loads</a>
+        </div>
+        <div class="hero-footnote"><span>6 active reefers</span><span>2 exceptions</span><span>Local checks saved in this browser</span></div>
+      </div>
+
+      <aside class="hero-status" aria-labelledby="status-title">
+        <p class="micro" id="status-title">Priority load / shift B</p>
+        <div class="status-load"><strong id="hero-load">NL-2841</strong><span id="hero-state">EXCURSION</span></div>
+        <div class="status-rows">
+          <div class="status-row"><span>Lane</span><strong id="hero-lane">Valencia → Rotterdam</strong></div>
+          <div class="status-row"><span>Product</span><strong id="hero-product">Strawberries</strong></div>
+          <div class="status-row"><span>Peak reading</span><strong class="alarm" id="hero-temp">6.8°C</strong></div>
+          <div class="status-row"><span>Setpoint</span><strong id="hero-setpoint">2.0°C</strong></div>
+          <div class="status-row"><span>Delay</span><strong id="hero-delay">3h 20m</strong></div>
+        </div>
+        <div class="mini-route" id="hero-route" aria-label="Route summary for the priority load">
+          <span class="mini-stop"><strong>02:10</strong>Valencia</span>
+          <span class="mini-stop"><strong>03:02</strong>Hub 01</span>
+          <span class="mini-stop is-alarm"><strong>04:18</strong>Hub 02</span>
+          <span class="mini-stop"><strong>17:40</strong>Rotterdam</span>
+        </div>
+        <a class="text-link" href="loads/nl-2841/" style="margin-top:18px">Read the evidence trail</a>
+      </aside>
+    </section>
+
+    <section class="section shell" aria-labelledby="queue-title">
+      <div class="section-head">
+        <span class="section-no">01 / EXCEPTION QUEUE</span>
+        <h2 id="queue-title">What needs a pair of eyes.</h2>
+        <p class="head-note">Ordered by exception age, not by arrival time. A stable load stays visible so the desk keeps the whole corridor in view.</p>
+      </div>
+      <div class="queue" id="home-queue" aria-live="polite">
+        <a class="queue-row" href="loads/nl-2841/?load=NL-2841">
+          <span class="queue-id">NL-2841</span>
+          <span class="queue-lane">Valencia → Rotterdam<small>Strawberries · 12 pallets</small></span>
+          <span class="queue-reading">6.8°C<small>setpoint 2.0°C</small></span>
+          <span class="queue-delay">+3h 20m</span>
+          <span class="state state--excursion">Excursion</span>
+          <span class="queue-go" aria-hidden="true">↗</span>
+        </a>
+        <a class="queue-row" href="loads/nl-2841/?load=NL-2806">
+          <span class="queue-id">NL-2806</span>
+          <span class="queue-lane">Naples → Antwerp<small>Buffalo mozzarella · 8 pallets</small></span>
+          <span class="queue-reading">7.9°C<small>setpoint 3.0°C</small></span>
+          <span class="queue-delay">+5h 05m</span>
+          <span class="state state--excursion">Excursion</span>
+          <span class="queue-go" aria-hidden="true">↗</span>
+        </a>
+        <a class="queue-row" href="loads/nl-2841/?load=NL-3175">
+          <span class="queue-id">NL-3175</span>
+          <span class="queue-lane">Almería → Paris<small>Peppers · 14 pallets</small></span>
+          <span class="queue-reading">3.7°C<small>setpoint 4.0°C</small></span>
+          <span class="queue-delay">+0h 48m</span>
+          <span class="state state--watch">Watch</span>
+          <span class="queue-go" aria-hidden="true">↗</span>
+        </a>
+      </div>
+      <div class="queue-foot"><span id="queue-foot-count">3 of 6 loads shown</span><a class="text-link" href="loads/">Open the full manifest</a></div>
+    </section>
+
+    <section class="section shell" aria-labelledby="lens-title">
+      <div class="section-head">
+        <span class="section-no">02 / UNDER THE LENS</span>
+        <h2 id="lens-title">The route is the chart.</h2>
+        <p class="head-note">The temperature trace does not live in a separate chart card. It crosses the reefer body so the reading keeps its place on the journey.</p>
+      </div>
+      <div class="lens">
+        <div class="lens-stage">
+          <div class="reefer" aria-hidden="true">
+            <div class="reefer-body">
+              <span class="reefer-code">NL-2841 / REEFER 01</span>
+              <span class="reefer-vent"></span>
+              <span class="reefer-door"></span>
+              <div class="pallet-stack"><span class="pallet"></span><span class="pallet"></span><span class="pallet"></span><span class="pallet"></span></div>
+              <svg class="temp-trace" viewBox="0 0 700 280" preserveAspectRatio="none">
+                <path class="trace-dash" d="M20 190 L170 184 L300 92 L430 200 L550 164 L680 178"></path>
+                <path d="M20 190 L170 184 L300 92 L430 200 L550 164 L680 178"></path>
+                <circle cx="300" cy="92" r="6"></circle>
+                <circle cx="430" cy="200" r="5"></circle>
+              </svg>
+              <span class="reefer-temp">6.8°C PEAK</span>
+            </div>
+            <div class="plinth"></div>
+          </div>
+          <div class="evidence-tag">
+            <p class="micro">Evidence / 04:18</p>
+            <strong>Door-open interval</strong>
+            <p>11 minutes at Cold hub 02. Peak reading measured; seal cause inferred until a physical check is logged.</p>
+            <span class="tag-rule" aria-hidden="true"></span>
+          </div>
+        </div>
+        <div class="lens-copy">
+          <h3>One continuous<br>investigation stage.</h3>
+          <p>Northline keeps the selected container, its route, and its evidence in one frame. Nothing important is hidden behind a modal or a second dashboard.</p>
+          <ul class="lens-list">
+            <li><span class="n">01</span><div><strong>Measured</strong><small>Time, temperature, door interval, route stop.</small></div></li>
+            <li><span class="n">02</span><div><strong>Inferred</strong><small>Seal compression loss, unit cycling fault, bay queue.</small></div></li>
+            <li><span class="n">03</span><div><strong>Decided</strong><small>Hold for quality review, release, or request a physical check.</small></div></li>
+          </ul>
+          <blockquote class="quote-line">“A number without a stop is just a rumour.”</blockquote>
+          <a class="text-link" href="method/" style="margin-top:22px">How the desk separates evidence</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shell" aria-labelledby="shift-title">
+      <div class="section-head">
+        <span class="section-no">03 / SHIFT READING</span>
+        <h2 id="shift-title">What this shift has learned.</h2>
+        <p class="head-note">A short operational log, not a KPI wall. Each entry points back to a load, a stop, and an action someone can take.</p>
+      </div>
+      <div class="shift-grid">
+        <div>
+          <h3>Cold corridor<br>notes.</h3>
+          <p>Two excursions share a pattern: a door cycle at a cold hub, followed by a slow recovery. One is measured as a seal issue; the other is still an inference.</p>
+          <p>The stable loads matter too. They show what a normal recovery looks like, which makes the exceptions easier to defend.</p>
+          <div class="actions"><a class="button button--ghost" href="loads/">Compare all loads</a></div>
+        </div>
+        <ol class="timeline">
+          <li><time>04:18</time><div><strong>NL-2841 peaks at 6.8°C</strong><small>Cold hub 02 · door-open interval measured</small></div><span class="state state--excursion">Excursion</span></li>
+          <li><time>04:51</time><div><strong>Recovery begins</strong><small>Unit returns toward setpoint after 33 minutes</small></div><span class="state state--watch">Watch</span></li>
+          <li><time>08:05</time><div><strong>NL-2806 cooling gap</strong><small>26-minute gap · compressor fault remains inferred</small></div><span class="state state--excursion">Excursion</span></li>
+          <li><time>11:20</time><div><strong>NL-3092 stays inside band</strong><small>Highest reading 2.1°C · no check required</small></div><span class="state state--stable">Stable</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section shell" aria-labelledby="cta-title">
+      <div class="cta">
+        <div><h2 id="cta-title">Start with the load<br>that is already moving.</h2><p>Open NL-2841, choose a route stop, and log what is known. The demo stores your check in this browser only; no carrier message is sent.</p></div>
+        <a class="button button--safety" href="loads/nl-2841/">Enter the dossier <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner shell">
+      <div><h2>NORTHLINE</h2><p>Cold Chain Desk · operational interface study</p><p class="footer-note">All loads fictional · local session only</p></div>
+      <nav class="footer-links" aria-label="Footer navigation"><a href="">Overview</a><a href="loads/">Load manifest</a><a href="loads/nl-2841/">Reefer dossier</a><a href="method/">Reading method</a></nav>
+      <div class="footer-meta"><p>Shift B · 06:00–14:00 UTC</p><p>30 November 2026</p><p>No live telemetry · no dispatch</p></div>
+    </div>
+  </footer>
+<a class="ui-skill-back" href="../../" style="position:fixed;left:18px;bottom:18px;z-index:9999;font:600 11px/1 -apple-system,BlinkMacSystemFont,'Helvetica Neue',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:#171713;border:1px solid rgba(255,255,255,.35);padding:10px 13px;text-decoration:none;box-shadow:0 8px 28px rgba(0,0,0,.22)">← ui-skill showcase</a>
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!doctype html>
+<html data-demo-root="../" lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brew guide — Dial in, then taste | Half Light</title>
+  <meta name="description" content="Half Light Coffee is a fictional, browser-only roastery demonstration. No payment, order, or delivery is created.">
+  <link rel="stylesheet" href="../styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23171713'/%3E%3Cpath d='M13 18h16v28H13zm22 0h16v11H35zm0 17h16v11H35z' fill='%23c8f13c'/%3E%3C/svg%3E">
+</head>
+<body class="page-brew">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="brand" href="../" aria-label="Half Light Coffee home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M20 4 A16 16 0 0 1 20 36 A9 16 0 0 0 20 4 Z" fill="currentColor"/></svg></span>
+        <span class="brand-name">Half Light</span>
+        <span class="brand-sub">Coffee / roasted small</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary"><a href="../">Home</a>
+<a href="../coffee/">Coffee</a>
+<a href="../coffee/kinglet/">Kinglet</a>
+<a href="../brew/" aria-current="page">Brew</a>
+<a href="../roastery/">Roastery</a>
+<a href="../journal/">Journal</a>
+<a href="../subscriptions/">Plans</a></nav>
+      <div class="masthead-tools">
+        <span class="demo-badge"><span class="dot" aria-hidden="true"></span>Local demo · no checkout</span>
+        <a class="bag-chip" href="../coffee/#bag" aria-label="Open the bag">Bag <span class="bag-num" data-bag-count>0</span></a>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+<section class="brew-hero">
+  <div class="wrap brew-hero-grid">
+    <div class="brew-open">
+      <p class="eyebrow">The brew guide / four methods, one counter</p>
+      <h1 class="display">Dial in,<br>then <em>taste.</em></h1>
+      <p class="lede">A recipe is a starting point, not a score. Choose a method, follow the steps, and use the taste notes to move one variable at a time. Everything here runs in your browser; no account and no order.</p>
+      <div class="method-chooser" role="group" aria-label="Choose a brew method">
+        <button class="chooser-btn is-active" type="button" data-brew-method="v60" aria-pressed="true"><span class="mono">01</span><strong>V60</strong><small>Clean / bright</small></button>
+        <button class="chooser-btn" type="button" data-brew-method="aeropress" aria-pressed="false"><span class="mono">02</span><strong>AeroPress</strong><small>Round / forgiving</small></button>
+        <button class="chooser-btn" type="button" data-brew-method="espresso" aria-pressed="false"><span class="mono">03</span><strong>Espresso</strong><small>Dense / sweet</small></button>
+        <button class="chooser-btn" type="button" data-brew-method="french-press" aria-pressed="false"><span class="mono">04</span><strong>French press</strong><small>Texture / body</small></button>
+      </div>
+    </div>
+    <aside class="brew-ticket" aria-label="Selected recipe at a glance">
+      <div class="ticket-head"><span class="mono">Recipe ticket</span><span class="mono" id="ticket-method-no">01 / V60</span></div>
+      <strong class="ticket-name" id="ticket-name">V60</strong>
+      <dl class="ticket-facts">
+        <div><dt>Dose</dt><dd id="ticket-dose">15 g</dd></div>
+        <div><dt>Water</dt><dd id="ticket-water">250 g</dd></div>
+        <div><dt>Temp</dt><dd id="ticket-temp">94°C</dd></div>
+        <div><dt>Grind</dt><dd id="ticket-grind">Medium-fine</dd></div>
+        <div><dt>Time</dt><dd id="ticket-time">2:45</dd></div>
+      </dl>
+      <p class="ticket-note">Adjust one variable at a time. Change grind first, then temperature, then ratio.</p>
+      <div class="ticket-perf" aria-hidden="true"></div>
+      <span class="mono ticket-foot">Half Light / brew desk</span>
+    </aside>
+  </div>
+</section>
+
+<section class="section brew-recipe-section" id="recipe">
+  <div class="wrap">
+    <header class="section-head compact"><div><p class="eyebrow">The recipe / step by step</p><h2>Same idea,<br>different window.</h2></div><p id="recipe-intro">V60: a medium-fine grind, a 1:16.7 ratio, and a pour that keeps the bed level. Rinse the paper first; the rinse water does not count toward the recipe.</p></header>
+    <div class="recipe-panels">
+      <article class="brew-panel is-active" data-brew-panel="v60">
+        <div class="panel-facts"><div><span class="mono">Dose</span><strong>15 g</strong></div><div><span class="mono">Water</span><strong>250 g</strong></div><div><span class="mono">Temp</span><strong>94°C</strong></div><div><span class="mono">Grind</span><strong>Medium-fine</strong></div><div><span class="mono">Time</span><strong>2:45</strong></div></div>
+        <ol class="brew-steps"><li><span class="mono">0:00</span><p>Rinse the filter, add 15 g, bloom with 45 g of water. Swirl once.</p></li><li><span class="mono">0:45</span><p>Pour to 150 g in a slow spiral, keeping the bed level.</p></li><li><span class="mono">1:30</span><p>Pour to 250 g, then give the brewer one gentle swirl.</p></li><li><span class="mono">2:45</span><p>Drawdown should finish. If it stalls, grind one step coarser next time.</p></li></ol>
+      </article>
+      <article class="brew-panel" data-brew-panel="aeropress" hidden>
+        <div class="panel-facts"><div><span class="mono">Dose</span><strong>17 g</strong></div><div><span class="mono">Water</span><strong>230 g</strong></div><div><span class="mono">Temp</span><strong>92°C</strong></div><div><span class="mono">Grind</span><strong>Medium</strong></div><div><span class="mono">Time</span><strong>2:00</strong></div></div>
+        <ol class="brew-steps"><li><span class="mono">0:00</span><p>Rinse the paper, add 17 g, pour 60 g and stir three times.</p></li><li><span class="mono">0:30</span><p>Pour to 230 g. Cap the brewer and wait.</p></li><li><span class="mono">1:30</span><p>Flip, then press slowly for 30 seconds.</p></li><li><span class="mono">2:00</span><p>Stop at the hiss. Dilute to taste; the concentrate is strong by design.</p></li></ol>
+      </article>
+      <article class="brew-panel" data-brew-panel="espresso" hidden>
+        <div class="panel-facts"><div><span class="mono">Dose</span><strong>18 g</strong></div><div><span class="mono">Yield</span><strong>36 g</strong></div><div><span class="mono">Temp</span><strong>93°C</strong></div><div><span class="mono">Grind</span><strong>Fine</strong></div><div><span class="mono">Time</span><strong>28 s</strong></div></div>
+        <ol class="brew-steps"><li><span class="mono">Prep</span><p>Distribute 18 g level, tamp flat. Flush the group head.</p></li><li><span class="mono">0:00</span><p>Start the shot; first drops should appear around 6 seconds.</p></li><li><span class="mono">0:20</span><p>The stream should turn to a thin tiger-striped tail.</p></li><li><span class="mono">0:28</span><p>Stop at 36 g. If it runs fast, grind finer; if it chokes, coarser.</p></li></ol>
+      </article>
+      <article class="brew-panel" data-brew-panel="french-press" hidden>
+        <div class="panel-facts"><div><span class="mono">Dose</span><strong>22 g</strong></div><div><span class="mono">Water</span><strong>350 g</strong></div><div><span class="mono">Temp</span><strong>95°C</strong></div><div><span class="mono">Grind</span><strong>Coarse</strong></div><div><span class="mono">Time</span><strong>4:00</strong></div></div>
+        <ol class="brew-steps"><li><span class="mono">0:00</span><p>Add 22 g coarse grounds, pour 350 g water, stir once.</p></li><li><span class="mono">0:30</span><p>Skim the crust with a spoon; do not plunge yet.</p></li><li><span class="mono">3:30</span><p>Break the crust, let the grounds settle for 30 seconds.</p></li><li><span class="mono">4:00</span><p>Plunge slowly and pour. Leave the last 30 g in the press.</p></li></ol>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section timer-section" id="timer">
+  <div class="wrap timer-grid">
+    <div class="timer-copy"><p class="eyebrow">Live timer / one method at a time</p><h2>Start it,<br>then leave<br>the screen.</h2><p>The timer follows the selected method. Start, pause, or reset it; the step list highlights the window you should be in. Time is local to this page and is not saved.</p><div class="timer-boundary"><strong>NO ALARM SOUND</strong><span>The timer is visual; check the screen for the step change.</span></div></div>
+    <div class="timer-panel">
+      <div class="timer-dial">
+        <svg viewBox="0 0 220 220" aria-hidden="true">
+          <circle cx="110" cy="110" r="96" fill="none" stroke="#d8c4a6" stroke-width="2"/>
+          <circle id="timer-progress" cx="110" cy="110" r="96" fill="none" stroke="#CE4A2B" stroke-width="6" stroke-linecap="round" stroke-dasharray="603.2" stroke-dashoffset="603.2" transform="rotate(-90 110 110)"/>
+          <g stroke="#2A1A12" stroke-width="2"><line x1="110" y1="14" x2="110" y2="26"/><line x1="206" y1="110" x2="194" y2="110"/><line x1="110" y1="206" x2="110" y2="194"/><line x1="14" y1="110" x2="26" y2="110"/></g>
+        </svg>
+        <div class="timer-read"><span class="mono" id="timer-method">V60</span><strong id="timer-time">2:45</strong><span class="mono" id="timer-state">Ready</span></div>
+      </div>
+      <div class="timer-controls"><button class="button button--verm" type="button" id="timer-start">Start</button><button class="button button--ghost" type="button" id="timer-reset">Reset</button></div>
+      <p class="timer-live" id="timer-live" role="status" aria-live="polite">Ready. Select a method above, then start the timer.</p>
+      <ol class="timer-steps" id="timer-steps"></ol>
+    </div>
+  </div>
+</section>
+
+<section class="section ratio-section" id="ratio">
+  <div class="wrap ratio-grid">
+    <div class="ratio-copy"><p class="eyebrow">Ratio calculator / dose to water</p><h2>One number<br>changes the<br>whole cup.</h2><p>A 1:16 ratio means one gram of coffee to sixteen grams of water. Enter a dose, choose a ratio, and the water weight updates. This is a starting point for filter coffee; espresso uses yield instead.</p>
+      <dl class="ratio-examples"><div><dt>1:15</dt><dd>Stronger, heavier body</dd></div><div><dt>1:16</dt><dd>Balanced filter cup</dd></div><div><dt>1:17</dt><dd>Lighter, more tea-like</dd></div></dl>
+    </div>
+    <form class="ratio-panel" id="ratio-form" novalidate>
+      <label for="dose-input">Coffee dose (g)</label>
+      <input id="dose-input" name="dose" type="number" min="8" max="60" step="0.5" value="18" inputmode="decimal">
+      <label for="ratio-input">Ratio (1 : water)</label>
+      <select id="ratio-input" name="ratio"><option value="14">1 : 14</option><option value="15">1 : 15</option><option value="16" selected>1 : 16</option><option value="17">1 : 17</option><option value="18">1 : 18</option></select>
+      <div class="ratio-result" aria-live="polite"><span class="mono">Water</span><strong><span id="water-out">288</span> g</strong><span class="mono" id="ratio-summary">18 g coffee · 1:16</span></div>
+      <div class="ratio-actions"><button class="button button--verm" type="submit">Calculate</button><button class="button button--ghost" type="button" id="ratio-reset">Reset</button></div>
+      <p class="ratio-limit">Filter guide only. Espresso recipes use dose and yield; the product page lists those separately.</p>
+    </form>
+  </div>
+</section>
+
+<section class="section trouble-section">
+  <div class="wrap">
+    <header class="section-head compact"><div><p class="eyebrow">Troubleshooting / taste first</p><h2>When it tastes<br>wrong, change<br>one thing.</h2></div><p>Open a problem to see the first variable to move. Give each change a second cup before changing another variable.</p></header>
+    <div class="trouble-list">
+      <details class="trouble-item"><summary><span class="mono">Sour / sharp</span><strong>Under-extracted</strong><span class="trouble-arrow" aria-hidden="true">+</span></summary><div><p>Grind finer first, or raise the water temperature by 2°C. If the cup is still sharp, lengthen the brew slightly. Do not add more coffee yet.</p><dl><div><dt>Grind</dt><dd>Finer</dd></div><div><dt>Temp</dt><dd>+2°C</dd></div><div><dt>Ratio</dt><dd>Keep</dd></div><div><dt>Time</dt><dd>+15 s</dd></div></dl></div></details>
+      <details class="trouble-item"><summary><span class="mono">Bitter / dry</span><strong>Over-extracted</strong><span class="trouble-arrow" aria-hidden="true">+</span></summary><div><p>Grind coarser first, or drop the temperature by 2°C. If the finish is still drying, shorten the brew. Check that the bed is level before changing the recipe.</p><dl><div><dt>Grind</dt><dd>Coarser</dd></div><div><dt>Temp</dt><dd>−2°C</dd></div><div><dt>Ratio</dt><dd>Keep</dd></div><div><dt>Time</dt><dd>−15 s</dd></div></dl></div></details>
+      <details class="trouble-item"><summary><span class="mono">Weak / watery</span><strong>Too little coffee</strong><span class="trouble-arrow" aria-hidden="true">+</span></summary><div><p>Increase the dose by 1 g before tightening the ratio. If the cup is weak but bitter, the problem is extraction, not strength; go back to the grind.</p><dl><div><dt>Grind</dt><dd>Keep</dd></div><div><dt>Temp</dt><dd>Keep</dd></div><div><dt>Ratio</dt><dd>+1 g dose</dd></div><div><dt>Time</dt><dd>Keep</dd></div></dl></div></details>
+      <details class="trouble-item"><summary><span class="mono">Muddy / silty</span><strong>Too many fines</strong><span class="trouble-arrow" aria-hidden="true">+</span></summary><div><p>Grind coarser and pour more gently. In a French press, skim the crust and leave the last 30 g in the carafe. A paper filter will clear the cup but also strip some body.</p><dl><div><dt>Grind</dt><dd>Coarser</dd></div><div><dt>Temp</dt><dd>Keep</dd></div><div><dt>Ratio</dt><dd>Keep</dd></div><div><dt>Time</dt><dd>−30 s</dd></div></dl></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="section method-notes-section">
+  <div class="wrap">
+    <header class="section-head compact"><div><p class="eyebrow">Method notes / what each brewer does</p><h2>Four ways<br>to meet<br>the same bean.</h2></div><p>The brewer changes the texture and the window, not the quality of the lot. Pick the method you will actually use on a Tuesday morning.</p></header>
+    <div class="method-notes">
+      <article><span class="mono">01 / V60</span><h3>Filter</h3><p>Paper removes oils and fines, so the cup reads clean and the acidity is easy to follow. It is the least forgiving of a bad grind and the most transparent about a light roast.</p><p class="mono">Best for: Kinglet, Moth, Mend</p></article>
+      <article><span class="mono">02 / AeroPress</span><h3>Immersion + pressure</h3><p>A short, full-immersion brew with a gentle press. It is forgiving of an uneven grind and makes a concentrated cup you can dilute. Good when you want body without silt.</p><p class="mono">Best for: Kinglet, Moth</p></article>
+      <article><span class="mono">03 / Espresso</span><h3>Pressure</h3><p>Nine bars through a fine bed. The window is narrow and the feedback is immediate: a few seconds or a gram changes the cup. Dial by taste, not by the number on the bag.</p><p class="mono">Best for: Halftone, Cinder, Ridge</p></article>
+      <article><span class="mono">04 / French press</span><h3>Full immersion</h3><p>Metal mesh keeps the oils, so the body is fuller and the finish rounder. The trade-off is silt. Let the crust settle, skim, and pour slowly; do not plunge hard.</p><p class="mono">Best for: Cinder, Ridge</p></article>
+    </div>
+  </div>
+</section>
+</main>
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand"><strong>Half Light Coffee</strong><p>A fictional roastery for this demonstration. Coffees, farms, prices, and roast dates are invented; no payment or delivery is created.</p></div>
+      <nav class="footer-nav" aria-label="Footer"><a href="../">Home</a>
+<a href="../coffee/">Coffee</a>
+<a href="../coffee/kinglet/">Kinglet</a>
+<a href="../brew/" aria-current="page">Brew</a>
+<a href="../roastery/">Roastery</a>
+<a href="../journal/">Journal</a>
+<a href="../subscriptions/">Plans</a></nav>
+      <div class="footer-legal"><span>Roast days Tue &amp; Fri</span><span>250 g bags</span><span>State stays in this browser</span></div>
+    </div>
+  </footer>
+  <div class="toast" id="site-status" role="status" aria-live="polite"></div>
+  <script src="../app.js"></script>
+<a class="ui-skill-back" href="../../../" style="position:fixed;left:18px;bottom:18px;z-index:9999;font:600 11px/1 -apple-system,BlinkMacSystemFont,'Helvetica Neue',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:#171713;border:1px solid rgba(255,255,255,.35);padding:10px 13px;text-decoration:none;box-shadow:0 8px 28px rgba(0,0,0,.22)">← ui-skill showcase</a>
+</body>
+</html>

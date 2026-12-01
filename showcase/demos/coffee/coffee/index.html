@@ -1,0 +1,283 @@
+<!doctype html>
+<html data-demo-root="../" lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coffee — Six lots on the shelf | Half Light</title>
+  <meta name="description" content="Half Light Coffee is a fictional, browser-only roastery demonstration. No payment, order, or delivery is created.">
+  <link rel="stylesheet" href="../styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23171713'/%3E%3Cpath d='M13 18h16v28H13zm22 0h16v11H35zm0 17h16v11H35z' fill='%23c8f13c'/%3E%3C/svg%3E">
+</head>
+<body class="page-coffee">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="brand" href="../" aria-label="Half Light Coffee home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M20 4 A16 16 0 0 1 20 36 A9 16 0 0 0 20 4 Z" fill="currentColor"/></svg></span>
+        <span class="brand-name">Half Light</span>
+        <span class="brand-sub">Coffee / roasted small</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary"><a href="../">Home</a>
+<a href="../coffee/" aria-current="page">Coffee</a>
+<a href="../coffee/kinglet/">Kinglet</a>
+<a href="../brew/">Brew</a>
+<a href="../roastery/">Roastery</a>
+<a href="../journal/">Journal</a>
+<a href="../subscriptions/">Plans</a></nav>
+      <div class="masthead-tools">
+        <span class="demo-badge"><span class="dot" aria-hidden="true"></span>Local demo · no checkout</span>
+        <a class="bag-chip" href="../coffee/#bag" aria-label="Open the bag">Bag <span class="bag-num" data-bag-count>0</span></a>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+<section class="catalog-hero">
+  <div class="wrap catalog-grid">
+    <div><p class="eyebrow">Coffee / six lots, roasted small</p><h1 class="display">Six lots<br>on the shelf.</h1><p class="lede">Filter by roast level and by the brew you actually make. The shelf reorders itself in place; the count stays honest and the URL keeps your choice.</p></div>
+    <div class="catalog-count"><span class="mono">Showing</span><strong id="lot-count">6</strong><span class="mono">of 6 lots</span></div>
+  </div>
+  <div class="wrap filter-rack">
+    <div class="filter-group" role="group" aria-label="Filter by roast level"><span class="mono filter-label">Roast</span><button type="button" class="filter is-active" data-roast-filter="all" aria-pressed="true">All</button><button type="button" class="filter" data-roast-filter="light" aria-pressed="false">Light</button><button type="button" class="filter" data-roast-filter="medium-light" aria-pressed="false">Medium-light</button><button type="button" class="filter" data-roast-filter="medium" aria-pressed="false">Medium</button><button type="button" class="filter" data-roast-filter="medium-dark" aria-pressed="false">Medium-dark</button></div>
+    <div class="filter-group" role="group" aria-label="Filter by brew method"><span class="mono filter-label">Brew</span><button type="button" class="filter is-active" data-method-filter="all" aria-pressed="true">All</button><button type="button" class="filter" data-method-filter="v60" aria-pressed="false">V60</button><button type="button" class="filter" data-method-filter="espresso" aria-pressed="false">Espresso</button><button type="button" class="filter" data-method-filter="aeropress" aria-pressed="false">AeroPress</button><button type="button" class="filter" data-method-filter="french-press" aria-pressed="false">French press</button></div>
+  </div>
+</section>
+
+<section class="section shelf-section">
+  <div class="wrap">
+    <div class="shelf-head"><span class="mono">The coffee shelf</span><span class="mono">Price · 250 g</span></div>
+    <div class="shelf" id="coffee-shelf">
+      <article class="shelf-row" id="lot-kinglet" data-lot="kinglet" data-roast="light" data-methods="v60 aeropress">
+      <div class="shelf-index mono">01</div>
+      <a class="shelf-bag" href="../coffee/kinglet/" aria-label="Open the Kinglet lot on the shelf"><svg class="bag-art" viewBox="0 0 240 330" role="img" aria-label="A stamped coffee bag of Kinglet">
+      <g>
+        <path d="M54 40 H186 L196 70 V300 Q196 312 184 312 H56 Q44 312 44 300 V70 Z" fill="#2A1A12"/>
+        <path d="M54 40 H186 L196 70 H44 Z" fill="#1c110b"/>
+        <path d="M70 44 V306 M170 44 V306" stroke="#4a3326" stroke-width="2" opacity=".7"/>
+        <path d="M44 70 H196" stroke="#B98A5D" stroke-width="3"/>
+        <g transform="rotate(-4 120 168)">
+          <rect x="60" y="120" width="120" height="104" rx="3" fill="#F0C24F"/>
+          <path d="M60 120 l10 -8 h100 l10 8" fill="#F0C24F"/>
+          <text x="120" y="150" text-anchor="middle" font-family="Georgia, serif" font-size="26" fill="#2A1A12">Kinglet</text>
+          <text x="120" y="170" text-anchor="middle" font-family="Menlo, monospace" font-size="7.5" letter-spacing="1.5" fill="#2A1A12">HUILA, COLOMBIA</text>
+          <line x1="74" y1="180" x2="166" y2="180" stroke="#2A1A12" stroke-width="1" opacity=".5"/>
+          <text x="120" y="196" text-anchor="middle" font-family="Menlo, monospace" font-size="7" letter-spacing="1" fill="#2A1A12">LIGHT / 250 G</text>
+          <text x="120" y="212" text-anchor="middle" font-family="Menlo, monospace" font-size="7" letter-spacing="1" fill="#2A1A12">£16.50</text>
+        </g>
+        <circle cx="176" cy="250" r="17" fill="none" stroke="#CE4A2B" stroke-width="2"/>
+        <text x="176" y="254" text-anchor="middle" font-family="Menlo, monospace" font-size="9" fill="#CE4A2B">HL</text>
+        <path d="M96 84 q10 -16 20 0 q10 16 20 0" fill="none" stroke="#F2E7D3" stroke-width="1.4" opacity=".5"/>
+      </g>
+    </svg></a>
+      <div class="shelf-info">
+        <span class="mono">Huila, Colombia · Washed</span>
+        <h3><a href="../coffee/kinglet/">Kinglet</a></h3>
+        <p>Apricot · brown sugar · black tea</p>
+        <div class="shelf-meta"><span class="roast-pill">Light</span><span class="method-tag">Filter · V60</span> <span class="method-tag">AeroPress</span></div>
+      </div>
+      <div class="shelf-buy"><strong>£16.50</strong><span class="mono">250 g · roasted 26 Nov 2026</span><button class="button button--verm" type="button" data-add-bag="kinglet">Add to bag</button></div>
+    </article><article class="shelf-row shelf-row--alt" id="lot-moth" data-lot="moth" data-roast="light" data-methods="v60 aeropress">
+      <div class="shelf-index mono">02</div>
+      <a class="shelf-bag" href="../coffee/#lot-moth" aria-label="Open the Moth lot on the shelf"><svg class="bag-art" viewBox="0 0 240 330" role="img" aria-label="A stamped coffee bag of Moth">
+      <g>
+        <path d="M54 40 H186 L196 70 V300 Q196 312 184 312 H56 Q44 312 44 300 V70 Z" fill="#2A1A12"/>
+        <path d="M54 40 H186 L196 70 H44 Z" fill="#1c110b"/>
+        <path d="M70 44 V306 M170 44 V306" stroke="#4a3326" stroke-width="2" opacity=".7"/>
+        <path d="M44 70 H196" stroke="#B98A5D" stroke-width="3"/>
+        <g transform="rotate(-4 120 168)">
+          <rect x="60" y="120" width="120" height="104" rx="3" fill="#87977A"/>
+          <path d="M60 120 l10 -8 h100 l10 8" fill="#87977A"/>
+          <text x="120" y="150" text-anchor="middle" font-family="Georgia, serif" font-size="26" fill="#2A1A12">Moth</text>
+          <text x="120" y="170" text-anchor="middle" font-family="Menlo, monospace" font-size="7.5" letter-spacing="1.5" fill="#2A1A12">YIRGACHEFFE, ETHIOPIA</text>
+          <line x1="74" y1="180" x2="166" y2="180" stroke="#2A1A12" stroke-width="1" opacity=".5"/>
+          <text x="120" y="196" text-anchor="middle" font-family="Menlo, monospace" font-size="7" letter-spacing="1" fill="#2A1A12">LIGHT / 250 G</text>
+          <text x="120" y="212" text-anchor="middle" font-family="Menlo, monospace" font-size="7" letter-spacing="1" fill="#2A1A12">£18.00</text>
+        </g>
+        <circle cx="176" cy="250" r="17" fill="none" stroke="#CE4A2B" stroke-width="2"/>
+        <text x="176" y="254" text-anchor="middle" font-family="Menlo, monospace" font-size="9" fill="#CE4A2B">HL</text>
+        <path d="M96 84 q10 -16 20 0 q10 16 20 0" fill="none" stroke="#F2E7D3" stroke-width="1.4" opacity=".5"/>
+      </g>
+    </svg></a>
+      <div class="shelf-info">
+        <span class="mono">Yirgacheffe, Ethiopia · Natural</span>
+        <h3><a href="../coffee/#lot-moth">Moth</a></h3>
+        <p>Blueberry · jasmine · cane sugar</p>
+        <div class="shelf-meta"><span class="roast-pill">Light</span><span class="method-tag">Filter · V60</span> <span class="method-tag">AeroPress</span></div>
+      </div>
+      <div class="shelf-buy"><strong>£18.00</strong><span class="mono">250 g · roasted 26 Nov 2026</span><button class="button button--verm" type="button" data-add-bag="moth">Add to bag</button></div>
+    </article><article class="shelf-row" id="lot-halftone" data-lot="halftone" data-roast="medium-light" data-methods="espresso">
+      <div class="shelf-index mono">03</div>
+      <a class="shelf-bag" href="../coffee/#lot-halftone" aria-label="Open the Halftone lot on the shelf"><svg class="bag-art" viewBox="0 0 240 330" role="img" aria-label="A stamped coffee bag of Halftone">
+      <g>
+        <path d="M54 40 H186 L196 70 V300 Q196 312 184 312 H56 Q44 312 44 300 V70 Z" fill="#2A1A12"/>
+        <path d="M54 40 H186 L196 70 H44 Z" fill="#1c110b"/>
+        <path d="M70 44 V306 M170 44 V306" stroke="#4a3326" stroke-width="2" opacity=".7"/>
+        <path d="M44 70 H196" stroke="#B98A5D" stroke-width="3"/>
+        <g transform="rotate(-4 120 168)">
+          <rect x="60" y="120" width="120" height="104" rx="3" fill="#B98A5D"/>
+          <path d="M60 120 l10 -8 h100 l10 8" fill="#B98A5D"/>
+          <text x="120" y="150" text-anchor="middle" font-family="Georgia, serif" font-size="26" fill="#2A1A12">Halftone</text>
+          <text x="120" y="170" text-anchor="middle" font-family="Menlo, monospace" font-size="7.5" letter-spacing="1.5" fill="#2A1A12">ANTIGUA, GUATEMALA</text>
+          <line x1="74" y1="180" x2="166" y2="180" stroke="#2A1A12" stroke-width="1" opacity=".5"/>
+          <text x="120" y="196" text-anchor="middle" font-family="Menlo, monospace" font-size="7" letter-spacing="1" fill="#2A1A12">MEDIUM-LIGHT / 250 G</text>
+          <text x="120" y="212" text-anchor="middle" font-family="Menlo, monospace" font-size="7" letter-spacing="1" fill="#2A1A12">£15.00</text>
+        </g>
+        <circle cx="176" cy="250" r="17" fill="none" stroke="#CE4A2B" stroke-width="2"/>
+        <text x="176" y="254" text-anchor="middle" font-family="Menlo, monospace" font-size="9" fill="#CE4A2B">HL</text>
+        <path d="M96 84 q10 -16 20 0 q10 16 20 0" fill="none" stroke="#F2E7D3" stroke-width="1.4" opacity=".5"/>
+      </g>
+    </svg></a>
+      <div class="shelf-info">
+        <span class="mono">Antigua, Guatemala · Washed</span>
+        <h3><a href="../coffee/#lot-halftone">Halftone</a></h3>
+        <p>Cocoa · red apple · toffee</p>
+        <div class="shelf-meta"><span class="roast-pill">Medium-light</span><span class="method-tag">Espresso</span></div>
+      </div>
+      <div class="shelf-buy"><strong>£15.00</strong><span class="mono">250 g · roasted 25 Nov 2026</span><button class="button button--verm" type="button" data-add-bag="halftone">Add to bag</button></div>
+    </article><article class="shelf-row shelf-row--alt" id="lot-mend" data-lot="mend" data-roast="light" data-methods="v60">
+      <div class="shelf-index mono">04</div>
+      <a class="shelf-bag" href="../coffee/#lot-mend" aria-label="Open the Mend lot on the shelf"><svg class="bag-art" viewBox="0 0 240 330" role="img" aria-label="A stamped coffee bag of Mend">
+      <g>
+        <path d="M54 40 H186 L196 70 V300 Q196 312 184 312 H56 Q44 312 44 300 V70 Z" fill="#2A1A12"/>
+        <path d="M54 40 H186 L196 70 H44 Z" fill="#1c110b"/>
+        <path d="M70 44 V306 M170 44 V306" stroke="#4a3326" stroke-width="2" opacity=".7"/>
+        <path d="M44 70 H196" stroke="#B98A5D" stroke-width="3"/>
+        <g transform="rotate(-4 120 168)">
+          <rect x="60" y="120" width="120" height="104" rx="3" fill="#CE4A2B"/>
+          <path d="M60 120 l10 -8 h100 l10 8" fill="#CE4A2B"/>
+          <text x="120" y="150" text-anchor="middle" font-family="Georgia, serif" font-size="26" fill="#F2E7D3">Mend</text>
+          <text x="120" y="170" text-anchor="middle" font-family="Menlo, monospace" font-size="7.5" letter-spacing="1.5" fill="#F2E7D3">NYERI, KENYA</text>
+          <line x1="74" y1="180" x2="166" y2="180" stroke="#F2E7D3" stroke-width="1" opacity=".5"/>
+          <text x="120" y="196" text-anchor="middle" font-family="Menlo, monospace" font-size="7" letter-spacing="1" fill="#F2E7D3">LIGHT / 250 G</text>
+          <text x="120" y="212" text-anchor="middle" font-family="Menlo, monospace" font-size="7" letter-spacing="1" fill="#F2E7D3">£19.00</text>
+        </g>
+        <circle cx="176" cy="250" r="17" fill="none" stroke="#CE4A2B" stroke-width="2"/>
+        <text x="176" y="254" text-anchor="middle" font-family="Menlo, monospace" font-size="9" fill="#CE4A2B">HL</text>
+        <path d="M96 84 q10 -16 20 0 q10 16 20 0" fill="none" stroke="#F2E7D3" stroke-width="1.4" opacity=".5"/>
+      </g>
+    </svg></a>
+      <div class="shelf-info">
+        <span class="mono">Nyeri, Kenya · Washed</span>
+        <h3><a href="../coffee/#lot-mend">Mend</a></h3>
+        <p>Blackcurrant · grapefruit · muscovado</p>
+        <div class="shelf-meta"><span class="roast-pill">Light</span><span class="method-tag">Filter · V60</span></div>
+      </div>
+      <div class="shelf-buy"><strong>£19.00</strong><span class="mono">250 g · roasted 26 Nov 2026</span><button class="button button--verm" type="button" data-add-bag="mend">Add to bag</button></div>
+    </article><article class="shelf-row" id="lot-cinder" data-lot="cinder" data-roast="medium" data-methods="espresso french-press">
+      <div class="shelf-index mono">05</div>
+      <a class="shelf-bag" href="../coffee/#lot-cinder" aria-label="Open the Cinder lot on the shelf"><svg class="bag-art" viewBox="0 0 240 330" role="img" aria-label="A stamped coffee bag of Cinder">
+      <g>
+        <path d="M54 40 H186 L196 70 V300 Q196 312 184 312 H56 Q44 312 44 300 V70 Z" fill="#2A1A12"/>
+        <path d="M54 40 H186 L196 70 H44 Z" fill="#1c110b"/>
+        <path d="M70 44 V306 M170 44 V306" stroke="#4a3326" stroke-width="2" opacity=".7"/>
+        <path d="M44 70 H196" stroke="#B98A5D" stroke-width="3"/>
+        <g transform="rotate(-4 120 168)">
+          <rect x="60" y="120" width="120" height="104" rx="3" fill="#2A1A12"/>
+          <path d="M60 120 l10 -8 h100 l10 8" fill="#2A1A12"/>
+          <text x="120" y="150" text-anchor="middle" font-family="Georgia, serif" font-size="26" fill="#F2E7D3">Cinder</text>
+          <text x="120" y="170" text-anchor="middle" font-family="Menlo, monospace" font-size="7.5" letter-spacing="1.5" fill="#F2E7D3">CERRADO, BRAZIL</text>
+          <line x1="74" y1="180" x2="166" y2="180" stroke="#F2E7D3" stroke-width="1" opacity=".5"/>
+          <text x="120" y="196" text-anchor="middle" font-family="Menlo, monospace" font-size="7" letter-spacing="1" fill="#F2E7D3">MEDIUM / 250 G</text>
+          <text x="120" y="212" text-anchor="middle" font-family="Menlo, monospace" font-size="7" letter-spacing="1" fill="#F2E7D3">£14.00</text>
+        </g>
+        <circle cx="176" cy="250" r="17" fill="none" stroke="#CE4A2B" stroke-width="2"/>
+        <text x="176" y="254" text-anchor="middle" font-family="Menlo, monospace" font-size="9" fill="#CE4A2B">HL</text>
+        <path d="M96 84 q10 -16 20 0 q10 16 20 0" fill="none" stroke="#F2E7D3" stroke-width="1.4" opacity=".5"/>
+      </g>
+    </svg></a>
+      <div class="shelf-info">
+        <span class="mono">Cerrado, Brazil · Pulped natural</span>
+        <h3><a href="../coffee/#lot-cinder">Cinder</a></h3>
+        <p>Hazelnut · baking chocolate · orange peel</p>
+        <div class="shelf-meta"><span class="roast-pill">Medium</span><span class="method-tag">Espresso</span> <span class="method-tag">French press</span></div>
+      </div>
+      <div class="shelf-buy"><strong>£14.00</strong><span class="mono">250 g · roasted 24 Nov 2026</span><button class="button button--verm" type="button" data-add-bag="cinder">Add to bag</button></div>
+    </article><article class="shelf-row shelf-row--alt" id="lot-ridge" data-lot="ridge" data-roast="medium-dark" data-methods="french-press espresso">
+      <div class="shelf-index mono">06</div>
+      <a class="shelf-bag" href="../coffee/#lot-ridge" aria-label="Open the Ridge lot on the shelf"><svg class="bag-art" viewBox="0 0 240 330" role="img" aria-label="A stamped coffee bag of Ridge">
+      <g>
+        <path d="M54 40 H186 L196 70 V300 Q196 312 184 312 H56 Q44 312 44 300 V70 Z" fill="#2A1A12"/>
+        <path d="M54 40 H186 L196 70 H44 Z" fill="#1c110b"/>
+        <path d="M70 44 V306 M170 44 V306" stroke="#4a3326" stroke-width="2" opacity=".7"/>
+        <path d="M44 70 H196" stroke="#B98A5D" stroke-width="3"/>
+        <g transform="rotate(-4 120 168)">
+          <rect x="60" y="120" width="120" height="104" rx="3" fill="#87977A"/>
+          <path d="M60 120 l10 -8 h100 l10 8" fill="#87977A"/>
+          <text x="120" y="150" text-anchor="middle" font-family="Georgia, serif" font-size="26" fill="#2A1A12">Ridge</text>
+          <text x="120" y="170" text-anchor="middle" font-family="Menlo, monospace" font-size="7.5" letter-spacing="1.5" fill="#2A1A12">SUMATRA, INDONESIA</text>
+          <line x1="74" y1="180" x2="166" y2="180" stroke="#2A1A12" stroke-width="1" opacity=".5"/>
+          <text x="120" y="196" text-anchor="middle" font-family="Menlo, monospace" font-size="7" letter-spacing="1" fill="#2A1A12">MEDIUM-DARK / 250 G</text>
+          <text x="120" y="212" text-anchor="middle" font-family="Menlo, monospace" font-size="7" letter-spacing="1" fill="#2A1A12">£15.50</text>
+        </g>
+        <circle cx="176" cy="250" r="17" fill="none" stroke="#CE4A2B" stroke-width="2"/>
+        <text x="176" y="254" text-anchor="middle" font-family="Menlo, monospace" font-size="9" fill="#CE4A2B">HL</text>
+        <path d="M96 84 q10 -16 20 0 q10 16 20 0" fill="none" stroke="#F2E7D3" stroke-width="1.4" opacity=".5"/>
+      </g>
+    </svg></a>
+      <div class="shelf-info">
+        <span class="mono">Sumatra, Indonesia · Wet-hulled</span>
+        <h3><a href="../coffee/#lot-ridge">Ridge</a></h3>
+        <p>Cedar · dark chocolate · tobacco</p>
+        <div class="shelf-meta"><span class="roast-pill">Medium-dark</span><span class="method-tag">French press</span> <span class="method-tag">Espresso</span></div>
+      </div>
+      <div class="shelf-buy"><strong>£15.50</strong><span class="mono">250 g · roasted 23 Nov 2026</span><button class="button button--verm" type="button" data-add-bag="ridge">Add to bag</button></div>
+    </article>
+    </div>
+    <p class="empty-state" id="shelf-empty" hidden>No lots match that combination. Try All roast or All brew.</p>
+  </div>
+</section>
+
+<section class="section tasting-key-section">
+  <div class="wrap tasting-grid">
+    <div><p class="eyebrow">Tasting key / five families</p><h2>Words on<br>the label,<br>made comparable.</h2><p>We use five flavour families on every bag so the notes mean something across lots. A note is a direction, not a promise; your water and grinder still get a vote.</p></div>
+    <ol class="taste-families">
+      <li><span class="swatch swatch--fruit" aria-hidden="true"></span><div><h3>Fruit</h3><p>Stone fruit, berry, citrus. Usually lifted by a light roast and a filter brew.</p></div></li>
+      <li><span class="swatch swatch--sugar" aria-hidden="true"></span><div><h3>Sugar &amp; caramel</h3><p>Muscovado, toffee, cane. The sweetness that survives milk and a coarser grind.</p></div></li>
+      <li><span class="swatch swatch--cocoa" aria-hidden="true"></span><div><h3>Cocoa &amp; nuts</h3><p>Baking chocolate, hazelnut. Common in pulped natural and medium roasts.</p></div></li>
+      <li><span class="swatch swatch--floral" aria-hidden="true"></span><div><h3>Floral &amp; tea</h3><p>Jasmine, black tea. Delicate notes that a hotter pour can flatten.</p></div></li>
+      <li><span class="swatch swatch--spice" aria-hidden="true"></span><div><h3>Spice &amp; wood</h3><p>Cedar, tobacco, clove. Often the base of a wet-hulled or darker roast.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section roast-calendar-section">
+  <div class="wrap calendar-grid">
+    <div><p class="eyebrow">Roast calendar / next four</p><h2>What is on<br>the drum.</h2><p>We roast to order in small batches. These are the next four roast days; the lots listed are the ones scheduled, not a stock promise.</p></div>
+    <div class="calendar-list">
+      <div class="calendar-row"><span class="mono">TUE 01 DEC</span><strong>Kinglet · Moth · Mend</strong><span class="mono">Filter drum</span></div>
+      <div class="calendar-row"><span class="mono">FRI 04 DEC</span><strong>Halftone · Cinder</strong><span class="mono">Espresso drum</span></div>
+      <div class="calendar-row"><span class="mono">TUE 08 DEC</span><strong>Ridge · Moth</strong><span class="mono">Omni drum</span></div>
+      <div class="calendar-row"><span class="mono">FRI 11 DEC</span><strong>Kinglet · Halftone · Cinder</strong><span class="mono">Filter + espresso</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section bag-tray-section" id="bag">
+  <div class="wrap bag-tray-grid">
+    <div class="tray-copy"><p class="eyebrow">Your bag / local demo</p><h2>Everything<br>you added,<br>still here.</h2><p>Bags and subscriptions live in this browser. Change a quantity or remove a line; the subtotal updates. There is no checkout, no card, and no delivery.</p><div class="tray-boundary"><strong>NO CHECKOUT</strong><span>This tray never places an order.</span></div></div>
+    <div class="tray-panel">
+      <div class="tray-head"><span class="mono">Bag line</span><span class="mono">Qty</span><span class="mono">Price</span></div>
+      <div class="tray-lines" id="tray-lines" aria-live="polite"><p class="tray-empty">Your bag is empty. Add a lot from the shelf or the home table.</p></div>
+      <div class="tray-foot"><span>Subtotal</span><strong id="tray-subtotal">£0.00</strong></div>
+      <div class="tray-actions"><button class="button button--ghost" type="button" id="clear-bag">Clear the bag</button><span class="mono" id="bag-status">Local only · no payment</span></div>
+    </div>
+  </div>
+</section>
+</main>
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand"><strong>Half Light Coffee</strong><p>A fictional roastery for this demonstration. Coffees, farms, prices, and roast dates are invented; no payment or delivery is created.</p></div>
+      <nav class="footer-nav" aria-label="Footer"><a href="../">Home</a>
+<a href="../coffee/" aria-current="page">Coffee</a>
+<a href="../coffee/kinglet/">Kinglet</a>
+<a href="../brew/">Brew</a>
+<a href="../roastery/">Roastery</a>
+<a href="../journal/">Journal</a>
+<a href="../subscriptions/">Plans</a></nav>
+      <div class="footer-legal"><span>Roast days Tue &amp; Fri</span><span>250 g bags</span><span>State stays in this browser</span></div>
+    </div>
+  </footer>
+  <div class="toast" id="site-status" role="status" aria-live="polite"></div>
+  <script src="../app.js"></script>
+<a class="ui-skill-back" href="../../../" style="position:fixed;left:18px;bottom:18px;z-index:9999;font:600 11px/1 -apple-system,BlinkMacSystemFont,'Helvetica Neue',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:#171713;border:1px solid rgba(255,255,255,.35);padding:10px 13px;text-decoration:none;box-shadow:0 8px 28px rgba(0,0,0,.22)">← ui-skill showcase</a>
+</body>
+</html>

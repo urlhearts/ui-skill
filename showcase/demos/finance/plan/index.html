@@ -1,0 +1,79 @@
+<!doctype html>
+<html data-demo-root="../" lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plan — Decide before the month decides · Tandem</title>
+  <meta name="description" content="Tandem is a fictional, browser-only personal finance workspace. No bank connection, no payments.">
+  <link rel="stylesheet" href="../styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23171713'/%3E%3Cpath d='M13 18h16v28H13zm22 0h16v11H35zm0 17h16v11H35z' fill='%23c8f13c'/%3E%3C/svg%3E">
+</head>
+<body class="plan-page">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="brand" href="../" aria-label="Tandem home">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span></span>
+        <span class="brand-name">Tandem</span>
+        <span class="brand-sub">Personal ledger / local demo</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary"><a href="../">Month</a>
+<a href="../activity/">Activity</a>
+<a href="../plan/" aria-current="page">Plan</a>
+<a href="../method/">Method</a></nav>
+      <div class="demo-badge"><span class="dot" aria-hidden="true"></span>Browser only · no bank linked</div>
+    </div>
+  </header>
+  <main id="main">
+<section class="page-hero plan-hero">
+  <div class="wrap"><p class="eyebrow">Plan / six movable lines</p><h1>Decide before<br>the month decides.</h1><div class="plan-equation" aria-label="Live safe-to-spend equation"><div><span>Income</span><strong>£4,950</strong></div><i>−</i><div><span>Fixed</span><strong>£2,060</strong></div><i>−</i><div><span>Flexible</span><strong id="eq-flex">£1,130</strong></div><i>−</i><div><span>Buffer</span><strong>£500</strong></div><i>=</i><div class="eq-result"><span>Safe to spend</span><strong id="eq-safe">£1,260</strong></div></div></div>
+</section>
+
+<section class="section budget-section">
+  <div class="wrap budget-grid">
+    <div class="budget-intro"><p class="eyebrow">Flexible spending / six lines</p><h2>Move one line.<br>See the whole<br>month change.</h2><p>These are plans, not spending. The safe-to-spend number moves only after you save. Until then the page shows a draft clearly.</p><div class="draft-status"><span class="draft-dot" aria-hidden="true"></span><strong id="plan-status">Draft · not saved</strong><small>Saved plans stay in this browser.</small></div></div>
+    <form class="budget-form" id="budget-form">
+      <div class="budget-head"><span>Line</span><span>Monthly plan</span><span>What moves</span></div>
+      <div class="budget-row"><label for="budget-groceries"><strong>Groceries</strong><small>Food shops and household basics</small></label><div class="range-cell"><input id="budget-groceries" data-budget="groceries" type="range" min="200" max="650" step="10" value="430"><output for="budget-groceries" data-output="groceries">£430</output></div><p>Lowering this is the fastest way to grow the buffer, but the weekly shop is already tight.</p></div>
+      <div class="budget-row"><label for="budget-eating"><strong>Eating out</strong><small>Cafés, restaurants, takeaway</small></label><div class="range-cell"><input id="budget-eating" data-budget="eating" type="range" min="40" max="320" step="10" value="180"><output for="budget-eating" data-output="eating">£180</output></div><p>The £68 dinner will be partly reimbursed, but the plan counts the full amount.</p></div>
+      <div class="budget-row"><label for="budget-transport"><strong>Transport</strong><small>Trains, buses, bike repairs</small></label><div class="range-cell"><input id="budget-transport" data-budget="transport" type="range" min="40" max="260" step="10" value="130"><output for="budget-transport" data-output="transport">£130</output></div><p>Two rail trips are already booked. Cutting below £100 would remove the December visit.</p></div>
+      <div class="budget-row"><label for="budget-home"><strong>Home</strong><small>Repairs, replacements, small fixes</small></label><div class="range-cell"><input id="budget-home" data-budget="home" type="range" min="50" max="360" step="10" value="190"><output for="budget-home" data-output="home">£190</output></div><p>The boiler service is already covered by the buffer. This line is for the unplanned parts.</p></div>
+      <div class="budget-row"><label for="budget-personal"><strong>Personal</strong><small>Books, clothes, subscriptions</small></label><div class="range-cell"><input id="budget-personal" data-budget="personal" type="range" min="30" max="260" step="10" value="110"><output for="budget-personal" data-output="personal">£110</output></div><p>A magazine renewal lands in November. December has no expected annual charges.</p></div>
+      <div class="budget-row"><label for="budget-other"><strong>Other</strong><small>Gifts, cash, small surprises</small></label><div class="range-cell"><input id="budget-other" data-budget="other" type="range" min="20" max="220" step="10" value="90"><output for="budget-other" data-output="other">£90</output></div><p>The least predictable line. Keep enough room for one unplanned £40 expense.</p></div>
+      <div class="budget-actions"><button class="button" type="submit">Save this plan locally</button><button class="text-button" type="button" id="reset-plan">Reset to November</button><span id="save-status" role="status" aria-live="polite"></span></div>
+    </form>
+  </div>
+</section>
+
+<section class="section scenario-section">
+  <div class="wrap scenario-grid">
+    <div><p class="eyebrow">Scenario / 15% smaller</p><h2>Test a smaller<br>month.</h2><p>Cut every flexible line by 15% and see what the month gives back. This is a what-if, not a recommendation.</p><button class="button scenario-button" type="button" id="scenario-button">Apply 15% cut</button><div class="scenario-result" id="scenario-result" hidden><span>New safe to spend</span><strong id="scenario-safe">£1,430</strong><p id="scenario-copy">Flexible spending falls by £170. The winter buffer could receive an extra £60 this month.</p></div></div>
+    <div class="tradeoff-board"><div class="tradeoff-head"><span>What changes</span><span>Base → scenario</span></div><div><span>Groceries</span><strong>£430 → £370</strong></div><div><span>Eating out</span><strong>£180 → £150</strong></div><div><span>Transport</span><strong>£130 → £110</strong></div><div><span>Home</span><strong>£190 → £160</strong></div><div><span>Personal</span><strong>£110 → £90</strong></div><div><span>Other</span><strong>£90 → £80</strong></div><div class="tradeoff-total"><span>Safe to spend</span><strong id="tradeoff-safe">£1,260 → £1,430</strong></div><p>The cut buys £170 of breathing room, but it removes roughly four café visits and one rail trip. The buffer contribution can rise by £60 without touching the fixed costs.</p></div>
+  </div>
+</section>
+
+<section class="section goals-plan" id="goals">
+  <div class="wrap"><header class="section-head compact"><div><p class="eyebrow">Goals with a job / 02</p><h2>Every pound<br>has a destination.</h2></div><p>Two goals, both concrete. Moving money between them changes a date, not just a progress bar.</p></header>
+  <div class="goal-pairs"><article><div class="goal-pair-head"><span>01 / Buffer</span><strong>£1,800</strong></div><h3>Winter buffer</h3><p>Boiler service, travel home, late invoices. Finish by 26 February at £180 a month.</p><dl><div><dt>Saved</dt><dd>£1,260</dd></div><div><dt>Monthly</dt><dd>£180</dd></div><div><dt>Finish</dt><dd>Feb 2027</dd></div></dl></article><article class="goal-second"><div class="goal-pair-head"><span>02 / Replace</span><strong>£620</strong></div><h3>Laptop repair fund</h3><p>The hinge and battery are failing. This is a planned replacement, not an emergency.</p><dl><div><dt>Saved</dt><dd>£210</dd></div><div><dt>Monthly</dt><dd>£70</dd></div><div><dt>Finish</dt><dd>May 2027</dd></div></dl></article></div>
+  </div>
+</section>
+
+<section class="section assumptions-section">
+  <div class="wrap assumptions-grid"><div><p class="eyebrow">What this plan assumes</p><h2>Three things<br>could change<br>the answer.</h2></div><ol class="assumption-list"><li><span>01</span><div><h3>Income arrives on time.</h3><p>£4,950 is assumed on 26 November. A late invoice would reduce the number, not the obligations.</p></div></li><li><span>02</span><div><h3>No annual charge is hiding.</h3><p>The plan includes known subscriptions. A surprise renewal would come out of Personal or the buffer.</p></div></li><li><span>03</span><div><h3>The buffer stays untouched.</h3><p>If the boiler service costs more than £180, the gap comes from the buffer and the goal date moves.</p></div></li></ol></div>
+</section>
+</main>
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand"><strong>Tandem</strong><p>A fictional household ledger for this demonstration. Every number is invented.</p></div>
+      <nav class="footer-nav" aria-label="Footer"><a href="../">Month</a>
+<a href="../activity/">Activity</a>
+<a href="../plan/" aria-current="page">Plan</a>
+<a href="../method/">Method</a></nav>
+      <div class="footer-legal"><span>No bank connection</span><span>No payments</span><span>No email</span><span>State stays in this browser</span></div>
+    </div>
+  </footer>
+  <div class="toast" id="site-status" role="status" aria-live="polite"></div>
+  <script src="../app.js"></script>
+<a class="ui-skill-back" href="../../../" style="position:fixed;left:18px;bottom:18px;z-index:9999;font:600 11px/1 -apple-system,BlinkMacSystemFont,'Helvetica Neue',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:#171713;border:1px solid rgba(255,255,255,.35);padding:10px 13px;text-decoration:none;box-shadow:0 8px 28px rgba(0,0,0,.22)">← ui-skill showcase</a>
+</body>
+</html>

@@ -1,0 +1,171 @@
+<!doctype html>
+<html data-demo-root="../../" lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A full object page for Stone Listener: label text, condition, provenance timeline, room context, listening prompt, related objects, and a locally saved route.">
+  <meta name="theme-color" content="#f1ecdf">
+  <title>Stone Listener · The River Remembers</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23f1ecdf'/%3E%3Cpath d='M12 39c8-9 15 7 23-2s12 5 17-3' fill='none' stroke='%232f6373' stroke-width='3'/%3E%3Ccircle cx='23' cy='22' r='5' fill='%23a94f33'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../app.js" defer></script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23171713'/%3E%3Cpath d='M13 18h16v28H13zm22 0h16v11H35zm0 17h16v11H35z' fill='%23c8f13c'/%3E%3C/svg%3E">
+</head>
+<body data-page="object">
+  <a class="skip-link" href="#object-title">Skip to the object</a>
+
+  <header class="museum-head">
+    <a class="museum-brand" href="../../" aria-label="The River Remembers, home">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 44 44"><path d="M6 27c6-8 12 6 18-2s9 4 14-2" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="14" cy="14" r="3.4"/></svg></span>
+      <span><strong>The River Remembers</strong><small>CITY MUSEUM · PERMANENT COLLECTION</small></span>
+    </a>
+    <nav class="museum-nav" aria-label="Primary">
+      <a href="../../">Exhibition</a>
+      <a href="../../collection/">Collection</a>
+      <a href="../../object/stone-listener/?object=stone" aria-current="page">One object</a>
+      <a href="../../route/">Visit route</a>
+    </nav>
+    <div class="head-meta">
+      <span class="open-state"><i aria-hidden="true">◌</i> Rooms 01–03 open · 10:00–18:00</span>
+      <span class="demo-line">DEMO GUIDE · AUDIO SIMULATED</span>
+      <span class="route-chip">Route <strong data-route-count>02</strong> / 05 · Saved <strong data-saved-count>00</strong></span>
+    </div>
+  </header>
+
+  <main>
+    <div class="shell">
+      <section class="section" aria-labelledby="object-title" style="border-top:0;padding-top:clamp(30px,4vw,54px)">
+        <div class="object-hero">
+          <div class="object-art-frame">
+            <div class="object-art" id="object-art" aria-live="polite"></div>
+            <div class="object-art-caption"><span id="object-art-caption-left">RM.041 · Light</span><span id="object-art-caption-right">River stone and iron</span></div>
+          </div>
+          <div class="object-label">
+            <p class="cap-no" id="object-accession">RM.041 · ROOM 03 · LIGHT</p>
+            <h1 id="object-title">Stone Listener</h1>
+            <p class="object-meta" id="object-meta">c. 1911 · River stone and iron · 118 × 64 × 52 cm</p>
+            <p class="object-note" id="object-note">A river stone held in a thin iron cradle, at the height of a seated listener. The stone is not carved; it is simply the one that was found.</p>
+            <div class="object-actions">
+              <button type="button" class="btn btn--small" id="object-route" aria-pressed="false">Add to route</button>
+              <button type="button" class="save-button" id="object-save" aria-pressed="false">Save object</button>
+              <a class="btn btn--ghost btn--small" href="../../collection/">Back to wall</a>
+            </div>
+            <div class="guide-block guide-block--large" id="object-guide">
+              <div class="guide-status-row"><span class="guide-dot" aria-hidden="true"></span><span id="object-guide-status" role="status" aria-live="polite">Guide ready · 4 min</span></div>
+              <div class="guide-progress" aria-hidden="true"><span id="object-guide-fill"></span></div>
+              <button type="button" class="guide-button" id="object-guide-button" aria-pressed="false">Play simulated guide <span aria-hidden="true">▶</span></button>
+            </div>
+            <p class="micro" id="object-message" role="status" aria-live="polite">Nothing leaves this browser.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="label-title">
+        <div class="section-head">
+          <p class="section-no">01 / LABEL<span>READING THE OBJECT</span></p>
+          <h2 id="label-title">A stone that<br><em>was listened to.</em></h2>
+          <p class="section-note">The label is written as a sequence of observations: what the object is, how it was used, and what the museum has chosen not to restore. The full text is below; the specimen table records the facts.</p>
+        </div>
+        <div class="object-body">
+          <div class="label-copy" id="object-label">
+            <p class="drop">The stone was chosen for its shape, not its material. It has a shallow basin worn into the top, just large enough for a hand to rest.</p>
+            <p>It was found on the north bank after the flood of 1911 and mounted in an iron cradle by a local blacksmith. The cradle is deliberately thin: it holds the stone without pretending to be furniture.</p>
+            <p>For most of its life it stood outside a ferry waiting room, where travellers rested a hand on it while listening for the boat. The museum has kept the height of that waiting-room ledge.</p>
+            <blockquote id="object-quote">“A stone does not answer. It gives the question somewhere to land.”</blockquote>
+          </div>
+          <div>
+            <table class="spec-table">
+              <thead><tr><th colspan="2">Specimen record</th></tr></thead>
+              <tbody id="spec-body"></tbody>
+            </table>
+            <p class="condition-note"><strong>Condition</strong><br><span id="condition-note">Stable. Surface abrasion at the basin edge; iron cradle lightly corroded but structurally sound.</span></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="provenance-title">
+        <div class="section-head">
+          <p class="section-no">02 / PROVENANCE<span>FIVE RECORDED MOMENTS</span></p>
+          <h2 id="provenance-title">Where it<br><em>has been.</em></h2>
+          <p class="section-note">The object’s history is not a single date. It moved from a riverbank to a waiting room, then into storage, then back into a room designed around listening.</p>
+        </div>
+        <ol class="timeline" id="provenance-list"></ol>
+      </section>
+
+      <section class="section" aria-labelledby="room-title">
+        <div class="section-head">
+          <p class="section-no">03 / ROOM CONTEXT<span>WHY IT SITS HERE</span></p>
+          <h2 id="room-title"><span id="room-name">Room 03 · Light</span></h2>
+          <p class="section-note" id="room-line">Objects that measure, wait, and refuse to compete.</p>
+        </div>
+        <div class="room-context">
+          <div class="room-context-copy">
+            <p id="room-copy">Room 03 sits under a long skylight. The light changes through the day, so the room is hung with objects that can wait: stone, glass, and a measure that was never quite satisfied with one number.</p>
+            <p>The stone is placed low enough to invite a hand, but the cradle keeps a small distance. That distance is the room’s subject: attention without touch, proximity without possession.</p>
+          </div>
+          <div>
+            <p class="eyebrow">ALSO IN ROOM 03</p>
+            <div class="neighbour-list" id="neighbour-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="listen-title">
+        <div class="section-head">
+          <p class="section-no">04 / LISTENING<span>A PROMPT, NOT A FACT</span></p>
+          <h2 id="listen-title">Stand still<br><em>for a minute.</em></h2>
+          <p class="section-note">The guide does not tell you what to feel. It gives you a place to stand and a question to hold while the room does the rest.</p>
+        </div>
+        <div class="reading-room">
+          <div class="reading-room-copy">
+            <p class="lede" id="object-listen">Stand at the left of the plate. The stone catches the skylight only when you are below its shoulder.</p>
+            <p id="object-why">Begin low. The vessel sets the height of the visit and the habit of looking down.</p>
+            <p>The transcript is available in full below. The audio is simulated: a progress bar and a written text stand in for a real guide track.</p>
+          </div>
+          <blockquote id="object-transcript">“A stone does not answer. It gives the question somewhere to land.”</blockquote>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <div class="section-head">
+          <p class="section-no">05 / NEXT<span>RELATED OBJECTS</span></p>
+          <h2 id="related-title">Keep the<br><em>thread going.</em></h2>
+          <p class="section-note">These objects share a material, a room, or a question. Follow one, or move directly to the next object in the collection.</p>
+        </div>
+        <div class="related-list" id="related-list"></div>
+        <div class="route-preview" style="margin-top:24px">
+          <div class="route-preview-side">
+            <p class="eyebrow">MOVE THROUGH THE COLLECTION</p>
+            <p>Every object page has a previous and next link. The order follows the wall, not the room sequence, so you can always keep looking.</p>
+            <div class="hero-actions">
+              <a class="btn btn--ghost btn--small" id="object-prev" href="../../object/stone-listener/?object=bell">← Previous</a>
+              <a class="btn btn--ghost btn--small" id="object-next" href="../../object/stone-listener/?object=rain">Next →</a>
+            </div>
+          </div>
+          <div class="route-preview-side">
+            <p class="eyebrow">MAKE IT A VISIT</p>
+            <p>The object can become a stop in a short route. The route is saved locally and can be reordered or cleared at any time.</p>
+            <a class="btn btn--small" href="../../route/">Open route planner</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="closing-band" aria-labelledby="object-closing-title">
+        <div>
+          <p class="eyebrow">ONE OBJECT · ONE ROOM</p>
+          <h2 id="object-closing-title">Look, then move.</h2>
+          <p>The next object is a short walk away. Or return to the wall and choose a different scale.</p>
+        </div>
+        <a class="btn btn--clay" href="../../collection/">Back to the collection <span aria-hidden="true">→</span></a>
+      </section>
+    </div>
+  </main>
+
+  <footer class="museum-foot">
+    <p class="foot-brand">The River Remembers</p>
+    <nav aria-label="Footer"><a href="../../">Exhibition</a><a href="../../collection/">Collection</a><a href="../../object/stone-listener/?object=stone">One object</a><a href="../../route/">Visit route</a></nav>
+    <p class="foot-note">Fictional collection · local session only<br>Demo guide · no museum booking</p>
+  </footer>
+<a class="ui-skill-back" href="../../../../" style="position:fixed;left:18px;bottom:18px;z-index:9999;font:600 11px/1 -apple-system,BlinkMacSystemFont,'Helvetica Neue',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:#171713;border:1px solid rgba(255,255,255,.35);padding:10px 13px;text-decoration:none;box-shadow:0 8px 28px rgba(0,0,0,.22)">← ui-skill showcase</a>
+</body>
+</html>

@@ -1,0 +1,167 @@
+<!doctype html>
+<html data-demo-root="../" lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Plan a museum visit route: choose objects, reorder stops, pick an entry time, read chapter-by-chapter transitions, and keep a local paper ticket.">
+  <meta name="theme-color" content="#f1ecdf">
+  <title>Visit route · The River Remembers</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23f1ecdf'/%3E%3Cpath d='M12 39c8-9 15 7 23-2s12 5 17-3' fill='none' stroke='%232f6373' stroke-width='3'/%3E%3Ccircle cx='23' cy='22' r='5' fill='%23a94f33'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../app.js" defer></script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23171713'/%3E%3Cpath d='M13 18h16v28H13zm22 0h16v11H35zm0 17h16v11H35z' fill='%23c8f13c'/%3E%3C/svg%3E">
+</head>
+<body data-page="route">
+  <a class="skip-link" href="#route-title">Skip to the route planner</a>
+
+  <header class="museum-head">
+    <a class="museum-brand" href="../" aria-label="The River Remembers, home">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 44 44"><path d="M6 27c6-8 12 6 18-2s9 4 14-2" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="14" cy="14" r="3.4"/></svg></span>
+      <span><strong>The River Remembers</strong><small>CITY MUSEUM · PERMANENT COLLECTION</small></span>
+    </a>
+    <nav class="museum-nav" aria-label="Primary">
+      <a href="../">Exhibition</a>
+      <a href="../collection/">Collection</a>
+      <a href="../object/stone-listener/?object=stone">One object</a>
+      <a href="../route/" aria-current="page">Visit route</a>
+    </nav>
+    <div class="head-meta">
+      <span class="open-state"><i aria-hidden="true">◌</i> Rooms 01–03 open · 10:00–18:00</span>
+      <span class="demo-line">DEMO GUIDE · ROUTE SAVED LOCALLY</span>
+      <span class="route-chip">Route <strong data-route-count>02</strong> / 05 · Saved <strong data-saved-count>00</strong></span>
+    </div>
+  </header>
+
+  <main>
+    <div class="shell">
+      <section class="page-hero" aria-labelledby="route-title">
+        <div class="hero-rail">
+          <p class="eyebrow"><span aria-hidden="true"></span>PLAN</p>
+          <p class="vertical">FIVE STOPS MAXIMUM · LOCAL ONLY</p>
+        </div>
+        <div class="hero-title">
+          <h1 id="route-title">Make a<br><em>short walk.</em></h1>
+          <p class="hero-deck">Choose up to five objects, put them in the order you want, and pick an entry time. The plan is kept in this browser only; this demo does not book a museum ticket or send anything to the desk.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#route-builder-title">Build the route</a>
+            <a class="btn btn--ghost" href="../collection/">Browse objects</a>
+          </div>
+        </div>
+        <aside class="hero-aside">
+          <span class="caption-rule" aria-hidden="true"></span>
+          <p>A route is a sequence of attentions. Fewer stops usually make a better visit.</p>
+        </aside>
+        <div class="fact-strip" style="grid-column:1/-1" aria-label="Route facts">
+          <div><strong>05 max</strong><span>Objects per route</span></div>
+          <div><strong>41 min</strong><span>Full collection</span></div>
+          <div><strong>+8 min</strong><span>Room changes</span></div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="route-builder-title">
+        <div class="section-head">
+          <p class="section-no">01 / THE PLAN<span>ADD, REMOVE, REORDER</span></p>
+          <h2 id="route-builder-title">Your route,<br><em>in order.</em></h2>
+          <p class="section-note">The default route starts with the vessel and the ledger cloth. Add a suggestion below; use the arrows to reorder; remove a stop with the × button. Every change is saved in this browser.</p>
+        </div>
+        <div class="route-layout">
+          <div>
+            <div class="route-list" id="route-list"></div>
+            <div class="suggest-row" id="suggest-row"></div>
+            <p class="route-summary-line"><span id="route-count">2 / 5</span> · <strong id="route-total">5 min</strong> · <span id="route-rooms">01 Clay · 02 Water</span></p>
+            <p class="route-summary-line" id="route-summary">2 stops across 2 rooms. Allow 13 minutes including room changes.</p>
+          </div>
+          <aside class="ticket" aria-labelledby="ticket-title">
+            <span class="ticket-notch" aria-hidden="true"></span>
+            <header class="ticket-head">
+              <div><p class="eyebrow">LOCAL TICKET</p><h2 id="ticket-title">A short walk</h2></div>
+              <span class="ticket-count" id="ticket-count">02 / 05</span>
+            </header>
+            <div class="ticket-rows">
+              <div class="ticket-row"><span>Date</span><strong id="ticket-date">Mon 30 Nov 2026</strong></div>
+              <div class="ticket-row"><span>Entry</span><strong id="ticket-slot">11:30</strong></div>
+              <div class="ticket-row"><span>Duration</span><strong id="ticket-duration">5 min</strong></div>
+              <div class="ticket-row"><span>Rooms</span><strong id="ticket-rooms">01 Clay · 02 Water</strong></div>
+            </div>
+            <ol class="ticket-stops-mini" id="ticket-stops"></ol>
+            <p class="ticket-ref" id="ticket-ref" hidden></p>
+            <p class="ticket-status" id="ticket-status" role="status" aria-live="polite">Saved in this browser only. No museum booking is created.</p>
+            <div class="ticket-actions">
+              <button type="button" class="btn btn--small" id="confirm-ticket">Confirm this plan</button>
+              <button type="button" class="btn btn--ghost btn--small" id="clear-route">Clear route</button>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="times-title">
+        <div class="section-head">
+          <p class="section-no">02 / ENTRY<span>CHOOSE A START</span></p>
+          <h2 id="times-title">When will<br><em>you begin?</em></h2>
+          <p class="section-note">These are demonstration time slots, not live availability. Choosing a slot updates the local plan and the chapter timings; it does not reserve anything.</p>
+        </div>
+        <div class="slot-row" role="group" aria-label="Entry time">
+          <button class="slot" type="button" data-slot="11:30" aria-pressed="true">11:30</button>
+          <button class="slot" type="button" data-slot="13:00" aria-pressed="false">13:00</button>
+          <button class="slot" type="button" data-slot="14:30" aria-pressed="false">14:30</button>
+          <button class="slot" type="button" data-slot="16:00" aria-pressed="false">16:00</button>
+        </div>
+        <p class="slot-note">Room 03 changes most between 14:00 and 16:00. If the stone is on your route, a later entry gives the skylight more to do.</p>
+      </section>
+
+      <section class="section" aria-labelledby="chapters-title">
+        <div class="section-head">
+          <p class="section-no">03 / CHAPTERS<span>WHAT HAPPENS BETWEEN STOPS</span></p>
+          <h2 id="chapters-title">The walk,<br><em>chapter by chapter.</em></h2>
+          <p class="section-note">Each stop has a reason and a transition. The guide tells you what changes between rooms, not just what hangs on the wall.</p>
+        </div>
+        <div class="chapter-list" id="chapter-list"></div>
+      </section>
+
+      <section class="section" aria-labelledby="practical-title">
+        <div class="section-head">
+          <p class="section-no">04 / PRACTICAL<span>WHAT TO EXPECT</span></p>
+          <h2 id="practical-title">Before<br><em>you set out.</em></h2>
+          <p class="section-note">The visit is short, but the rooms ask for different kinds of attention. These notes are written for a first-time visitor.</p>
+        </div>
+        <dl class="fact-list">
+          <div class="fact-row"><dt>Access</dt><dd><strong>Step-free</strong> from the main entrance to Rooms 01 and 02. Room 03 has three shallow steps; a lift is available behind the reading room.</dd></div>
+          <div class="fact-row"><dt>Cloakroom</dt><dd>Lockers and a staffed cloakroom are beside the ticket desk. Large bags must be checked; sketch stools are available on request.</dd></div>
+          <div class="fact-row"><dt>Light</dt><dd>Room 01 is warm and low; Room 02 is cooler; Room 03 is brightest. Allow a few minutes for your eyes to adjust between rooms.</dd></div>
+          <div class="fact-row"><dt>Noise</dt><dd>The river is audible through a floor grille in Room 02. The guide transcript is available on every object page if you prefer not to listen.</dd></div>
+          <div class="fact-row"><dt>Demo limits</dt><dd><strong>No live availability, booking, payment, account, or audio file.</strong> The ticket is a local visual plan stored in this browser and can be cleared at any time.</dd></div>
+        </dl>
+      </section>
+
+      <section class="section" aria-labelledby="rooms-route-title">
+        <div class="section-head">
+          <p class="section-no">05 / ROOMS<span>THE SHAPE OF THE WALK</span></p>
+          <h2 id="rooms-route-title">Low, cool,<br><em>then bright.</em></h2>
+          <p class="section-note">The exhibition is designed as a descent and return. Your route can skip a room, but the transitions are written to make the jump visible.</p>
+        </div>
+        <div class="room-ledger">
+          <a class="room-row" href="../collection/"><span class="room-no">01</span><span class="room-name">Clay<small>Warm · table height</small></span><span class="room-copy">Vessels and pigment. The first room teaches the habit of looking down and close.</span><span class="room-meta"><strong>12 min</strong>2 objects</span><span class="room-go" aria-hidden="true">→</span></a>
+          <a class="room-row" href="../collection/"><span class="room-no">02</span><span class="room-name">Water<small>Cool · river audible</small></span><span class="room-copy">Cloth and bell. The room is narrower, darker, and built around counting and crossing.</span><span class="room-meta"><strong>15 min</strong>2 objects</span><span class="room-go" aria-hidden="true">→</span></a>
+          <a class="room-row" href="../collection/"><span class="room-no">03</span><span class="room-name">Light<small>Bright · long skylight</small></span><span class="room-copy">Stone and rain measure. The last room asks you to wait and let the light change the object.</span><span class="room-meta"><strong>14 min</strong>2 objects</span><span class="room-go" aria-hidden="true">→</span></a>
+        </div>
+      </section>
+
+      <section class="closing-band" aria-labelledby="route-closing-title">
+        <div>
+          <p class="eyebrow">A PLAN, NOT A BOOKING</p>
+          <h2 id="route-closing-title">Keep the walk small.</h2>
+          <p>Confirm the plan to receive a local reference, or return to the wall and change the objects. Clearing the route removes every stop from this browser.</p>
+        </div>
+        <a class="btn btn--clay" href="../collection/">Choose another object <span aria-hidden="true">→</span></a>
+      </section>
+    </div>
+  </main>
+
+  <footer class="museum-foot">
+    <p class="foot-brand">The River Remembers</p>
+    <nav aria-label="Footer"><a href="../">Exhibition</a><a href="../collection/">Collection</a><a href="../object/stone-listener/?object=stone">One object</a><a href="../route/">Visit route</a></nav>
+    <p class="foot-note">Fictional collection · local session only<br>Demo guide · no museum booking</p>
+  </footer>
+<a class="ui-skill-back" href="../../../" style="position:fixed;left:18px;bottom:18px;z-index:9999;font:600 11px/1 -apple-system,BlinkMacSystemFont,'Helvetica Neue',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:#171713;border:1px solid rgba(255,255,255,.35);padding:10px 13px;text-decoration:none;box-shadow:0 8px 28px rgba(0,0,0,.22)">← ui-skill showcase</a>
+</body>
+</html>
