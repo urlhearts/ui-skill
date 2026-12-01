@@ -41,6 +41,9 @@
 - 已开启 GitHub Discussions，并发布 v1.0.0 介绍与反馈讨论：https://github.com/urlhearts/ui-skill/discussions/1
 - X、LinkedIn 检查结果：均未登录，不能发布。
 - 今日外部平台发布数为 0；GitHub 原生推广已完成。
+- 推广文档已提交并推送到 `main`：`5d56646 docs: add promotion plan and launch execution log`。
+- Release v1.0.0 正文已更新，加入 skills.sh 收录与 Feedback Discussion 链接。
+- GitHub Traffic 基线：views 0、clones 0；stars 1、forks 0、issues 0。
 
 ## 反馈原话
 
@@ -54,7 +57,7 @@
 
 | 日期 | GitHub views | clones | stars | forks | issues | 展示页访问 | 安装/试用 | 备注 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-01 | 待读取 | 待读取 | 1 | 0 | 0 | 未接分析 | 未统计 | 首日基线 |
+| 2026-12-01 | 0 | 0 | 1 | 0 | 0 | 未接分析 | 未统计 | GitHub Traffic API 首日基线 |
 
 ## 下一步
 
