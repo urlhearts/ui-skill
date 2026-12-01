@@ -6,6 +6,12 @@
 
 [![UI Skill demo: one sentence to a complete website](docs/launch/demo.gif)](https://urlhearts.github.io/ui-skill/)
 
+```bash
+npx skills add urlhearts/ui-skill --skill ui-skill -g -y
+```
+
+Free for non-commercial use under **CC BY-NC 4.0**. The original template corpus is not redistributed.
+
 UI Skill is a portable Agent Skill for Codex, Claude Code, Cursor, Gemini CLI, Cline, Zed, Warp, OpenCode, and other runtimes that support the open `SKILL.md` convention.
 
 Instead of stuffing 300+ templates into the model context, it retrieves from a distilled design system:
