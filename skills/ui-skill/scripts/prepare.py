@@ -19,6 +19,7 @@ from pathlib import Path
 from typing import Any
 
 from render_artifacts import render_candidates
+from portfolio import load_family_history
 from retrieval import build_direction_set, load_json, sanitize_for_output
 
 
@@ -31,6 +32,7 @@ def prepare(
     brief_path: str | Path,
     knowledge_dir: str | Path,
     out_dir: str | Path,
+    history_path: str | Path | None = None,
 ) -> dict[str, Any]:
     """Evaluate confidence, retrieve a compact bundle, and write intermediates."""
 
@@ -50,6 +52,7 @@ def prepare(
             styles=load_json(knowledge / "styles.json")["styles"],
             negative_patterns=load_json(knowledge / "negative-patterns.json")["patterns"],
             fingerprints=fingerprints,
+            family_history=load_family_history(history_path),
         )
     )
     out = Path(out_dir)
@@ -63,13 +66,17 @@ def prepare(
     elif candidate_path.exists():
         candidate_path.unlink()
 
+    selection = bundle.get("selection") or {}
     return {
         "mode": bundle["mode"],
         "confidence": bundle["confidence"]["level"],
         "selected_direction_id": bundle["selected_direction_id"],
+        "selection_required": bool(selection.get("required")),
+        "recommended_direction_id": selection.get("recommended_direction_id"),
         "direction_count": len(bundle["directions"]),
         "out_dir": str(out),
         "candidate_directions": str(candidate_path) if bundle["mode"] == "candidates" else None,
+        "history_path": str(history_path) if history_path else None,
     }
 
 
@@ -81,8 +88,12 @@ def main() -> int:
         default=str(Path(__file__).resolve().parent.parent / "knowledge"),
     )
     parser.add_argument("--out-dir", default=".ui-skill")
+    parser.add_argument(
+        "--history",
+        help="Optional shared composition-family ledger for batch work; pass the same path to every build.",
+    )
     args = parser.parse_args()
-    result = prepare(args.brief, args.knowledge, args.out_dir)
+    result = prepare(args.brief, args.knowledge, args.out_dir, args.history)
     print(json.dumps(result, ensure_ascii=False))
     return 0
 

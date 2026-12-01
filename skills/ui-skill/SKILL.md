@@ -3,7 +3,7 @@ name: ui-skill
 description: Use when a user asks to design or build a website, web app, landing page, portfolio, dashboard, interactive experience, or UI from a short product idea, especially when the result needs a reusable design rationale, a structured build prompt, and a browser-tested, English-first multi-page frontend.
 metadata:
   short-description: From one idea to a designed, tested interface
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # UI Skill
@@ -68,7 +68,46 @@ python3 "$SKILL_DIR/scripts/prepare.py" \
 - `local`、`service`、`saas`、`product` 等泛化场景标签，以及 `browse`、`choose`、`discover` 等宽泛动词，只能作为辅助证据，不能单独把一张模式卡抬成 anchor。多任务命中时至少要有一个具体场景，或两个具体内容对象；否则继续检索或降级为原则驱动。
 - 指纹检索为空时才使用 `composition_source: "principle-synthesis"`，并写明 `synthesis_reason`。
 
-### 3. 合成 DesignSpec
+批量任务（一次做多个相似页面、案例或 landing）必须共享一个构图历史文件：
+
+```bash
+python3 "$SKILL_DIR/scripts/prepare.py" \
+  --brief .ui-skill/brief.json \
+  --out-dir .ui-skill \
+  --history ../composition-history.json
+```
+
+`--history` 只记录 `composition_family`、一个匿名 brief id 和时间，不保存需求正文。每次构建完成后，`render_artifacts.py` 会把实际选中的家族写入同一文件；下一次检索会优先选择近期最少使用的可行家族。单次独立构建可以省略。推荐结果里的 `selection.recommendation.portfolio` 会说明是否启用了批量轮换。
+
+### 3. 选择方向并写复用账本
+
+`directions.json` 里的数组顺序不是优先级。每个方向都带有 `retrieval_rank`、`selection_evidence` 和 `reuse_budget`；推荐方向也只是有证据的推荐，不是自动选择。
+
+多方向构建时必须：
+
+1. 不要直接选 `directions[0]`，也不要把 `recommended_direction_id` 当成已选方向；
+2. 比较 anchor fit、brief need coverage 和 fingerprint fit，写出真实的选择理由；
+3. 在 DesignSpec 中只标记一个 `chosen: true`，并填写：
+   - `selection.direction_id`；
+   - `selection.rationale`；
+   - `selection.evidence`；
+   - `selection.accepted_tradeoff`；
+   - `selection.rejected`，为每个未选方向写明理由；
+4. 依据选中方向的 `reuse_budget` 写 `pattern_use`，而不是凭印象说“参考了某卡”。
+
+`pattern_use` 的硬约束：
+
+- `complete_layout: false`；
+- 覆盖 `outline`、`anchor_object`、`information_order`、`navigation`、`interaction` 五个维度；
+- 同一个具体来源最多贡献两个维度；
+- 至少两个维度来自 `principle` 或 `content_synthesis`；
+- anchor 不得同时拥有 `information_order`、`navigation`、`interaction`；
+- 至少三个 `open_slots`、两个 `new_moves`、一个 `rejected_from_source`；
+- 每个 `transformation` 必须说明针对当前 brief 的改写；出现 “copy / same as / unchanged / 原样 / 照抄” 即失败。
+
+如果所有候选在 `composition_family`、`silhouette` 或结构断点上仍然相似，不要随便挑一个；改用原则驱动合成，或重新检索并说明原因。
+
+### 4. 合成 DesignSpec
 
 读取：
 
@@ -114,16 +153,19 @@ python3 "$SKILL_DIR/scripts/prepare.py" \
 - 响应式要重排信息优先级，不是缩小桌面稿。
 - 验收标准必须包含 `build/interaction/keyboard/responsive/motion/accessibility/visual`；自动化检查优先使用脚本支持的 `auto_check`。
 
-### 4. 生成契约
+### 5. 生成契约
 
 ```bash
 python3 "$SKILL_DIR/scripts/render_artifacts.py" \
-  --spec .ui-skill/design-spec.json
+  --spec .ui-skill/design-spec.json \
+  --history ../composition-history.json
 ```
+
+批量任务要传与 prepare 相同的 `--history`；单次构建可省略。
 
 生成 `DESIGN.md`、`prompt.md`、`direction-selection.md`。如果校验失败，修正 DesignSpec 后重跑；不要绕过校验。
 
-### 5. 实现网页
+### 6. 实现网页
 
 按 `prompt.md` 实现可真实运行的 `site/`。默认采用无依赖的静态 `HTML + CSS + JavaScript`，除非用户明确要求框架。实现必须：
 
@@ -133,12 +175,13 @@ python3 "$SKILL_DIR/scripts/render_artifacts.py" \
 - 目录、详情、任务、解释页各自承担不同职责，不能互相复制；
 - 内容对象在页面之间保持一致：同一医生、货柜、藏品或事件在索引页与详情页使用同一数据；
 - 使用语义化 HTML、原生可操作控件、可见焦点和可访问名称；
+- 每个顶层 section 必须写 `data-section-role`（opening/index/compare/detail/task/method/story/proof/trust/cta/utility/other 之一），供结构近邻审计读取；
 - 包含足够演示数据，明确标注演示性质，不伪造服务器成功；
 - 在桌面与移动端都保持核心任务完整；
 - 不用外部图片或来源模板资产来填充视觉；
 - 让动效服务于状态和关系，并提供减少动态效果路径。
 
-### 6. 浏览器自检
+### 7. 浏览器自检
 
 读取 `references/build-and-verify.md`，先确认页面能通过 HTTP 运行，再执行自动审计和人工视觉审阅。
 
@@ -159,6 +202,18 @@ python3 "$SKILL_DIR/scripts/audit_site.py" \
 - 桌面 `1440×900` 与移动 `390×844` 截图都已生成；
 - `page_coverage`、`page_content_depth`、`shared_navigation`、`no_broken_links` 全部为 `true`；
 - 每个路由都生成了 `{route}-desktop.png` 与 `{route}-mobile.png`；标准构建应覆盖 6–8 个路由。
+
+然后运行结构复用审计，检查本次构建的账本和首页骨架是否与同批案例近重复：
+
+```bash
+python3 "$SKILL_DIR/scripts/reuse_audit.py" \
+  --suite . \
+  --require-ledger \
+  --out verification/reuse-report.json \
+  --markdown verification/reuse-report.md
+```
+
+单次构建可以只检查账本；批量回归还必须检查 `first_direction_share`、`dominant_family_share` 和 `near_duplicate_rate`。只有 `gate.pass` 为 true 才能报告结构复用审计通过。
 
 然后实际查看根页面截图和每个路由的桌面/移动截图，按验收矩阵记录人工视觉审阅。不能把 `manual` 或 `visual_review` 自动记为通过；如果无法查看截图，必须明确说视觉审阅尚未完成。
 
@@ -193,6 +248,7 @@ prompt.md
 direction-selection.md
 site/
 verification/report.json
+verification/reuse-report.json
 verification/interaction-test.js
 verification/interaction-report.json
 verification/screenshots/desktop.png

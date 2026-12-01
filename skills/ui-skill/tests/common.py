@@ -404,6 +404,67 @@ def make_spec() -> dict:
                 "principle_ids": ["task-first", "reading-path", "accessible-default"],
                 "style_id": "warm-editorial",
                 "chosen": True,
+                "retrieval_rank": 1,
+                "selection_evidence": {
+                    "raw_score": 18.0,
+                    "fit": 1.0,
+                    "matched_needs": 4,
+                    "brief_need_coverage": 0.8,
+                    "principle_ids": ["task-first", "reading-path", "accessible-default"],
+                    "basis": ["job_tags: browse, book", "content_shapes: menu, booking"],
+                },
+                "pattern_use": {
+                    "complete_layout": False,
+                    "open_slots": [
+                        "the exact opening gesture that replaces a generic hero",
+                        "how the reservation slip attaches to a specific service band",
+                        "the mobile reading order for menu, story, and booking",
+                    ],
+                    "new_moves": [
+                        "a tide-line progress cue that marks the current dinner service",
+                        "an inline booking slip that stays attached to the chosen seating",
+                    ],
+                    "rejected_from_source": [
+                        "the source catalog's flat category-column header, replaced by a service timeline",
+                    ],
+                    "dimensions": [
+                        {
+                            "dimension": "outline",
+                            "source_type": "fingerprint",
+                            "source_id": "tf-demo-tide",
+                            "move": "tidal band as the catalog outline",
+                            "transformation": "Rebuilt as a dinner-service timeline that shifts with the current seating period rather than the source's seasonal tide.",
+                        },
+                        {
+                            "dimension": "anchor_object",
+                            "source_type": "pattern",
+                            "source_id": "indexed-catalog",
+                            "move": "catalog as the primary operable object",
+                            "transformation": "Menu entries attach to service bands and seat availability instead of a flat category index.",
+                        },
+                        {
+                            "dimension": "information_order",
+                            "source_type": "principle",
+                            "source_id": "task-first",
+                            "move": "put the decision before the archive",
+                            "transformation": "Guests see tonight's available seatings before the full dish archive, matching a same-night booking task.",
+                        },
+                        {
+                            "dimension": "navigation",
+                            "source_type": "content_synthesis",
+                            "source_id": "content-model",
+                            "move": "derive navigation from the six page roles",
+                            "transformation": "Navigation mirrors browse, inspect, book, visit, method and FAQ routes rather than the source card's internal tabs.",
+                        },
+                        {
+                            "dimension": "interaction",
+                            "source_type": "principle",
+                            "source_id": "accessible-default",
+                            "move": "state feedback with keyboard parity",
+                            "transformation": "Seat selection, filter changes and local booking receipts expose the same state to keyboard and pointer users.",
+                        },
+                    ],
+                },
             }
         ],
         "information_architecture": [

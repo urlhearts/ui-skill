@@ -68,7 +68,7 @@ python3 -m pytest "$SKILL_DIR/tests" -q
 Expected:
 
 ```text
-97 passed
+119 passed
 ```
 
 If you use the shared agent directory instead:

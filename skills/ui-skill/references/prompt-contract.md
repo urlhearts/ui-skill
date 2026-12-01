@@ -11,6 +11,7 @@ Brief
 Confidence and Direction
 Information Architecture
 Layout and Composition
+Pattern Reuse Ledger
 Visual Direction
 Content Model
 Stack and Variables
@@ -88,6 +89,27 @@ Don'ts
 5. 移动端必须重新编排空间关系，不能只把桌面栏位压成一列矩形。
 
 必须明确“不要把布局做成通用 header + hero + 三张功能卡”这类具体禁止项。
+
+## Pattern Reuse Ledger
+
+这一节必须让实现者能核对“检索到的模式如何被改写”，而不是让他们猜。至少写：
+
+- 选中方向引用了哪些 pattern / fingerprint / principle，以及各自贡献哪个维度；
+- 五个维度 `outline`、`anchor_object`、`information_order`、`navigation`、`interaction` 分别来自哪里；
+- 每个被借用动作针对当前 brief 的 `transformation`；
+- 至少三个 `open_slots`：实现者必须自行决定、不能从来源继承的空位；
+- 至少两个 `new_moves`：只有当前内容模型才成立的新动作；
+- 至少一个 `rejected_from_source`：明确不采用的源结构；
+- 最多两个维度来自同一个具体来源；至少两个维度来自 `principle` 或 `content_synthesis`；
+- anchor 不得同时拥有 `information_order`、`navigation`、`interaction` 三个结构维度；
+- `complete_layout` 必须为 `false`。
+
+写法要求：
+
+- 不要写“参考了某模板的风格”这类无法审计的话；
+- 不要把来源卡的名字当成设计理由；
+- 不要从示例文档复制任何 section 顺序或页面骨架；
+- `open_slots` 必须真的留给实现者，不能先写答案再声称是开放决策。
 
 ## Visual Direction
 

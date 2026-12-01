@@ -28,7 +28,9 @@ class RetrievalTests(unittest.TestCase):
             negative_patterns=negative_patterns(),
         )
         self.assertEqual(result["mode"], "build")
-        self.assertIsNotNone(result["selected_direction_id"])
+        self.assertIsNone(result["selected_direction_id"])
+        self.assertTrue(result["selection"]["required"])
+        self.assertIsNotNone(result["selection"]["recommended_direction_id"])
         self.assertGreaterEqual(len(result["directions"]), 2)
         self.assertLessEqual(len(result["directions"]), 3)
         self.assertLessEqual(len(result["patterns"]), 5)
@@ -36,6 +38,10 @@ class RetrievalTests(unittest.TestCase):
         self.assertEqual(result["patterns"][0]["id"], "control-desk")
         anchors = {item["anchor_pattern_id"] for item in result["directions"]}
         self.assertEqual(len(anchors), len(result["directions"]))
+        for direction in result["directions"]:
+            self.assertFalse(direction["reuse_budget"]["budget"]["complete_layout_allowed"])
+            self.assertEqual(direction["reuse_budget"]["budget"]["max_dimensions_per_source"], 2)
+            self.assertTrue(direction["reuse_budget"]["must_transform"])
 
     def test_low_confidence_returns_candidates_without_selection(self):
         brief = medium_brief()
@@ -111,7 +117,9 @@ class RetrievalTests(unittest.TestCase):
         self.assertLessEqual(len(result["principles"]), 3)
         self.assertEqual(result["mode"], "build")
         self.assertTrue(result["should_build"])
-        self.assertIsNotNone(result["selected_direction_id"])
+        self.assertIsNone(result["selected_direction_id"])
+        self.assertTrue(result["selection"]["required"])
+        self.assertIsNotNone(result["selection"]["recommended_direction_id"])
 
     def test_directions_only_phrase_stops_high_confidence_build(self):
         brief = high_brief()
@@ -159,7 +167,8 @@ class RetrievalTests(unittest.TestCase):
         self.assertEqual(result["delivery"]["mode"], "build")
         self.assertEqual(result["mode"], "build")
         self.assertTrue(result["should_build"])
-        self.assertIsNotNone(result["selected_direction_id"])
+        self.assertIsNone(result["selected_direction_id"])
+        self.assertTrue(result["selection"]["required"])
 
     def test_medium_confidence_can_build_with_assumptions(self):
         result = build_direction_set(
@@ -171,7 +180,8 @@ class RetrievalTests(unittest.TestCase):
         )
         self.assertEqual(result["mode"], "build")
         self.assertTrue(result["should_build"])
-        self.assertIsNotNone(result["selected_direction_id"])
+        self.assertIsNone(result["selected_direction_id"])
+        self.assertTrue(result["selection"]["required"])
         self.assertTrue(result["confidence"]["assumptions"])
 
     def test_direction_settings_reference_valid_ids(self):
@@ -185,8 +195,10 @@ class RetrievalTests(unittest.TestCase):
         pattern_ids = {item["id"] for item in patterns()}
         principle_ids = {item["id"] for item in principles()}
         style_ids = {item["id"] for item in styles()}
-        chosen = [direction for direction in result["directions"] if direction["id"] == result["selected_direction_id"]]
+        recommended_id = result["selection"]["recommended_direction_id"]
+        chosen = [direction for direction in result["directions"] if direction["id"] == recommended_id]
         self.assertEqual(len(chosen), 1)
+        self.assertIsNone(result["selected_direction_id"])
         for direction in result["directions"]:
             anchor_id = direction["anchor_pattern_id"]
             if anchor_id is not None:
@@ -318,7 +330,7 @@ class RetrievalTests(unittest.TestCase):
         selected = next(
             direction
             for direction in result["directions"]
-            if direction["id"] == result["selected_direction_id"]
+            if direction["id"] == result["selection"]["recommended_direction_id"]
         )
         self.assertEqual(selected["anchor_pattern_id"], "catalog")
         self.assertIn("intake", selected["support_pattern_ids"])

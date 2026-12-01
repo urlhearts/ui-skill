@@ -1,12 +1,15 @@
 {
   "name": "ui-skill",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "created": "2026-12-01",
   "format": "portable Codex skill directory",
   "entrypoint": "SKILL.md",
   "archive_root": "ui-skill/",
   "compatibility": {
-    "codex_skill_roots": ["$HOME/.codex/skills", "$CODEX_HOME/skills"],
+    "codex_skill_roots": [
+      "$HOME/.codex/skills",
+      "$CODEX_HOME/skills"
+    ],
     "python": ">=3.10",
     "runtime_dependencies": "Python standard library only",
     "optional_browser_audit": "Python Playwright or Node Playwright with Firefox/WebKit"
@@ -40,7 +43,16 @@
     "knowledge/",
     "provenance/",
     "scripts/",
-    "tests/"
+    "tests/",
+    "scripts/reuse_policy.py",
+    "scripts/reuse_audit.py",
+    "scripts/portfolio.py",
+    "scripts/regression_report.py",
+    "tests/test_reuse_policy.py",
+    "tests/test_reuse_audit.py",
+    "tests/test_portfolio.py",
+    "tests/test_diversity_regression.py",
+    "tests/test_integration.py"
   ],
   "excluded": [
     "templates/ source corpus",
@@ -57,7 +69,30 @@
   "verification": {
     "structure": "quick_validate.py reports: Skill is valid!",
     "self_tests": "python3 -m pytest tests -q",
-    "self_tests_expected": "97 passed",
+    "self_tests_expected": "119 passed",
     "smoke_test": "python3 scripts/prepare.py --brief .ui-skill/brief.json --out-dir .ui-skill"
+  },
+  "reuse_policy": {
+    "ledger_dimensions": [
+      "outline",
+      "anchor_object",
+      "information_order",
+      "navigation",
+      "interaction"
+    ],
+    "complete_layout_allowed": false,
+    "max_dimensions_per_source": 2,
+    "min_principle_or_synthesis_dimensions": 2,
+    "min_open_slots": 3,
+    "min_new_moves": 2,
+    "min_rejected_from_source": 1,
+    "batch_rotation": "--history on prepare.py and render_artifacts.py",
+    "batch_gates": {
+      "first_direction_share_max": 0.6,
+      "dominant_family_share_max": 0.5,
+      "distinct_families_min": 3,
+      "reuse_budget_coverage": 1.0
+    },
+    "page_level_regression": "7 briefs, 4 families, 0/21 near-duplicate home pairs, 63 browser checks with 0 failures (14 manual review items)"
   }
 }

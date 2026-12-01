@@ -8,14 +8,17 @@ It consumes only abstract pattern, principle, style, and negative-pattern cards.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import re
 import unicodedata
 from pathlib import Path
-from typing import Any, Iterable
+from typing import Any, Iterable, Mapping
 
 from confidence import evaluate_confidence
 from language_policy import resolve_output_language
+
+REUSE_DIMENSIONS_DOC = ("outline", "anchor_object", "information_order", "navigation", "interaction")
 
 
 def normalize(value: Any) -> str:
@@ -722,6 +725,151 @@ def choose_negative(
     return ranked[0][1] if ranked and ranked[0][0] > 0 else None
 
 
+def _selection_evidence(
+    pattern: dict[str, Any] | None,
+    query: dict[str, list[str]],
+    *,
+    composition: Mapping[str, Any],
+    anchor_score: float,
+    top_score: float,
+    principle_ids: list[str],
+) -> dict[str, Any]:
+    """Describe why a direction is a candidate, without declaring it a default.
+
+    The evidence is deliberately explicit so a build step can record a real
+    selection instead of taking the first array item.  ``fit`` is relative to
+    the best anchor score; ``coverage`` counts distinct brief needs the card
+    actually explains.
+    """
+
+    if pattern is None:
+        return {
+            "raw_score": 0.0,
+            "fit": 0.0,
+            "coverage": {
+                "job_tags": [],
+                "content_shapes": [],
+                "scenario_tags": [],
+                "tone": [],
+            },
+            "matched_needs": 0,
+            "principle_ids": principle_ids,
+            "basis": ["principle-driven synthesis; no structural card is treated as default"],
+        }
+
+    coverage = _coverage(pattern, query)
+    coverage_lists = {field: sorted(values) for field, values in coverage.items()}
+    matched_needs = sum(len(values) for values in coverage.values())
+    basis: list[str] = []
+    for field in ("job_tags", "content_shapes", "scenario_tags", "tone"):
+        if coverage_lists[field]:
+            basis.append(f"{field}: " + ", ".join(coverage_lists[field]))
+    if not basis:
+        basis.append("structural affinity only; no direct brief facet matched")
+
+    return {
+        "raw_score": round(float(pattern.get("_score", 0)), 3),
+        "fit": round(max(0.0, min(1.0, anchor_score / max(top_score, 1.0))), 3),
+        "coverage": coverage_lists,
+        "matched_needs": matched_needs,
+        "principle_ids": principle_ids,
+        "basis": basis,
+    }
+
+
+def _reuse_contract(
+    anchor: dict[str, Any] | None,
+    support: list[dict[str, Any]],
+    principles: list[dict[str, Any]],
+    composition: Mapping[str, Any],
+    brief: Mapping[str, Any],
+) -> dict[str, Any]:
+    """Return a per-direction budget that the DesignSpec ledger must satisfy."""
+
+    contributions: list[dict[str, Any]] = []
+    if anchor:
+        contributions.append(
+            {
+                "source_type": "pattern",
+                "source_id": str(anchor.get("id", "")),
+                "max_dimensions": 2,
+                "may_supply": ["outline", "anchor_object", "information_order", "navigation", "interaction"],
+                "must_not_supply": [
+                    "complete_layout",
+                    "information_order + navigation + interaction together",
+                ],
+            }
+        )
+    for item in support:
+        contributions.append(
+            {
+                "source_type": "pattern",
+                "source_id": str(item.get("id", "")),
+                "max_dimensions": 2,
+                "may_supply": ["information_order", "navigation", "interaction", "outline"],
+                "must_not_supply": ["complete_layout", "anchor_object unless the anchor is principle-driven"],
+            }
+        )
+    for fingerprint_id in as_list(composition.get("template_fingerprint_ids")):
+        contributions.append(
+            {
+                "source_type": "fingerprint",
+                "source_id": str(fingerprint_id),
+                "max_dimensions": 2,
+                "may_supply": ["outline", "anchor_object"],
+                "must_not_supply": ["complete_layout", "information_order + navigation + interaction"],
+            }
+        )
+    for principle in principles:
+        contributions.append(
+            {
+                "source_type": "principle",
+                "source_id": str(principle.get("id", "")),
+                "max_dimensions": 2,
+                "may_supply": list(REUSE_DIMENSIONS_DOC),
+                "must_not_supply": ["complete_layout"],
+            }
+        )
+
+    primary_job = brief.get("primary_job")
+    if isinstance(primary_job, dict):
+        primary_job = primary_job.get("value")
+    job = str(primary_job or brief.get("request") or "the primary task").strip()
+    objects = brief.get("core_objects")
+    if isinstance(objects, dict):
+        objects = objects.get("value")
+    object_text = ", ".join(str(item) for item in (objects or []) if str(item).strip()) or "the brief's real content objects"
+    silhouette = str(composition.get("silhouette", "")).strip()
+
+    must_transform = [
+        f"Restate the borrowed outline as a path through {job}; do not keep the source card's original section order.",
+        f"Recast the anchor object using {object_text}; it must remain operable, not become a decorative illustration.",
+        "Choose the information order from the task decision sequence, then write which source move you rejected.",
+        "Derive navigation from this site's page roles; the retrieved card may not dictate the global nav unchanged.",
+        "Specify interaction states and keyboard behavior from this brief's task flow rather than copying a card interaction.",
+    ]
+    if silhouette:
+        must_transform.append(f"Translate the '{silhouette}' silhouette into this brief's geometry and confirm it in the DOM, not just the palette.")
+    must_transform.append("Fill at least three open slots and two new moves that no retrieved card contains.")
+
+    return {
+        "budget": {
+            "complete_layout_allowed": False,
+            "max_dimensions_per_source": 2,
+            "min_independent_dimensions": 2,
+            "required_dimensions": list(REUSE_DIMENSIONS_DOC),
+            "anchor_structural_dimension_limit": 2,
+        },
+        "source_contributions": contributions,
+        "must_transform": must_transform,
+        "ledger_contract": (
+            "The DesignSpec direction must include pattern_use with complete_layout=false, "
+            "at least three open_slots, at least two new_moves, at least one rejected_from_source, "
+            "all five dimensions, and at least two dimensions sourced from principle or content_synthesis."
+        ),
+    }
+
+
 def _pick_principles(
     query: dict[str, list[str]],
     principles: list[dict[str, Any]],
@@ -907,6 +1055,7 @@ def build_direction_set(
     styles: list[dict[str, Any]],
     negative_patterns: list[dict[str, Any]],
     fingerprints: list[dict[str, Any]] | None = None,
+    family_history: Mapping[str, int] | None = None,
     max_patterns: int = 5,
     max_directions: int = 3,
     max_fingerprints_per_direction: int = 3,
@@ -1134,13 +1283,168 @@ def build_direction_set(
             }
         )
 
-    # A structural precedent is helpful, not mandatory.  Principle-driven
-    # synthesis is a valid build path when confidence is sufficient.
+    # Attach an explicit evidence record and reuse budget to every direction.
+    # A direction must earn selection from the brief; array position is not a
+    # decision.  This is the retrieval-side counterpart of the DesignSpec
+    # pattern_use ledger.
+    patterns_by_id = {str(item.get("id", "")): item for item in scored_patterns}
+    principles_by_id = {str(item.get("id", "")): item for item in principles}
+    total_needs = max(
+        1,
+        len(query["job_tags"]) + len(query["content_shapes"]) + len(query["scenario_tags"]) + len(query["tone"]),
+    )
+    top_score = max((float(item.get("_score", 0)) for item in scored_patterns), default=1.0)
+    for rank, direction in enumerate(directions, start=1):
+        anchor = patterns_by_id.get(str(direction.get("anchor_pattern_id") or ""))
+        support_objs = [
+            patterns_by_id[pattern_id]
+            for pattern_id in direction.get("support_pattern_ids", [])
+            if pattern_id in patterns_by_id
+        ]
+        principle_objs = [
+            principles_by_id[principle_id]
+            for principle_id in direction.get("principle_ids", [])
+            if principle_id in principles_by_id
+        ]
+        anchor_score = float((anchor or {}).get("_score", 0))
+        evidence = _selection_evidence(
+            anchor,
+            query,
+            composition=direction,
+            anchor_score=anchor_score,
+            top_score=top_score,
+            principle_ids=list(direction.get("principle_ids", [])),
+        )
+        evidence["brief_need_coverage"] = round(min(1.0, evidence["matched_needs"] / total_needs), 3)
+        direction["retrieval_rank"] = rank
+        direction["selection_evidence"] = evidence
+        direction["reuse_budget"] = _reuse_contract(
+            anchor,
+            support_objs,
+            principle_objs,
+            direction,
+            brief,
+        )
+
+    def _direction_priority(direction: Mapping[str, Any]) -> float:
+        evidence = direction.get("selection_evidence") or {}
+        return round(
+            0.60 * float(evidence.get("fit", 0.0))
+            + 0.25 * float(evidence.get("brief_need_coverage", 0.0))
+            + 0.15 * float(direction.get("fingerprint_fit", 0.0)),
+            4,
+        )
+
+    recommendation: dict[str, Any] | None = None
+    portfolio_rotation: dict[str, Any] = {}
+    if directions:
+        scored_directions = sorted(
+            (
+                (_direction_priority(direction), direction)
+                for direction in directions
+            ),
+            key=lambda item: (-item[0], str(item[1].get("id", ""))),
+        )
+        top_priority, top_direction = scored_directions[0]
+        runner_up = scored_directions[1] if len(scored_directions) > 1 else None
+        margin = round(top_priority - (runner_up[0] if runner_up else 0.0), 4)
+        seed = str(brief.get("request", "")) + "|" + str(brief.get("subject", ""))
+
+        history = {
+            str(key): int(value)
+            for key, value in (family_history or {}).items()
+            if str(key).strip() and int(value) > 0
+        }
+
+        def family_of(direction: Mapping[str, Any]) -> str:
+            return str(direction.get("composition_family") or direction.get("id") or "")
+
+        # Portfolio mode: when a batch shares a history file, choose the
+        # highest-evidence direction whose composition family is least used in
+        # that batch.  Directions that were retrieved but are clearly weaker
+        # are excluded by a fit floor, so this is rotation among viable
+        # structures rather than random novelty for its own sake.
+        viable = [
+            (priority, direction)
+            for priority, direction in scored_directions
+            if float((direction.get("selection_evidence") or {}).get("fit", 0.0)) >= 0.30
+            or not direction.get("anchor_pattern_id")
+        ]
+        if history and viable:
+            least_used = min(history.get(family_of(direction), 0) for _, direction in viable)
+            balanced = [
+                (priority, direction)
+                for priority, direction in viable
+                if history.get(family_of(direction), 0) == least_used
+            ]
+            balanced.sort(key=lambda item: (-item[0], str(item[1].get("id", ""))))
+            if len(balanced) > 1 and abs(balanced[0][0] - balanced[1][0]) <= 0.05:
+                top_priority, top_direction = min(
+                    balanced,
+                    key=lambda item: hashlib.sha1(
+                        (seed + "|" + family_of(item[1])).encode("utf-8")
+                    ).hexdigest(),
+                )
+                tie_break = "portfolio-family-balance|brief-hash"
+            else:
+                top_priority, top_direction = balanced[0]
+                tie_break = "portfolio-family-balance"
+            portfolio_rotation = {
+                "enabled": True,
+                "family_history": history,
+                "selected_family": family_of(top_direction),
+                "selected_family_uses": history.get(family_of(top_direction), 0),
+                "least_used_family_count": least_used,
+                "viable_direction_ids": [str(item[1].get("id", "")) for item in viable],
+            }
+        else:
+            tied = [item for item in scored_directions if top_priority - item[0] <= 0.05]
+            if len(tied) > 1:
+                # Near-ties are common when several cards share the same job and
+                # content evidence.  Rotate among them deterministically from the
+                # brief text so a familiar first slot does not become the house
+                # layout.  The reason is recorded, not hidden.
+                top_direction = min(
+                    tied,
+                    key=lambda item: hashlib.sha1(
+                        (seed + "|" + family_of(item[1])).encode("utf-8")
+                    ).hexdigest(),
+                )[1]
+                tie_break = "brief-hash-among-near-ties"
+            else:
+                tie_break = "highest-brief-evidence"
+            portfolio_rotation = {
+                "enabled": False,
+                "family_history": history,
+                "selected_family": family_of(top_direction),
+                "selected_family_uses": history.get(family_of(top_direction), 0),
+                "viable_direction_ids": [str(item[1].get("id", "")) for item in viable],
+            }
+
+        recommendation = {
+            "direction_id": str(top_direction.get("id", "")),
+            "score": _direction_priority(top_direction),
+            "runner_up_id": str(runner_up[1].get("id", "")) if runner_up else None,
+            "margin": margin,
+            "tie_break": tie_break,
+            "portfolio": portfolio_rotation,
+            "is_default": False,
+            "note": (
+                "This is a recommendation with recorded evidence, not an automatic selection. "
+                "The build must record selection.rationale, evidence, accepted_tradeoff and rejected alternatives."
+            ),
+        }
+
     should_build = bool(
         confidence["should_build"] and directions and delivery["mode"] == "build"
     )
     mode = "build" if should_build else "candidates"
-    selected_direction_id = directions[0]["id"] if should_build and directions else None
+    selection_required = bool(should_build and len(directions) > 1)
+    selected_direction_id = (
+        str(directions[0].get("id", ""))
+        if should_build and len(directions) == 1
+        else None
+    )
 
     return {
         "mode": mode,
@@ -1157,6 +1461,17 @@ def build_direction_set(
         "negative_pattern": choose_negative(query, negative_patterns),
         "directions": directions,
         "selected_direction_id": selected_direction_id,
+        "selection": {
+            "required": selection_required,
+            "selected_direction_id": selected_direction_id,
+            "recommended_direction_id": recommendation["direction_id"] if recommendation else None,
+            "recommendation": recommendation,
+            "instruction": (
+                "Choose a direction from brief evidence, then write selection.rationale, "
+                "selection.evidence, selection.accepted_tradeoff and selection.rejected in the DesignSpec. "
+                "Do not treat the recommended or first direction as a default."
+            ),
+        },
         "limits": {
             "max_patterns": max_patterns,
             "max_principles": 3,

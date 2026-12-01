@@ -150,7 +150,9 @@ class PrepareTests(unittest.TestCase):
             result = prepare(brief_path, KNOWLEDGE_DIR, out)
 
             self.assertEqual(result["mode"], "build")
-            self.assertIsNotNone(result["selected_direction_id"])
+            self.assertIsNone(result["selected_direction_id"])
+            self.assertTrue(result["selection_required"])
+            self.assertIsNotNone(result["recommended_direction_id"])
             self.assertEqual(result["direction_count"], 3)
             self.assertFalse(stale.exists())
             self.assertTrue((out / "confidence.json").exists())
@@ -158,6 +160,11 @@ class PrepareTests(unittest.TestCase):
             bundle = json.loads((out / "directions.json").read_text(encoding="utf-8"))
             self.assertEqual(bundle["mode"], "build")
             self.assertEqual(bundle["selected_direction_id"], result["selected_direction_id"])
+            self.assertTrue(bundle["selection"]["required"])
+            self.assertEqual(
+                bundle["selection"]["recommended_direction_id"],
+                result["recommended_direction_id"],
+            )
             self.assertEqual(bundle["limits"]["template_documents_loaded"], 0)
             assert_no_internal_scores(self, bundle)
 

@@ -120,6 +120,16 @@ Template source documents, extracted prompts, source copy, brands, images, fonts
 
 Every fingerprint is browsable in the **[303-entry template catalog](docs/template-catalog.md)**, grouped into 18 composition families.
 
+## Anti-convergence by construction
+
+Copyable examples are the fastest way to make seven landing pages look like one. This skill removes that failure mode at three layers:
+
+1. **No complete sample layouts.** Reference cards state constraints, rejected moves, and spatial attributes; they never supply a page skeleton to reproduce.
+2. **A required reuse ledger.** Every direction records exactly which of five dimensions came from which source (`outline`, `anchor_object`, `information_order`, `navigation`, `interaction`). One source can own at most two dimensions, `complete_layout` must be `false`, and every build needs open slots, new moves, and at least one rejected source move.
+3. **Batch rotation and gates.** `--history` records only the composition family, an anonymous brief id, and a timestamp. Later briefs rotate toward least-used viable families. `reuse_audit.py` and `regression_report.py` fail a batch when the first direction is overused, one family exceeds 50%, a six-plus batch has fewer than three families, or any direction lacks a reuse budget.
+
+The page-level regression covers seven food and hospitality briefs. Each generated a six-route site with 30+ sections; all seven are classified `composed`, the 21 home-page pairs contain **0 structural near-duplicates**, and four composition families appear. Browser checks report **63 checks, 0 failures, 14 manual visual-review items**. This is evidence from a controlled renderer driven by the real retrieval and ledger, not a claim that every free-form agent build is automatically diverse.
+
 ## Requirements
 
 - Python 3.10+
@@ -139,7 +149,7 @@ python3 -m pytest "$SKILL_DIR/tests" -q
 Expected result:
 
 ```text
-97 passed
+119 passed
 ```
 
 Validate the portable skill structure with Codex's bundled validator:

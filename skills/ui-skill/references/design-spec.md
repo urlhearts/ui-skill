@@ -192,186 +192,131 @@ visual
 
 如果多个候选方向，`composition_family` 和 `silhouette` 必须在方向之间可辨认地不同。
 
-## 完整结构示例
+## 字段形状片段（不是布局模板）
 
-以下示例展示字段形状，并假定用户明确要求了中文界面；默认英文模式应把示例中的输出字段改为英文，只有 `brief.request` 保留原话。不要复制其中的品牌、文案或色板到另一个需求；要根据当前 brief 重新创作。
+下面只展示**字段形状和合同**，不是一套可复制的页面，也不是推荐骨架。每个片段彼此独立、故意来自不同任务层；任何 agent 都不得把它们拼成同一个页面，也不得沿用某个片段里的开场、导航或内容顺序。
+
+字段名是硬合同；值只表示“这里必须写当前 brief 的具体决策”。如果片段与上面的字段表冲突，以字段表和 `validate_spec()` 为准。
+
+### 片段 A：项目与置信度形状
 
 ```json
 {
-  "schema_version": 1,
-  "project": {
-    "title": "潮线晚宴",
-    "summary": "面向本地晚餐客人的海鲜菜单与预约体验。",
-    "language": "zh-CN",
-    "language_evidence": "请用中文"
-  },
-  "brief": {
-    "request": "请用中文做一个面向本地晚餐客人的海鲜餐厅网站，能看菜单并预约，暖色编辑感。",
-    "language": "zh-CN",
-    "language_evidence": "请用中文",
-    "subject": {"value": "海鲜餐厅", "status": "explicit", "evidence": "海鲜餐厅"},
-    "product_form": {"value": "网站", "status": "explicit", "evidence": "网站"},
-    "audience": {"value": "本地晚餐客人", "status": "inferred", "evidence": "本地晚餐客人"},
-    "primary_job": {"value": "查看菜单并预约", "status": "inferred", "evidence": "看菜单并预约"},
-    "core_objects": {"value": ["菜单", "预约时段"], "status": "inferred", "evidence": "菜单、预约"},
-    "state_model": {"value": "本地预约确认", "status": "assumed", "evidence": "无后端信息"},
-    "constraints": {"value": ["暖色", "编辑感"], "status": "explicit", "evidence": "暖色编辑感"},
-    "tone": ["warm", "editorial"],
-    "job_tags": ["browse", "book", "order"],
-    "scenario_tags": ["restaurant", "local", "hospitality"],
-    "content_shapes": ["menu", "booking", "story"],
-    "avoid": ["dark", "generic hero cards"],
-    "unknowns": [],
-    "contradictions": [],
-    "assumptions": ["预约仅保存在当前浏览器会话"]
-  },
-  "confidence": {
-    "level": "high",
-    "score": 0.82,
-    "reasons": ["主体和页面形态明确"],
-    "assumptions": ["预约仅保存在当前浏览器会话"],
-    "dimensions": {}
-  },
+  "project": {"title": "<current brief title>", "summary": "<one-sentence scope>", "language": "en"},
+  "confidence": {"level": "high", "score": 0.0, "reasons": ["<evidence>"], "assumptions": []},
+  "brief": {"request": "<verbatim user request>", "language": "en"}
+}
+```
+
+### 片段 B：方向与复用账本形状
+
+复用账本是必填合同，不是叙事装饰。`open_slots` 必须是实现者要自行决定的内容，`new_moves` 必须是当前 brief 才成立的动作，`rejected_from_source` 必须点名一个被拒绝的源结构。
+
+```json
+{
   "directions": [
     {
-      "id": "D1",
-      "title": "菜单账本 × 暖调编辑",
-      "thesis": "以菜单账本承载浏览主轴，把预约作为附着在餐段上的第二任务。",
-      "fit": 1.0,
-      "tradeoff": "需要原创内容编排，不能堆通用营销区块。",
-      "anchor_pattern_id": "menu-ledger",
-      "support_pattern_ids": ["booking-calendar"],
-      "principle_ids": ["task-first", "state-visibility", "responsive-recomposition"],
-      "style_id": "warm-editorial",
-      "chosen": true
+      "id": "d1",
+      "title": "<direction name>",
+      "thesis": "<why this structure fits this task>",
+      "tradeoff": "<what this direction gives up>",
+      "anchor_pattern_id": "<one retrieved pattern>",
+      "support_pattern_ids": ["<optional second pattern>"],
+      "principle_ids": ["<principle>"],
+      "chosen": true,
+      "pattern_use": {
+        "complete_layout": false,
+        "open_slots": ["<decision 1>", "<decision 2>", "<decision 3>"],
+        "new_moves": ["<brief-specific move 1>", "<brief-specific move 2>"],
+        "rejected_from_source": ["<source move deliberately not used>"],
+        "dimensions": [
+          {
+            "dimension": "outline",
+            "source_type": "fingerprint",
+            "source_id": "<id present in this direction>",
+            "move": "<borrowed spatial idea, not a page copy>",
+            "transformation": "<how this brief changes the idea>"
+          }
+        ]
+      }
     }
-  ],
-  "information_architecture": [
-    {
-      "id": "menu",
-      "label": "今日菜单",
-      "purpose": "让客人先看到可点的菜与价格，并展开食材说明。",
-      "priority": 1,
-      "content_objects": ["菜单项", "餐段"],
-      "actions": ["浏览菜单", "筛选餐段"]
-    },
-    {
-      "id": "booking",
-      "label": "预约今晚",
-      "purpose": "把可用时段和确认结果放在同一条低摩擦路径上。",
-      "priority": 2,
-      "content_objects": ["预约时段"],
-      "actions": ["选择时段", "确认本地预约"]
-    }
-  ],
-  "layout": {
-    "opening": "首屏是一条可扫描的菜单账本，右侧嵌入今日预约条。",
-    "primary_axis": "从餐段标题到菜单条目，再到预约确认。",
-    "navigation": "顶部保留菜单、预约、到店三个锚点。",
-    "rhythm": "宽菜单行与窄厨房注记交替。",
-    "counterpoint": "一张裁切的原创食材图形打破行式节奏。",
-    "regions": [
-      {"id": "menu-ledger", "role": "菜单主索引", "priority": "primary"},
-      {"id": "booking-strip", "role": "预约时段", "priority": "secondary"},
-      {"id": "kitchen-note", "role": "食材故事", "priority": "supporting"}
-    ],
-    "mobile_transformation": "菜单保持单列，餐段变为横向筛选带，预约入口固定在底部。"
-  },
-  "visual_direction": {
-    "style_id": "warm-editorial",
-    "concept": "海风晒过的纸张与鱼市标签",
-    "palette": {
-      "surface": "#F4EFE5",
-      "surface_alt": "#E5D8C7",
-      "text": "#1F241F",
-      "muted": "#6C655B",
-      "accent": "#B54E32",
-      "support": "#4E6A5A"
-    },
-    "typography": {
-      "display": "自托管衬线展示字体，600",
-      "body": "系统无衬线，400/500",
-      "meta": "等宽或表格数字，500"
-    },
-    "shape": "开放行、粗细交替分割线和纸标签；不用圆角卡片网格。",
-    "imagery": "用 CSS/SVG 绘制潮线、食材印记和纸标签，不使用图库。",
-    "motion": "筛选 160ms 淡入；确认 220ms 展开；减少动态效果时立即切换。"
-  },
-  "content": {
-    "voice": "短句、具体食材和少量海风意象，不写夸张营销语。",
-    "objects": [
-      {"id": "dish-1", "type": "菜单项", "fields": {"name": "炭烤鲭鱼", "price": "¥88", "note": "紫苏、青柠"}},
-      {"id": "slot-1", "type": "预约时段", "fields": {"time": "18:30", "seats": "剩余 4 位"}}
-    ],
-    "demo_note": "所有餐厅、菜品、价格和位置均为演示数据。"
-  },
-  "components": [
-    {
-      "id": "menu-row",
-      "name": "菜单条目",
-      "states": ["default", "hover", "focus", "selected", "disabled"],
-      "behavior": "点击展开食材说明；键盘 Enter 与 Space 均可触发。"
-    },
-    {
-      "id": "booking-strip",
-      "name": "预约条",
-      "states": ["default", "loading", "success", "error", "empty"],
-      "behavior": "选择时段后在本地生成确认，不提交到服务器。"
-    }
-  ],
-  "interactions": [
-    {
-      "id": "filter-menu",
-      "trigger": "点击餐段标签",
-      "result": "菜单行按餐段过滤并保持当前焦点",
-      "keyboard": "Tab 到标签，Enter/Space 切换",
-      "reduced_motion": "即时切换，无位移动画"
-    }
-  ],
-  "responsive": {
-    "breakpoints": {"desktop": ">= 1024px", "tablet": "640-1023px", "mobile": "< 640px"},
-    "priorities": ["移动端先显示今日餐段", "预约入口保持可达", "厨房故事排在菜单之后"],
-    "navigation": "移动端使用顶部锚点和底部预约按钮，不复制桌面双栏。"
-  },
-  "accessibility": {
-    "contrast": "正文至少 4.5:1，大字号至少 3:1。",
-    "keyboard": "筛选、菜单展开和预约控件全部可键盘操作。",
-    "focus": "2px accent 焦点环，3px offset。",
-    "semantics": "使用 main、nav、section、button、label 和 aria-live。",
-    "motion": "实现 prefers-reduced-motion，不阻塞操作。",
-    "targets": "触摸目标至少 44×44px。"
-  },
-  "technology": {
-    "stack": "静态 HTML + CSS + vanilla JavaScript",
-    "build": "无需安装依赖；直接服务 site/index.html",
-    "files": ["site/index.html", "site/styles.css", "site/app.js"]
-  },
-  "assets": [
-    "原创 CSS/SVG 潮线与纸标签",
-    "字体使用系统字体或已授权本地字体"
-  ],
-  "variables": [
-    {"key": "BRAND", "description": "餐厅名", "default": "潮线晚宴"},
-    {"key": "CITY", "description": "城市", "default": "青岛"},
-    {"key": "PRIMARY_CTA", "description": "主行动", "default": "预约今晚"}
-  ],
-  "acceptance_criteria": [
-    {"id": "AC-01", "category": "build", "criterion": "静态入口可服务", "check": "打开 site/index.html", "evidence": "审计导航", "auto_check": "build"},
-    {"id": "AC-02", "category": "interaction", "criterion": "菜单筛选与预约确认可用", "check": "点击、键盘均能完成", "evidence": "操作记录", "auto_check": "manual"},
-    {"id": "AC-03", "category": "keyboard", "criterion": "主要操作可键盘到达", "check": "Tab 顺序与焦点可见", "evidence": "键盘检查", "auto_check": "keyboard_focus"},
-    {"id": "AC-04", "category": "responsive", "criterion": "两种视口无横向溢出", "check": "1440 与 390 宽度检查", "evidence": "审计结果", "auto_check": "no_horizontal_overflow"},
-    {"id": "AC-05", "category": "motion", "criterion": "减少动态效果生效", "check": "prefers-reduced-motion 检查", "evidence": "审计结果", "auto_check": "reduced_motion"},
-    {"id": "AC-06", "category": "accessibility", "criterion": "交互控件有可访问名称", "check": "按钮和链接检查", "evidence": "审计结果", "auto_check": "interactive_names"},
-    {"id": "AC-07", "category": "build", "criterion": "运行时无错误", "check": "控制台、页面和资源检查", "evidence": "审计结果", "auto_check": "runtime_clean"},
-    {"id": "AC-08", "category": "visual", "criterion": "首屏体现菜单主轴和预约路径", "check": "桌面与移动截图审阅", "evidence": "截图", "auto_check": "visual_review"}
-  ],
-  "don'ts": [
-    "不要做通用 header + hero + 三张功能卡。",
-    "不要声称真实预约已提交或使用真实餐厅数据。",
-    "不要用颜色作为唯一状态信号。"
   ]
 }
 ```
+
+`dimensions` 必须覆盖 `outline`、`anchor_object`、`information_order`、`navigation`、`interaction` 五项。每个具体来源最多贡献两项；至少两项必须来自 `principle` 或 `content_synthesis`。不要把五个维度都写成同一个 anchor。
+
+### 片段 C：信息架构与构图形状
+
+```json
+{
+  "information_architecture": [
+    {"id": "<id>", "label": "<user-facing label>", "purpose": "<task>", "priority": 1, "content_objects": ["<object>"], "actions": ["<action>"]}
+  ],
+  "layout": {
+    "opening": "<first perceptible object or state>",
+    "primary_axis": "<decision path>",
+    "navigation": "<how the axis stays reachable>",
+    "rhythm": "<contrast of density or scale>",
+    "counterpoint": "<where the rhythm breaks>",
+    "regions": [{"id": "<id>", "role": "<role>", "priority": "primary"}],
+    "mobile_transformation": "<how relationships change, not shrink>",
+    "composition": {
+      "composition_source": "fingerprint",
+      "fingerprint_ids": ["<id>"],
+      "composition_family": "<distinct family name>",
+      "signature": "<recognizable spatial signature>",
+      "silhouette": "<outer shape before text>",
+      "anchor_object": "<real content object>",
+      "spatial_system": "<canvas/track/stack/stage/route>",
+      "overlap_strategy": "<what crosses what>",
+      "depth_strategy": "<foreground/background logic>",
+      "shape_grammar": "<edge and material system>",
+      "anti_uniformity": "<what equal-width grid is forbidden>",
+      "structural_breaks": ["<observable DOM or geometry break>"]
+    }
+  }
+}
+```
+
+### 片段 D：站点与内容形状
+
+```json
+{
+  "site_map": {"topology_id": "<relation name>", "scale": "standard", "navigation": ["<page id>"], "shared_shell": ["<item>", "<item>"], "cross_page_states": ["<state>", "<state>"]},
+  "pages": [{"id": "<id>", "path": "/<path>/", "title": "<title>", "role": "<role>", "purpose": "<job>", "sections": [{"id": "<id>", "label": "<label>", "purpose": "<job>", "content_objects": ["<object>"], "actions": ["<action>"]}], "links_to": ["<page id>"]}],
+  "content_inventory": [{"id": "<id>", "type": "<entity>", "count": 4, "fields": ["<field>", "<field>"]}]
+}
+```
+
+### 片段 E：视觉、组件与交互形状
+
+```json
+{
+  "visual_direction": {"style_id": "<id>", "concept": "<material metaphor>", "palette": {"background": "<hex>", "text": "<hex>", "accent": "<hex>"}, "typography": {"display": "<strategy>", "body": "<strategy>", "meta": "<strategy>"}, "shape": "<grammar>", "imagery": "<original asset plan>", "motion": "<state-led motion>"},
+  "components": [{"id": "<id>", "name": "<name>", "states": ["default", "focus"], "behavior": "<real behavior>"}],
+  "interactions": [{"id": "<id>", "trigger": "<trigger>", "result": "<result>", "keyboard": "<keyboard path>", "reduced_motion": "<reduced-motion behavior>"}]
+}
+```
+
+### 片段 F：验收与失败边界形状
+
+```json
+{
+  "acceptance_criteria": [{"id": "AC-01", "category": "build", "criterion": "<observable criterion>", "check": "<how to check>", "evidence": "<evidence>", "auto_check": "build"}],
+  "don'ts": ["<specific failure mode for this brief>"]
+}
+```
+
+## 反示例污染规则
+
+这些规则用于防止文档示例变成隐式模板：
+
+1. 任何示例都不得构成完整页面骨架；只允许字段形状、局部合同或单个决策片段。
+2. 多个示例如果同时出现，不能共享同一套 `opening → 主体 → CTA` 顺序，也不能都指向同一种内容结构。
+3. 示例值不是文案库。品牌、标题、对象名、状态和色板必须来自当前 brief。
+4. 不要从示例里继承 section 数量、导航项、页面拓扑或响应式顺序；这些由当前内容模型和检索结果决定。
+5. 如果你发现自己正在“照着某个示例改”，停止并把示例缩小为它对应的单个字段。
 
 ## 生成前检查
 

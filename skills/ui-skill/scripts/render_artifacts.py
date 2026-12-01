@@ -8,15 +8,20 @@ be able to build the interface without consulting the private template corpus.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import re
 from difflib import SequenceMatcher
 from pathlib import Path
 from typing import Any, Iterable, Mapping
 
+from portfolio import record_family_choice
+from reuse_policy import pattern_use_errors, reuse_summary
+
 REQUIRED_PROMPT_SECTIONS = (
     "Brief",
     "Confidence and Direction",
+    "Pattern Reuse Ledger",
     "Information Architecture",
     "Layout and Composition",
     "Visual Direction",
@@ -153,6 +158,81 @@ def _project(spec: Mapping[str, Any]) -> dict[str, Any]:
     return project if isinstance(project, dict) else {}
 
 
+def _chosen_direction_entry(spec: Mapping[str, Any]) -> tuple[dict[str, Any], int]:
+    directions = [item for item in _as_list(spec.get("directions")) if isinstance(item, dict)]
+    for index, direction in enumerate(directions):
+        if direction.get("chosen") is True:
+            return direction, index
+    return (directions[0], 0) if directions else ({}, -1)
+
+
+def _pattern_use_errors_for_spec(spec: Mapping[str, Any], direction: Mapping[str, Any], index: int) -> list[str]:
+    """Validate a ledger and make sure it only cites sources the spec carries."""
+
+    prefix = f"directions[{index}].pattern_use"
+    errors = [f"{prefix}: {error}" for error in pattern_use_errors(direction)]
+    ledger = direction.get("pattern_use")
+    if not isinstance(ledger, Mapping) or errors:
+        return errors
+
+    allowed_patterns = {
+        str(direction.get("anchor_pattern_id") or ""),
+        *[str(item) for item in _as_list(direction.get("support_pattern_ids"))],
+    } - {""}
+    composition = _composition(spec)
+    allowed_fingerprints = {str(item) for item in _as_list(composition.get("fingerprint_ids"))}
+    allowed_principles = {str(item) for item in _as_list(direction.get("principle_ids"))}
+
+    for item in _as_list(ledger.get("dimensions")):
+        if not isinstance(item, Mapping):
+            continue
+        source_type = _text(item.get("source_type"), "")
+        source_id = _text(item.get("source_id"), "")
+        dimension = _text(item.get("dimension"), "dimension")
+        if source_type == "pattern" and source_id not in allowed_patterns:
+            errors.append(f"{prefix}.{dimension}: pattern source '{source_id}' is not the anchor or a support pattern in this direction")
+        elif source_type == "fingerprint" and source_id not in allowed_fingerprints:
+            errors.append(f"{prefix}.{dimension}: fingerprint source '{source_id}' is not in layout.composition.fingerprint_ids")
+        elif source_type == "principle" and source_id not in allowed_principles:
+            errors.append(f"{prefix}.{dimension}: principle source '{source_id}' is not in this direction's principle_ids")
+    return errors
+
+
+def _selection_errors(spec: Mapping[str, Any], direction: Mapping[str, Any], direction_count: int) -> list[str]:
+    """Require a recorded, evidence-bearing choice when alternatives exist."""
+
+    if direction_count <= 1:
+        return []
+    selection = spec.get("selection")
+    if not isinstance(selection, Mapping):
+        return ["selection is required when a build spec lists multiple directions; record why this direction won"]
+
+    errors: list[str] = []
+    if _text(selection.get("direction_id"), "") != _text(direction.get("id"), ""):
+        errors.append("selection.direction_id must match the chosen direction id")
+    if len(_text(selection.get("rationale"), "")) < 24:
+        errors.append("selection.rationale must explain the choice in at least one substantive sentence")
+    if not [item for item in _as_list(selection.get("evidence")) if _text(item)]:
+        errors.append("selection.evidence must cite the brief evidence used to choose the direction")
+    if not _text(selection.get("accepted_tradeoff"), ""):
+        errors.append("selection.accepted_tradeoff is required")
+
+    rejected = [item for item in _as_list(selection.get("rejected")) if isinstance(item, Mapping)]
+    rejected_ids = {_text(item.get("direction_id"), "") for item in rejected}
+    other_ids = {
+        _text(item.get("id"), "")
+        for item in _as_list(spec.get("directions"))
+        if isinstance(item, Mapping) and _text(item.get("id"), "") != _text(direction.get("id"), "")
+    }
+    missing = sorted(other_ids - rejected_ids)
+    if missing:
+        errors.append("selection.rejected must name every rejected direction: " + ", ".join(missing))
+    for item in rejected:
+        if not _text(item.get("reason"), ""):
+            errors.append(f"selection.rejected[{_text(item.get('direction_id'), '?')}].reason is required")
+    return errors
+
+
 def validate_spec(spec: Mapping[str, Any]) -> list[str]:
     """Return contract errors.  An empty list means the spec is buildable."""
 
@@ -201,6 +281,11 @@ def validate_spec(spec: Mapping[str, Any]) -> list[str]:
             if direction_id in direction_ids:
                 errors.append(f"duplicate direction id: {direction_id}")
             direction_ids.add(direction_id)
+
+    chosen_direction, chosen_index = _chosen_direction_entry(spec)
+    if chosen_direction:
+        errors.extend(_pattern_use_errors_for_spec(spec, chosen_direction, chosen_index))
+        errors.extend(_selection_errors(spec, chosen_direction, len(_as_list(directions))))
 
     ia = spec.get("information_architecture")
     if not isinstance(ia, list) or not ia:
@@ -576,6 +661,10 @@ def validate_prompt(prompt: str, spec: Mapping[str, Any]) -> list[str]:
 
     if "| ID | Category | Criterion | Check | Evidence |" not in prompt:
         errors.append("acceptance matrix header is malformed")
+    if "data-section-role" not in prompt:
+        errors.append("prompt must require data-section-role on every top-level section")
+    if "reuse_audit.py" not in prompt:
+        errors.append("prompt must include the structural reuse audit command")
 
     acceptance = [item for item in _as_list(spec.get("acceptance_criteria")) if isinstance(item, dict)]
     for criterion in acceptance:
@@ -767,6 +856,139 @@ def _inventory_table(spec: Mapping[str, Any], english: bool = False) -> str:
     return "\n".join([header, *rows])
 
 
+def _ledger_rows(direction: Mapping[str, Any]) -> list[list[str]]:
+    ledger = direction.get("pattern_use") if isinstance(direction.get("pattern_use"), dict) else {}
+    rows: list[list[str]] = []
+    for item in _as_list(ledger.get("dimensions")):
+        if not isinstance(item, dict):
+            continue
+        rows.append(
+            [
+                _text(item.get("dimension"), "—"),
+                f"{_text(item.get('source_type'), '—')}:`{_text(item.get('source_id'), '—')}`",
+                _text(item.get("move"), "—"),
+                _text(item.get("transformation"), "—"),
+            ]
+        )
+    return rows
+
+
+def _ledger_lines_zh(direction: Mapping[str, Any]) -> str:
+    ledger = direction.get("pattern_use") if isinstance(direction.get("pattern_use"), dict) else {}
+    summary = reuse_summary(direction)
+    rows = _ledger_rows(direction)
+    table = "\n".join(
+        f"| {_cell(row[0])} | {_cell(row[1])} | {_cell(row[2])} | {_cell(row[3])} |"
+        for row in rows
+    ) or "| — | — | — | — |"
+    lines = [
+        f"- **复用判定**：`{summary['level']}`；借用维度 {summary.get('borrowed_dimensions', 0)} 个，独立合成 {summary.get('independent_dimensions', 0)} 个。",
+        f"- **完整版式复用**：{'否' if ledger.get('complete_layout') is False else '未声明'}。任何检索源都不得提供完整版式。",
+        "",
+        "| 维度 | 来源 | 借用的动作 | 本需求的改写 |",
+        "|---|---|---|---|",
+        table,
+        "",
+        "**必须由实现者补全的空位**",
+        "",
+        _bullets(_as_list(ledger.get("open_slots")), "未声明"),
+        "",
+        "**本需求新增、检索源没有的动作**",
+        "",
+        _bullets(_as_list(ledger.get("new_moves")), "未声明"),
+        "",
+        "**明确拒绝的来源结构**",
+        "",
+        _bullets(_as_list(ledger.get("rejected_from_source")), "未声明"),
+    ]
+    return "\n".join(lines)
+
+
+def _ledger_lines_en(direction: Mapping[str, Any]) -> str:
+    ledger = direction.get("pattern_use") if isinstance(direction.get("pattern_use"), dict) else {}
+    summary = reuse_summary(direction)
+    rows = _ledger_rows(direction)
+    table = "\n".join(
+        f"| {_cell(row[0])} | {_cell(row[1])} | {_cell(row[2])} | {_cell(row[3])} |"
+        for row in rows
+    ) or "| — | — | — | — |"
+    lines = [
+        f"- **Reuse classification**: `{summary['level']}`; borrowed dimensions {summary.get('borrowed_dimensions', 0)}, independent synthesis {summary.get('independent_dimensions', 0)}.",
+        f"- **Complete-layout reuse**: {'no' if ledger.get('complete_layout') is False else 'not declared'}. No retrieved source may supply a complete layout.",
+        "",
+        "| Dimension | Source | Borrowed move | Brief-specific transformation |",
+        "|---|---|---|---|",
+        table,
+        "",
+        "**Open slots the implementer must decide**",
+        "",
+        _bullets(_as_list(ledger.get("open_slots")), "not declared"),
+        "",
+        "**New moves not present in any retrieved source**",
+        "",
+        _bullets(_as_list(ledger.get("new_moves")), "not declared"),
+        "",
+        "**Source structures deliberately rejected**",
+        "",
+        _bullets(_as_list(ledger.get("rejected_from_source")), "not declared"),
+    ]
+    return "\n".join(lines)
+
+
+def _selection_lines_en(spec: Mapping[str, Any]) -> str:
+    selection = spec.get("selection") if isinstance(spec.get("selection"), dict) else {}
+    if not selection:
+        return "- Single-direction spec; no competing direction was available."
+    rejected = [item for item in _as_list(selection.get("rejected")) if isinstance(item, dict)]
+    rejected_lines = _bullets(
+        [f"`{_text(item.get('direction_id'), '?')}` — {_text(item.get('reason'), 'no reason recorded')}" for item in rejected],
+        "no alternatives recorded",
+    )
+    evidence = _bullets(_as_list(selection.get("evidence")), "no evidence recorded")
+    return "\n".join(
+        [
+            f"- **Direction id**: `{_text(selection.get('direction_id'), '—')}`",
+            f"- **Rationale**: {_text(selection.get('rationale'), '—')}",
+            f"- **Accepted tradeoff**: {_text(selection.get('accepted_tradeoff'), '—')}",
+            "",
+            "**Evidence used**",
+            "",
+            evidence,
+            "",
+            "**Rejected alternatives**",
+            "",
+            rejected_lines,
+        ]
+    )
+
+
+def _selection_lines_zh(spec: Mapping[str, Any]) -> str:
+    selection = spec.get("selection") if isinstance(spec.get("selection"), dict) else {}
+    if not selection:
+        return "- 单一方向 spec；没有其他候选可比较。"
+    rejected = [item for item in _as_list(selection.get("rejected")) if isinstance(item, dict)]
+    rejected_lines = _bullets(
+        [f"`{_text(item.get('direction_id'), '?')}` — {_text(item.get('reason'), '未记录理由')}" for item in rejected],
+        "未记录替代方向",
+    )
+    evidence = _bullets(_as_list(selection.get("evidence")), "未记录证据")
+    return "\n".join(
+        [
+            f"- **方向 ID**：`{_text(selection.get('direction_id'), '—')}`",
+            f"- **选择理由**：{_text(selection.get('rationale'), '—')}",
+            f"- **接受的取舍**：{_text(selection.get('accepted_tradeoff'), '—')}",
+            "",
+            "**采用的证据**",
+            "",
+            evidence,
+            "",
+            "**被拒绝的方向**",
+            "",
+            rejected_lines,
+        ]
+    )
+
+
 def render_design(spec: Mapping[str, Any]) -> str:
     if _is_english(spec):
         return _render_design_en(spec)
@@ -843,6 +1065,10 @@ def render_design(spec: Mapping[str, Any]) -> str:
 - **去方正约束**：{_text(composition.get('anti_uniformity'), '不得用统一卡片网格承载主要任务')}
 - **去假方正**：统一圆角、统一阴影、换色或加渐变都不算实现非方正构图；DOM、轮廓、越界与叠压关系必须改变。
 - **原创边界**：视觉指纹只提供抽象空间构图；不继承源模板的文案、品牌、色板、资产、组件树或代码。
+
+## Pattern Reuse Ledger
+
+{_ledger_lines_zh(direction)}
 
 ## Information Architecture
 
@@ -1077,6 +1303,18 @@ def render_prompt(spec: Mapping[str, Any]) -> str:
 
 如果实现中发现假设与内容冲突，保留信息架构和可访问性，优先修正局部编排；不要换成通用营销模板。
 
+## Pattern Reuse Ledger
+
+{_ledger_lines_zh(direction)}
+
+本节的硬约束：
+
+- 检索源只允许贡献最多两个复用维度；同一来源不得同时拥有 `information_order`、`navigation`、`interaction`。
+- 五个维度中至少两个必须来自 `principle` 或 `content_synthesis`，不能全部由模式卡或视觉指纹拼成。
+- `open_slots` 是实现者必须自行决定的内容；不得从来源卡里补全。
+- `rejected_from_source` 必须对应一个真实存在但不采用的来源动作。
+- 实现时每个顶层 section 必须写 `data-section-role`（opening/index/compare/detail/task/method/story/proof/trust/cta/utility/other 之一），供结构近邻审计读取。
+
 ## Information Architecture
 
 {ia_body}
@@ -1222,6 +1460,17 @@ python3 "$SKILL_DIR/scripts/audit_site.py" \
    - 每个路由都有对应的桌面与移动截图，且根路由的 `desktop.png` 与 `mobile.png` 兼容截图存在。
 4. 用键盘从页面起点访问所有主要操作，检查焦点可见性、焦点顺序、错误恢复和减少动态效果；同时核验默认、加载、空、错误、成功等适用状态。
 5. 实际查看桌面 1440×900 与移动 390×844 截图，记录视觉审阅结论。`manual` 与 `visual_review` 不得被自动报告转成通过；未查看时必须写“视觉审阅待人工完成”。
+6. 运行结构复用审计，确认所有顶层 section 都有 `data-section-role`，并检查本次输出与同批案例是否存在近重复骨架：
+
+```bash
+python3 "$SKILL_DIR/scripts/reuse_audit.py" \
+  --suite . \
+  --out verification/reuse-report.json \
+  --markdown verification/reuse-report.md \
+  --require-ledger
+```
+
+只有 `gate.pass` 为 true 才能报告结构复用审计通过；单个案例可以只检查账本，批量回归必须同时检查近重复率。
 
 ## Acceptance Criteria
 
@@ -1363,6 +1612,10 @@ def _render_design_en(spec: Mapping[str, Any]) -> str:
 - **Anti-rectangular constraint**: {_text(composition.get('anti_uniformity'), 'The primary task must not be carried by a uniform card grid.')}
 - **No fake non-rectangularity**: Uniform radii, uniform shadows, recoloring, or added gradients do not count as a non-rectangular composition. DOM, contour, overflow, and overlap relationships must change.
 - **Originality boundary**: Visual fingerprints provide abstract spatial composition only. Do not inherit the source template's copy, brand, palette tokens, assets, component tree, or code.
+
+## Pattern Reuse Ledger
+
+{_ledger_lines_en(direction)}
 
 ## Information Architecture
 
@@ -1587,6 +1840,18 @@ Implement only the complete experience implied by the request. Clearly label dem
 
 If implementation reveals a conflict between assumptions and content, preserve the information architecture and accessibility, fix the local composition first, and do not replace it with a generic marketing template.
 
+## Pattern Reuse Ledger
+
+{_ledger_lines_en(direction)}
+
+Hard constraints for this section:
+
+- One retrieved source may contribute at most two reuse dimensions; it may not own `information_order`, `navigation`, and `interaction` together.
+- At least two of the five dimensions must come from a `principle` or `content_synthesis`; the direction may not be assembled entirely from pattern cards or fingerprints.
+- `open_slots` are decisions the implementer must invent; do not fill them from the source card.
+- `rejected_from_source` must name a real move in the retrieved material that is deliberately not used.
+- Every top-level section in the built HTML must declare `data-section-role` with one of opening/index/compare/detail/task/method/story/proof/trust/cta/utility/other so the structure audit can compare outputs.
+
 ## Information Architecture
 
 {ia_body}
@@ -1732,6 +1997,17 @@ python3 "$SKILL_DIR/scripts/audit_site.py" \\
    - every route has desktop and mobile screenshots, and the root route's compatibility `desktop.png` and `mobile.png` screenshots exist.
 4. Navigate all primary actions from the start of the page by keyboard; check focus visibility, focus order, error recovery, and reduced motion; also verify the applicable default, loading, empty, error, and success states.
 5. Inspect the desktop 1440×900 and mobile 390×844 screenshots and record the visual review. `manual` and `visual_review` must not be converted into automatic passes; if the screenshots were not inspected, write “visual review pending”.
+6. Run the structural reuse audit and confirm every top-level section declares `data-section-role`. Check whether this output shares a near-duplicate skeleton with the rest of the batch:
+
+```bash
+python3 "$SKILL_DIR/scripts/reuse_audit.py" \
+  --suite . \
+  --out verification/reuse-report.json \
+  --markdown verification/reuse-report.md \
+  --require-ledger
+```
+
+Only report the reuse audit as passing when `gate.pass` is true. A single run may check its ledger alone; a batch regression must also check the near-duplicate rate.
 
 ## Acceptance Criteria
 
@@ -1926,6 +2202,7 @@ def render_candidates(bundle: Mapping[str, Any]) -> str:
 
 def render_direction_record(spec: Mapping[str, Any]) -> str:
     direction = _selected_direction(spec)
+    reuse = reuse_summary(direction)
     return f"""# Direction Selection
 
 - **Project**: {_text(_project(spec).get('title'), 'Untitled UI')}
@@ -1937,6 +2214,19 @@ def render_direction_record(spec: Mapping[str, Any]) -> str:
 - **Support patterns**: {_join(_as_list(direction.get('support_pattern_ids')), ', ', 'none')}
 - **Principles**: {_join(_as_list(direction.get('principle_ids')), ', ', 'none')}
 - **Style**: {_text(direction.get('style_id'), 'none')}
+
+## Selection Record
+
+{_selection_lines_en(spec)}
+
+## Pattern Reuse
+
+- **Reuse level**: `{reuse['level']}`
+- **Borrowed dimensions**: {reuse.get('borrowed_dimensions', 0)}
+- **Independent dimensions**: {reuse.get('independent_dimensions', 0)}
+- **Complete layout reused**: {'no' if (direction.get('pattern_use') or {}).get('complete_layout') is False else 'not declared'}
+
+{_ledger_lines_en(direction)}
 """
 
 
@@ -1953,6 +2243,10 @@ def main() -> int:
     parser.add_argument("--prompt", default="prompt.md")
     parser.add_argument("--direction", default="direction-selection.md")
     parser.add_argument("--candidates", default="candidate-directions.md")
+    parser.add_argument(
+        "--history",
+        help="Optional shared composition-family ledger for batch work; records the chosen family after validation.",
+    )
     args = parser.parse_args()
 
     if args.bundle:
@@ -1981,6 +2275,17 @@ def main() -> int:
     _write(Path(args.design), design)
     _write(Path(args.prompt), prompt)
     _write(Path(args.direction), render_direction_record(spec))
+    if args.history:
+        chosen, _ = _chosen_direction_entry(spec)
+        composition = _composition(spec)
+        brief_id = hashlib.sha1(
+            json.dumps(spec.get("brief"), ensure_ascii=False, sort_keys=True).encode("utf-8")
+        ).hexdigest()[:16]
+        record_family_choice(
+            args.history,
+            str(composition.get("composition_family") or chosen.get("id") or ""),
+            brief_id=brief_id,
+        )
     print(
         json.dumps(
             {"mode": "build", "design": str(args.design), "prompt": str(args.prompt), "direction": str(args.direction)},

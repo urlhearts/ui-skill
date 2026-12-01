@@ -1,4 +1,4 @@
-# UI Skill 1.0.0
+# UI Skill 1.1.0
 
 把一句话需求变成有依据、可构建、可验收的界面。它不是模板复刻器：运行时从蒸馏后的结构模式、设计原则、风格胶囊和 303 张模板视觉指纹中检索组合，再生成结构化设计契约、可运行的多页网站和浏览器验证证据。
 
@@ -24,7 +24,7 @@ npx skills add urlhearts/ui-skill \
 把压缩包解到 Codex 的技能目录：
 
 ```bash
-unzip ui-skill-1.0.0.zip -d "$HOME/.codex/skills"
+unzip ui-skill-1.1.0.zip -d "$HOME/.codex/skills"
 ```
 
 安装后的目录应为：
@@ -155,7 +155,7 @@ python3 "$HOME/.codex/skills/.system/skill-creator/scripts/quick_validate.py" \
 python3 -m pytest "$SKILL_DIR/tests" -q
 ```
 
-本版本预期：`97 passed`。
+本版本预期：`119 passed`。
 
 端到端准备冒烟测试：
 
