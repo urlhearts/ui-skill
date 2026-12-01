@@ -13,7 +13,14 @@
 | Homepage 字段 | 已设置 | 指向在线展示 |
 | Topics | 已设置 | agent-skills、codex-skills、claude-skills 等 |
 | GitHub 社交预览图 | 已上传 | 已在 GitHub Settings 上传 `docs/social-preview.png`，页面显示预览图 |
-| X / LinkedIn / Reddit / HN / Dev.to / V2EX / 即刻 / 小红书 | 未连接 | 需要用户登录或授权后才能发布 |
+| X | 已登录 | `@LIUndosl`，可发帖/线程 |
+| LinkedIn | 已登录 | `Daoheng Liu`，可发帖 |
+| DEV Community | 已登录 | `urlhearts @urlhearts`，GitHub OAuth 仅授权读取邮箱 |
+| Hacker News | 已登录 | `urlheart`，karma 1，暂先参与讨论不硬推 |
+| Reddit | 已登录 | `u/urlheart`，账号约 1 周、1 karma，暂缓发布 |
+| V2EX | 未登录 | Cloudflare 已过，页面显示“注册 / 登录” |
+| 小红书 | 未登录 | 需用户本人手机号/扫码 |
+| 即刻 | 未登录 | 仅 App 扫码，需用户本人完成 |
 | skills.sh | 已收录 | https://www.skills.sh/urlhearts/ui-skill/ui-skill |
 | GitHub Discussions | 已开启 | https://github.com/urlhearts/ui-skill/discussions/1 |
 | Codex 每日推广任务 | 本次创建 | 每日 09:00 读取计划与日志，执行当天待办 |
@@ -45,6 +52,18 @@
 - Release v1.0.0 正文已更新，加入 skills.sh 收录与 Feedback Discussion 链接。
 - GitHub Traffic 基线：views 0、clones 0；stars 1、forks 0、issues 0。
 
+### 2026-12-01 补充：账号登录复核
+
+- 逐标签页复核浏览器会话，以下状态为当日真实结果：
+  - X：已登录 `@LIUndosl`，首页时间线正常加载。
+  - LinkedIn：已登录 `Daoheng Liu`，`linkedin.com/feed/` 正常。
+  - DEV：已登录 `urlhearts @urlhearts`，`dev.to` 显示 Dashboard / Create Post。
+  - Hacker News：已登录 `urlheart`，karma 1。
+  - Reddit：已登录 `u/urlheart`，账号较新，暂缓发文。
+  - V2EX：未登录；小红书、即刻：未登录。
+- 结论：首轮可以发布 X、LinkedIn、DEV；其余渠道按计划顺延。
+- 今日外部平台发布数仍为 0，未在未经确认的情况下发布任何内容。
+
 ## 反馈原话
 
 > 记录用户的原话，而不是只写“反馈不错”。
@@ -61,7 +80,8 @@
 
 ## 下一步
 
-1. 用户连接首发平台账号（优先 X 或 LinkedIn），或明确一个首选平台。
+1. X / LinkedIn / DEV 账号已就绪；首轮文案与媒体已定稿，等待用户发布前确认。
 2. ~~手动上传 GitHub 社交预览图。~~ 已完成。
-3. 12-02 执行首轮视觉发布；无账号则只生成最终可复制文案并标记“待账号”。
-4. 12-11 做首轮复盘，按真实反馈决定第二周案例。
+3. 确认后按 12-02 首发 X 线程 + LinkedIn；12-03 发 DEV 长文。
+4. Reddit、V2EX、小红书、即刻待账号条件满足后再执行。
+5. 12-11 做首轮复盘，按真实反馈决定第二周案例。
