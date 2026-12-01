@@ -23,9 +23,11 @@ This folder contains the public-facing launch assets for UI Skill. The goal is n
 6. [`faq.md`](faq.md) — answers to the questions most likely to appear in comments.
 7. [`blog-post.md`](blog-post.md) — a technical launch article ready to adapt for Dev.to, Medium, or a personal blog.
 8. [`tracking.md`](tracking.md) — a lightweight measurement and outreach log.
+9. [`promotion-plan.md`](promotion-plan.md) — dated promotion calendar, channel rules, UTM links, and a four-week follow-up cadence.
+10. [`promotion-log.md`](promotion-log.md) — what was actually published, what is blocked by missing accounts, and the feedback received.
 
 ## Important boundary
 
 UI Skill is **CC BY-NC 4.0**. It is free for non-commercial use. Never describe it as freely commercial, MIT-licensed, or as redistributing the original 303 templates. The repository contains distilled fingerprints and an auditable catalog, not the source template bodies, brands, images, fonts, icons, or code.
 
-Do not publish to third-party communities until the owner has reviewed the copy and approved the channel. The launch kit is preparation, not permission to post.
+The owner has approved promotion. Follow each platform's rules, keep the license and template-corpus boundaries accurate, and record real publication URLs in `promotion-log.md`. Never report a prepared draft as a published post.

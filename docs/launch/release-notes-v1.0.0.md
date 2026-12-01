@@ -4,6 +4,10 @@ First public release of UI Skill, a portable Agent Skill for Codex, Claude Code,
 
 Six industry demos, 27 real routes, and the prompt + design notes for every case. The 303-entry fingerprint catalog is here: https://github.com/urlhearts/ui-skill/blob/main/docs/template-catalog.md
 
+**skills.sh listing:** https://www.skills.sh/urlhearts/ui-skill/ui-skill
+
+**Feedback discussion:** https://github.com/urlhearts/ui-skill/discussions/1
+
 ## What's included
 
 - 39 structural pattern cards, 12 principle cards, 14 style capsules, 12 negative patterns

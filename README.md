@@ -2,13 +2,15 @@
 
 **One sentence in. A designed, multi-route, browser-tested website out.**
 
-[**Live showcase**](https://urlhearts.github.io/ui-skill/) · [303 fingerprints](docs/template-catalog.md) · [Install](#install) · [Six demos](#six-industries-six-spatial-systems) · [License](#license-and-attribution)
+[**Live showcase**](https://urlhearts.github.io/ui-skill/) · [Install](#install) · [Six demos](#six-industries-six-spatial-systems) · [Feedback](https://github.com/urlhearts/ui-skill/discussions/1) · [303 fingerprints](docs/template-catalog.md) · [License](#license-and-attribution)
 
 [![UI Skill demo: one sentence to a complete website](docs/launch/demo.gif)](https://urlhearts.github.io/ui-skill/)
 
 ```bash
 npx skills add urlhearts/ui-skill --skill ui-skill -g -y
 ```
+
+[![skills.sh](https://skills.sh/b/urlhearts/ui-skill)](https://www.skills.sh/urlhearts/ui-skill/ui-skill)
 
 Free for non-commercial use under **CC BY-NC 4.0**. The original template corpus is not redistributed.
 
