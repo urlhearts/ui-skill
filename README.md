@@ -101,6 +101,8 @@ A fingerprint keeps only design-bearing signals: silhouette, anchor object, comp
 
 Template source documents, extracted prompts, source copy, brands, images, fonts, icons, and code are not included in the runtime package.
 
+Every fingerprint is browsable in the **[303-entry template catalog](docs/template-catalog.md)**, grouped into 18 composition families.
+
 ## Requirements
 
 - Python 3.10+
