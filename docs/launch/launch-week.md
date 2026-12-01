@@ -2,14 +2,14 @@
 
 ## Day 0 — Finish the destination
 
-- [ ] Live showcase deployed and verified at `https://urlhearts.github.io/ui-skill/`
-- [ ] README first screen includes the live link, install command, preview, and license boundary
+- [x] Live showcase deployed and verified at `https://urlhearts.github.io/ui-skill/`
+- [x] README first screen includes the live link, install command, preview, and license boundary
 - [ ] Social preview uploaded in GitHub repository settings
-- [ ] Topics added: `agent-skill`, `agent-skills`, `ai-agents`, `claude-code`, `codex`, `cursor`, `design-system`, `ui-design`, `web-design`
-- [ ] Release notes link to the showcase and the 303 catalog
-- [ ] `demo.gif` loads correctly in the README
-- [ ] All six demos and all routes return 200 on desktop and mobile
-- [ ] `97 passed` and `Skill is valid!` re-run on the release commit
+- [x] Topics added: `agent-skill`, `agent-skills`, `ai-agents`, `claude-code`, `codex`, `cursor`, `design-system`, `ui-design`, `web-design`
+- [x] Release notes link to the showcase and the 303 catalog
+- [x] `demo.gif` loads correctly in the README
+- [x] All six demos and all routes return 200 on desktop and mobile
+- [x] `97 passed` and `Skill is valid!` re-run on the release commit
 
 ## Day 1 — Owned channels
 
