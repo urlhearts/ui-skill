@@ -7,6 +7,7 @@ This folder contains the public-facing launch assets for UI Skill. The goal is n
 | Asset | Path | Use |
 | --- | --- | --- |
 | 30-second product tour | [`demo.gif`](demo.gif) | README, X, LinkedIn, Reddit, chat communities |
+| Six-industry comparison card | [`six-industries-grid.png`](six-industries-grid.png) | X, LinkedIn, 即刻, 小红书, community posts |
 | Social preview | [`../social-preview.png`](../social-preview.png) | GitHub social preview, Open Graph, link cards |
 | Live showcase | `https://urlhearts.github.io/ui-skill/` | Primary call to action |
 | 303-fingerprint catalog | `https://github.com/urlhearts/ui-skill/blob/main/docs/template-catalog.md` | Proof that the corpus is distilled, not dumped |
