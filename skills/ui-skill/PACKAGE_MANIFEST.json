@@ -1,6 +1,6 @@
 {
   "name": "ui-skill",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "created": "2026-12-01",
   "format": "portable Codex skill directory",
   "entrypoint": "SKILL.md",

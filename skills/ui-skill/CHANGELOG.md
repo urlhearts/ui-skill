@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1 — 2026-12-02
+
+- Translated the SKILL.md runtime instructions to English, so directory listings (skills.sh) and agent runtimes read an English-first document. No behavioral change to retrieval, rendering, or audits.
+
 ## 1.1.0 — 2026-12-01
 
 - Rewrote the example policy so no sample page or retrieved card can supply a complete layout skeleton; examples now illustrate constraints, not copyable structures.
