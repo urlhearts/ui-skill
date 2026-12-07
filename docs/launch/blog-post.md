@@ -113,7 +113,7 @@ A design skill that stops at “here is some HTML” is not finished. The workfl
 - Screenshots are reviewed rather than assumed.
 - The result is reported as routes and interactions tested, not just files created.
 
-The public showcase contains 27 demo routes. During launch preparation, all 28 showcase pages (including the hub) were checked at 1440px and 390px widths, with no console errors, broken local links, or horizontal overflow. The underlying skill test suite reports `97 passed`.
+The public showcase contains 27 demo routes. During launch preparation, all 28 showcase pages (including the hub) were checked at 1440px and 390px widths, with no console errors, broken local links, or horizontal overflow. The underlying skill test suite reports `119 passed`.
 
 That does not guarantee production readiness. It does guarantee that the demo is not a collection of screenshots pretending to be a product.
 

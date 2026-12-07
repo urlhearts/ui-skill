@@ -21,6 +21,8 @@ This is the failure mode that shaped v1.1.0. A reviewer ran seven landing pages 
 - `scripts/reuse_audit.py` fails a build on near-duplicate skeletons and on a dominant composition family inside a batch;
 - batch builds share a family history via `scripts/portfolio.py`, so consecutive pages cannot keep returning to the same composition.
 
+Before the ledger existed, the seven archived regression runs could not be scored per card: `reuse_audit.py` marks all seven `unverifiable`. Cross-run convergence is still measurable independently of the ledger: 0 of 15 home-page pairs were structural near-duplicates, with a mean section-sequence similarity of 0.36. New runs must carry the ledger, so per-card reuse is now checkable instead of assumed.
+
 If a near-copy still gets through, send the prompt, the chosen direction, and a screenshot. Each report becomes a regression case in `tests/`, which is how the audit got stricter in the first place.
 
 ## “Does it really make more than a homepage?”
@@ -49,7 +51,7 @@ Those are product surfaces. UI Skill is a portable design workflow that runs ins
 
 ## “How do I know the output works?”
 
-The workflow includes browser screenshots, responsive checks, keyboard checks, and interaction tests. The showcase itself was checked across 28 pages and two viewport sizes during launch preparation. Automated skill tests report `97 passed`.
+The workflow includes browser screenshots, responsive checks, keyboard checks, and interaction tests. The showcase itself was checked across 28 pages and two viewport sizes during launch preparation. Automated skill tests report `119 passed`.
 
 ## “The output still looks generic sometimes.”
 
