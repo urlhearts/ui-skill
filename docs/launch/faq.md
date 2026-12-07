@@ -12,6 +12,17 @@ Because the source corpus is not ours to redistribute, and because dumping 300 d
 
 Pattern cards decide what a page must communicate. Fingerprints decide how the composition can feel different. The skill composes a small deliberate set instead of copying one page. The six demos use different information architectures and spatial systems, not the same layout with new colors.
 
+## “How do you keep a retrieved pattern from being copied almost unchanged?”
+
+This is the failure mode that shaped v1.1.0. A reviewer ran seven landing pages through agents and five came out with the same layout, largely because the instructions contained sample layouts the model could lift whole. The fix was to remove copyable page skeletons and make reuse measurable:
+
+- pattern cards fix the page's job and required sections; fingerprints only supply composition signals, at most three per direction;
+- every direction records a five-dimension `pattern_use` ledger with per-source caps, open slots, and required new moves;
+- `scripts/reuse_audit.py` fails a build on near-duplicate skeletons and on a dominant composition family inside a batch;
+- batch builds share a family history via `scripts/portfolio.py`, so consecutive pages cannot keep returning to the same composition.
+
+If a near-copy still gets through, send the prompt, the chosen direction, and a screenshot. Each report becomes a regression case in `tests/`, which is how the audit got stricter in the first place.
+
 ## “Does it really make more than a homepage?”
 
 The default standard site is **6–8 real routes**, with at least four substantive sections per route. The six showcase cases contain 27 routes total. A compact 4–5 route mode exists only when the user explicitly asks for it.
